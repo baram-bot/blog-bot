@@ -1,0 +1,24 @@
+name: drama-compose
+# AI 드라마 쇼츠 장면 합치기(자막·끝 안내) → 결과 영상은 아티팩트로 (업로드 안 함)
+on:
+  workflow_dispatch:
+    inputs:
+      scenes: {description: "JSON [{url, sub}]", required: true}
+      top_title: {description: "상단 제목", default: ""}
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk > /dev/null
+      - env:
+          SCENES_JSON: ${{ inputs.scenes }}
+          TOP_TITLE: ${{ inputs.top_title }}
+        run: python3 -u tools/drama_compose.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: drama
+          path: out/drama.mp4
