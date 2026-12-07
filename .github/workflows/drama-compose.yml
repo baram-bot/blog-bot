@@ -14,9 +14,12 @@ jobs:
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk > /dev/null
+          pip install -q requests
       - env:
           SCENES_JSON: ${{ inputs.scenes }}
           TOP_TITLE: ${{ inputs.top_title }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 -u tools/drama_compose.py
       - uses: actions/upload-artifact@v4
         with:

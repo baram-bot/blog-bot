@@ -64,3 +64,11 @@ with open("out/list.txt", "w") as f:
 run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "out/list.txt", "-c:v", "libx264", "-preset", "veryfast",
      "-crf", "20", "-c:a", "aac", "-movflags", "+faststart", "out/drama.mp4"])
 print("[완료] out/drama.mp4")
+tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+if tok and chat:
+    import requests
+    with open("out/drama.mp4", "rb") as f:
+        r = requests.post(f"https://api.telegram.org/bot{tok}/sendVideo", timeout=300,
+                          data={"chat_id": chat, "caption": "🎬 AI 드라마 쇼츠 미리보기 — " + (top or ""), "supports_streaming": "true"},
+                          files={"video": ("drama.mp4", f, "video/mp4")})
+    print("[텔레그램]", r.status_code)
