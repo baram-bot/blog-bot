@@ -1,0 +1,29 @@
+{
+  "series": "짠대리네 가계부",
+  "title": "아내 옆에서 '돈 갚아라' 문자가 읽혔다",
+  "style": "Korean webtoon style, clean bold line art, flat bright colors, exaggerated expressive cartoon faces, comedic manga reactions, vertical comic panel, no text, no speech bubbles, no letters",
+  "cast": {
+    "kim": {"name": "짠대리", "voice": "Puck", "rate": 1.15, "look": "Korean man age 35 with round black glasses, bowl-cut black hair, light blue shirt"},
+    "wife": {"name": "아내", "voice": "Kore", "rate": 1.1, "look": "Korean woman age 34 with shoulder-length brown wavy hair, yellow knit sweater, no glasses"},
+    "car": {"name": "차량 음성", "voice": "Zephyr", "rate": 1.0, "box": "screen"},
+    "narrator": {"name": "", "voice": "Orus", "rate": 1.08}
+  },
+  "panels": [
+    {"who": "narrator", "line": "주말 오후, 아내와 기분 좋게 드라이브하던 짠대리.", "img": "inside a car, kim driving and wife in passenger seat, both smiling happily, sunny day, phone connected to car screen"},
+    {"who": "car", "sfx": "ding", "line": "문자 메시지. 모르는 번호. 돈 갚아라.", "img": "close-up of car dashboard screen glowing with a new message notification icon, dramatic light"},
+    {"who": "wife", "punch": true, "line": "돈? …누군데? 알려 줘.", "img": "wife slowly turning head toward kim, suspicious narrowed eyes, dark aura"},
+    {"who": "kim", "line": "아, 아는 형님이야!", "img": "kim gripping steering wheel, forced smile, sweat drops"},
+    {"who": "wife", "line": "형님? 무슨 형님?", "img": "wife arms crossed, one eyebrow raised, staring at kim"},
+    {"who": "kim", "line": "저, 저번에 조기 축구에서 만난 형님!", "img": "kim nervously laughing, eyes darting sideways, big sweat drops"},
+    {"who": "wife", "punch": true, "line": "자기… 조기 축구 안 하잖아.", "img": "wife deadpan face, half-closed eyes, cold stare, close-up"},
+    {"who": "narrator", "punch": true, "line": "짠대리, 망했다.", "img": "kim frozen like a stone statue, white blank eyes, cracked comedic effect, soul leaving body"},
+    {"who": "car", "sfx": "ding", "line": "문자 메시지. 같은 번호. 남은 돈, 오늘까지 계좌로 보내라.", "img": "car dashboard screen with second message notification, red warning light"},
+    {"who": "narrator", "line": "아내가 조용히 짠대리 휴대폰을 집어, 은행 앱을 열었습니다.", "img": "wife holding kim's phone, screen glow on her face, kim sweating in background"},
+    {"who": "narrator", "pause": 1.5, "line": "그리고 차 안에는… 긴 침묵이 흘렀습니다.", "img": "car interior from behind, both sitting perfectly still and silent, gloomy blue tone, crow flying outside window"},
+    {"who": "wife", "line": "…이체 내역에 '반지 계약금'. 누구 반지야?", "img": "wife holding phone toward kim, serious face, close-up"},
+    {"who": "kim", "line": "다음 주… 우리 결혼 10주년이잖아. 형님은 금은방 사장님이야.", "img": "kim shyly holding a small red ring box, blushing, embarrassed smile"},
+    {"who": "wife", "line": "…그럼 조기 축구는 왜 나왔는데?", "img": "wife trying not to smile, lips trembling, tears in eyes, touched but holding it in"},
+    {"who": "kim", "punch": true, "line": "거기까진… 생각 못 했어.", "img": "kim scratching head, goofy embarrassed face, wife bursting into laughter behind him"},
+    {"who": "narrator", "line": "꿀팁. 차에 블루투스 연결할 땐 '문자 읽어 주기'부터 꺼 두세요. 서프라이즈가 살아남습니다.", "img": "kim and wife laughing together in the car, warm sunset, heart symbols"}
+  ]
+}

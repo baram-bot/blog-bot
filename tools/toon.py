@@ -34,7 +34,7 @@ def voice(text, who, path):
     c = EP["cast"].get(who, {})
     if GKEY:
         body = {"input": {"text": text}, "voice": {"languageCode": "ko-KR", "name": f"ko-KR-Chirp3-HD-{c.get('voice', 'Orus')}"},
-                "audioConfig": {"audioEncoding": "MP3"}}
+                "audioConfig": {"audioEncoding": "MP3", "speakingRate": c.get("rate", 1.1)}}
         try:
             r = requests.post("https://texttospeech.googleapis.com/v1/text:synthesize", params={"key": GKEY}, json=body, timeout=60)
             if r.ok:
@@ -52,8 +52,8 @@ def voice(text, who, path):
 
 
 def picture(p, i, path):
-    look = " ".join(c["look"] for k, c in EP["cast"].items() if c.get("look") and k in (p["img"] + " " + p["who"]))
-    prompt = f"{EP['style']}. {look}. Scene: {p['img']}"
+    look = "; ".join(f"{k} is {c['look']}" for k, c in EP["cast"].items() if c.get("look") and k in (p["img"] + " " + p["who"]))
+    prompt = f"{EP['style']}. Characters (keep exact same clothes): {look}. Scene: {p['img']}"
     if not ms.cloudflare_image(prompt, path, 1000 + i):
         ms.gradient_bg(path, i)
 
@@ -80,6 +80,13 @@ def frame(p, img_path, dst):
     y0 = 1340
     if p["who"] == "narrator":
         d.rounded_rectangle([50, y0, W - 50, y0 + 70 + 92 * len(lines)], 20, fill=(255, 236, 150), outline=(20, 20, 20), width=5)
+    elif c.get("box") == "screen":
+        d.rounded_rectangle([50, y0, W - 50, y0 + 150 + 92 * len(lines)], 24, fill=(30, 60, 120), outline=(20, 20, 20), width=5)
+        d.text((W // 2, y0 + 50), "[ " + c.get("name", "") + " ]", font=ms.font(42), fill=(140, 200, 255), anchor="mm")
+        for k, ln in enumerate(lines):
+            d.text((W // 2, y0 + 140 + 92 * k), ln, font=ms.font(66), fill="white", anchor="mm")
+        canvas.save(dst, quality=93)
+        return
     else:
         d.rounded_rectangle([50, y0 + 40, W - 50, y0 + 110 + 92 * len(lines)], 50, fill="white", outline=(20, 20, 20), width=6)
         d.polygon([(200, y0 + 44), (240, y0 - 10), (280, y0 + 44)], fill="white", outline=(20, 20, 20))
@@ -98,9 +105,16 @@ for i, p in enumerate(EP["panels"]):
     picture(p, i, raw)
     frame(p, raw, fr)
     voice(p["line"], p["who"], au)
-    dur = ms.duration(au) + 0.35
+    if p.get("sfx") == "ding":  # 띵동 효과음을 앞에 붙임
+        ding = os.path.join(OUT, f"ding{i}.mp3")
+        run(["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=f=1318:d=0.18", "-f", "lavfi", "-i", "sine=f=988:d=0.35",
+             "-filter_complex", "[0][1]concat=n=2:v=0:a=1,volume=0.5,apad=pad_dur=0.25", "-ar", "24000", "-ac", "1", ding])
+        both = os.path.join(OUT, f"b{i}.mp3")
+        run(["ffmpeg", "-y", "-i", ding, "-i", au, "-filter_complex", "[0]aresample=24000,aformat=channel_layouts=mono[x];[1]aresample=24000,aformat=channel_layouts=mono[y];[x][y]concat=n=2:v=0:a=1", "-ar", "24000", both])
+        au = both
+    dur = ms.duration(au) + 0.35 + float(p.get("pause", 0))
     run(["ffmpeg", "-y", "-loop", "1", "-i", fr, "-i", au, "-filter_complex",
-         f"[0:v]scale={W}:{H},zoompan=z='min(zoom+0.0006,1.04)':d={int(dur * 30)}:s={W}x{H}:fps=30[v];[1:a]apad=pad_dur=0.35[a]",
+         f"[0:v]scale={W}:{H},zoompan=z='{"min(zoom+0.004,1.12)" if p.get("punch") else "min(zoom+0.0006,1.04)"}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(dur * 30)}:s={W}x{H}:fps=30[v];[1:a]apad[a]",
          "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-ar", "44100", "-ac", "2", mp])
     parts.append(mp)
