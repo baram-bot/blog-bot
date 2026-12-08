@@ -486,6 +486,20 @@ def publish_queued(state, today, dry_run):
     category = str(obj.get("category", "")).strip()
     link = None if category in NO_LINK_CATEGORIES else pick_link({"category": category}, state)
     content = assemble(article, photo, link, notice=str(obj.get("notice", "")).strip() or None)
+    cta = obj.get("cta") or {}
+    if cta.get("url", "").startswith("https://"):  # 제휴(CPA) 상담 링크: 맨 위 대가성 표시 + 본문 아래 신청 버튼
+        disclose = ('<p style="font-size:15px;font-weight:bold;color:#c0392b;background:#fff3f0;'
+                    'border:1px solid #f5c6bd;border-radius:8px;padding:10px 14px;margin:0 0 18px">'
+                    f'📢 [광고] {html.escape(cta.get("disclosure", "이 포스팅은 제휴 활동의 일환으로 수수료를 지급받습니다."))}</p>')
+        box = ('<div style="border:2px solid #2e86de;border-radius:12px;padding:18px;margin:28px 0;background:#f2f8ff;text-align:center">'
+               f'<p style="margin:0 0 8px;font-weight:bold;font-size:17px">{html.escape(cta.get("title", "무료 상담 신청"))}</p>'
+               f'<p style="margin:0 0 14px">{html.escape(cta.get("desc", ""))}</p>'
+               f'<a href="{html.escape(cta["url"])}" rel="sponsored nofollow noopener" target="_blank" '
+               'style="display:inline-block;background:#2e86de;color:#fff;font-weight:bold;padding:12px 22px;border-radius:8px;text-decoration:none">'
+               f'{html.escape(cta.get("button", "무료 상담 신청하기"))} &rarr;</a></div>')
+        content = disclose + "\n" + content
+        marker = '<div style="border:1px solid #f0d9c4'
+        content = content.replace(marker, box + "\n" + marker, 1) if marker in content else content + "\n" + box
     if dry_run:
         with open(os.path.join(ROOT, "preview.html"), "w", encoding="utf-8") as f:
             f.write(f"<h1>{html.escape(article['title'])}</h1>\n{content}")
