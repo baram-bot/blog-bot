@@ -113,7 +113,8 @@ run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(OUT, "list
 secs = ms.duration(final)
 print(f"[완료] {final} {secs:.1f}초 / 그림: {ms.IMG_LOG}")
 
-tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+tok = ms.bot_token()
+chat = ms.chat_id() if tok else ""
 if tok and chat:
     with open(final, "rb") as f:
         r = requests.post(f"https://api.telegram.org/bot{tok}/sendVideo", timeout=300,

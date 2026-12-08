@@ -22,6 +22,7 @@ jobs:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           CF_ACCOUNT_ID: "4f8474c742bb6437d092782e2a9fd5be"
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          SHORTS_BOT_TOKEN: ${{ secrets.SHORTS_BOT_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -u tools/toon.py
