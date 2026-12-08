@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       ep: {description: "회차 파일", default: "data/toon/ep01.json"}
+permissions:
+  contents: write
 jobs:
   toon:
     runs-on: ubuntu-latest
@@ -26,6 +28,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -u tools/toon.py
+      - name: 미리보기 영상을 별도 브랜치에 보관 (Claude가 받아서 채팅에 보여 주기용)
+        run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git checkout -q -b preview-${{ github.run_id }}
+          git add -f out/toon.mp4 && git commit -qm "toon preview" && git push -q origin preview-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
