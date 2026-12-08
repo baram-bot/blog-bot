@@ -1,0 +1,32 @@
+name: toon-preview
+# 썰 만화(컷툰) 쇼츠 미리보기 — 무료(그림 Cloudflare, 목소리 구글 무료 한도). 업로드 없이 텔레그램으로만 보냄
+on:
+  workflow_dispatch:
+    inputs:
+      ep: {description: "회차 파일", default: "data/toon/ep01.json"}
+jobs:
+  toon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk > /dev/null
+          pip install -q edge-tts requests pillow
+      - env:
+          TOON_EP: ${{ inputs.ep }}
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          CF_ACCOUNT_ID: "4f8474c742bb6437d092782e2a9fd5be"
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -u tools/toon.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: toon
+          path: out/
