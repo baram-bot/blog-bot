@@ -1,0 +1,1605 @@
+{
+  "title": "하숙생이 보낸 5억, 은인의 정체",
+  "voice": "ko-KR-SunHiNeural",
+  "category": "⑨ 오래전 은혜를 입은 사람의 보은·은인의 정체(철거 앞둔 언덕 하숙집, 1983년 곗돈 300만 원과 도둑 누명, 사십 년 만에 돌아온 금반지, 고물상 창고의 연탄 리어카와 갚음 수첩, 칼로 잘린 하숙 장부 한 장, 달섬 우체국 전신환 영수증, 털장갑)",
+  "twists": [
+    "정체 반전: 사십 년 내내 퉁명스럽던 옆집 고물상 배영감이 사실 쫓겨난 하숙생 태호의 40년 연락 대리인이었고, 5억은 태호가 평생 일군 염전 보상금 전부였다",
+    "가해자·피해자 뒤바뀜: 남편의 일기장에서 곗돈 300만 원을 꺼내고 하숙생에게 도둑 누명을 씌운 사람이 바로 평생 정직하다 믿었던 남편 박만수였다는 고백이 나온다",
+    "숨겨진 편지: 달섬 선착장에서 태호가 건넨 남편의 편지—남편은 그 돈을 태호 어머니 수술비로 보내고 아이가 빚쟁이로 살지 않도록 일부러 도둑을 만들었으며, 십 년 동안 밤마다 연탄을 날라 곗돈을 갚은 진짜 은인이었다"
+  ],
+  "thumbnail_text": "도둑 누명 하숙생의 5억",
+  "thumbnail_sub": "40년 만에 돌아온 돈",
+  "thumbnail_prompt": "Elderly Korean woman in her seventies on the right side, tears in her shocked eyes, clutching a small gold ring, dim winter boarding house room behind her",
+  "ending": "따뜻한",
+  "from_short": "",
+  "chapters": [
+    {
+      "title": "1장. 철거 전날의 봉투",
+      "image_prompts": [
+        "Torn eviction notice fluttering on the old wooden gate of a hillside Korean boarding house in early winter, an elderly woman's wrinkled hands holding a white envelope and a small gold ring",
+        "A frozen persimmon tree with a few dried fruits left for magpies in a small Korean courtyard, grey December sky, a black-coated woman seen from behind at the gate"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "철거 딱지가 붙은 대문 앞에서, 일흔넷 오말순 할머니는 하얀 봉투를 받아 든 채 그대로 얼어붙었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "봉투 안에는 5억 원 증여 서류와, 사십 년 전 떠나보낸 금반지 하나가 들어 있었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "오말순 여사님 맞으시죠. 1983년 이 집 7번 방에 살던 분이 보내셨습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "7번 방이요? 그 방에 살던 아이는 도둑 누명을 쓰고 쫓겨났는데요."
+            },
+            {
+              "who": "woman",
+              "text": "그분이 그러셨습니다. 그날 밤 사라진 300만 원은 자기가 가져간 게 아니라고요."
+            },
+            {
+              "who": "narrator",
+              "text": "쫓겨난 하숙생은 왜 5억을 보냈을까요. 그날 밤 돈은 누가 가져갔을까요. 이 일의 진실은 이야기 마지막에 밝혀집니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "12월 초, 충주 언덕배기 청솔 하숙집. 마당 감나무에는 까치밥 몇 알이 얼어붙어 있었고, 담벼락에는 철거 예정 통지문이 바람에 펄럭였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "변호사라고 자신을 밝힌 여자는 검은 코트 깃을 여미며 명함을 내밀었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "언덕 아래로는 이미 이사를 마친 빈집들이 창문도 없이 서 있었고, 어디선가 포클레인 소리가 낮게 울렸습니다. 사십 년 넘게 하숙생 수백 명이 드나들던 이 집도 열흘 뒤면 사라질 운명이었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "저는 한소영 변호사입니다. 증여하신 분 성함은 강태호 씨로 되어 있습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "태호. 그래요, 태호였지요. 섬에서 올라온, 말수 적고 눈이 맑던 아이."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니의 손끝이 떨렸습니다. 금반지 안쪽에는 만수 말순 1972, 결혼하던 해의 글씨가 희미하게 남아 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "이 반지는 내가 그 아이한테 쥐여 준 거예요. 차비 하라고, 팔아서 쓰라고 줬는데."
+            },
+            {
+              "who": "woman",
+              "text": "팔지 않고 사십 년을 갖고 계셨답니다. 그리고 조건이 하나 있습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "조건이요?"
+            },
+            {
+              "who": "woman",
+              "text": "12월 24일 정오, 전라남도 달섬 선착장으로 여사님이 직접 오셔야 합니다. 그래야 돈이 전달됩니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때였습니다. 골목 아래에서 낡은 승용차 한 대가 덜컹거리며 올라왔습니다. 아들 박정민과 며느리 윤혜진이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정민은 쉰을 바라보는 나이에도 어머니 집에 올 때면 늘 빈손이었습니다. 그런 아들이 이번 주에만 벌써 세 번째 찾아온 참이었습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 추운데 밖에서 뭐 하세요. 이분은 누구세요."
+            },
+            {
+              "who": "woman",
+              "text": "오 여사님께 5억 원 증여 건으로 찾아뵈었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "5억이라는 말이 떨어지자, 아들의 얼굴이 하얗게 질렸다가 금세 붉어졌습니다. 며느리는 아무 말 없이 서류 쪽으로 시선을 박았습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "어머님, 5억이요? 그런 큰돈을 누가 왜 어머님께 보내요."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 이거 진짜예요? 장난 아니고요?"
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그 순간, 옆집 고물상 담 너머에서 쉰 목소리가 날아왔습니다. 동네에서 가장 무뚝뚝하다는 배영수 영감이었습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "말순 씨, 연탄 두 장 문 앞에 놔뒀소. 남의 돈 얘기는 대문 닫고 하시오."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니는 반지를 꼭 쥐었습니다. 사십 년 전 눈 오던 그 밤이, 손바닥 안에서 다시 차갑게 살아나고 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2장. 눈 오던 밤의 곗돈",
+      "image_prompts": [
+        "Old Korean boarding house ledger book opened on a low wooden table under a dim lamp, faded handwriting, a cup of barley tea, winter night",
+        "Snow falling at night on a small rural Korean bus stop in 1983, a young man in a worn coat seen from behind holding a lunch box and knitted gloves"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤, 할머니는 잠을 이루지 못했습니다. 장롱 위에서 낡은 하숙 장부를 꺼내자, 1983년의 겨울이 펼쳐졌습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그해 겨울로 돌아가 볼까요. 청솔 하숙집에는 방이 아홉 개, 대학생 아홉이 살았습니다. 새벽마다 연탄 가는 냄새와 된장국 끓는 소리로 하루가 시작됐지요."
+            },
+            {
+              "who": "narrator",
+              "text": "방문마다 할머니가 붓으로 쓴 번호표가 붙어 있었고, 마루 끝 7번 방은 외풍이 가장 센 방이라 하숙비가 제일 쌌습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그해 12월, 남편 박만수는 동네 번영회 계주였습니다. 계원 열두 집이 모은 곗돈 300만 원이 안방 쌀뒤주 속 보자기에 들어 있었습니다."
+            },
+            {
+              "who": "man",
+              "text": "여보, 이 돈은 내일 아침 곗날까지 절대 손대면 안 돼. 열두 집 살림이 달린 돈이야."
+            },
+            {
+              "who": "grandma",
+              "text": "알아요. 뒤주 문 꼭 잠가 둘게요. 당신이나 술 드시고 오지 마세요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그 무렵 7번 방 강태호는 섬에서 올라온 법대생이었습니다. 하숙비가 넉 달째 밀려 있었지만, 새벽마다 마당 눈을 제일 먼저 쓸어 놓는 아이였습니다."
+            },
+            {
+              "who": "young_man",
+              "text": "아주머니, 하숙비는 꼭 갚겠습니다. 섬에 계신 어머니가 좀 편찮으셔서요."
+            },
+            {
+              "who": "grandma",
+              "text": "갚는 건 나중 일이고, 밥이나 든든히 먹어. 공부하는 사람이 굶으면 안 돼."
+            },
+            {
+              "who": "young_man",
+              "text": "어머니가 수술을 받으셔야 한대요. 저는 아무래도 학교를 그만둬야 할 것 같습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "그런 소리 마라. 너 판사 된다고 했잖니. 방법이 있을 거다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그리고 곗날 아침, 뒤주 속 보자기가 텅 비어 있었습니다. 남편의 얼굴이 잿빛으로 변했지요."
+            },
+            {
+              "who": "man",
+              "text": "어젯밤 안방 앞을 지나간 사람이 누구야. 7번 방, 너 새벽 두 시에 마루에 있었지."
+            },
+            {
+              "who": "young_man",
+              "text": "사장님, 저는 물 마시러 나왔을 뿐입니다."
+            },
+            {
+              "who": "man",
+              "text": "하숙비 넉 달 밀린 놈이 무슨 말이 많아. 오늘 당장 짐 싸서 나가."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다른 하숙생들은 고개를 돌렸고, 태호는 더는 변명하지 않았습니다. 그게 이상했습니다. 억울한 사람이라면 더 소리쳤을 텐데, 그 아이는 남편의 눈만 가만히 바라보았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "남편도 이상했습니다. 평소라면 파출소부터 갔을 사람이, 끝내 경찰을 부르지 않았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그날 남편은 하루 종일 마당에서 담배만 태웠습니다. 할머니가 말을 걸어도 대답하지 않았지요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤, 눈이 발목까지 쌓였습니다. 할머니는 버스 정류장까지 몰래 따라 나가, 털장갑과 도시락, 그리고 손가락에서 빼낸 금반지를 쥐여 주었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "이거 팔아서 차비 하고, 어머니 약이라도 사 드려. 나는 너 안 믿는다. 도둑이라고 안 믿어."
+            },
+            {
+              "who": "young_man",
+              "text": "아주머니, 이 은혜는 평생 안 잊겠습니다. 사장님도 원망하지 않겠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "태호는 장갑을 끼지 않고 품에 넣었습니다. 버스가 떠날 때까지, 그 아이는 하숙집 쪽을 향해 오래 고개를 숙이고 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "원망하지 않겠다는 그 말. 그때는 그저 착한 아이의 인사인 줄만 알았습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3장. 아들의 2억 8천",
+      "image_prompts": [
+        "Steam rising from a small pot of barley tea on an old gas stove in a modest Korean kitchen, morning light, two cups on a worn table",
+        "Cluttered small Korean scrap yard in winter with stacked flattened cardboard, an old coal briquette stove, and a styrofoam box of dried anchovies"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다음 날 아침, 하숙집 부엌에는 보리차 끓는 냄새 대신 무거운 침묵이 감돌았습니다. 아들 내외가 아침 일찍 다시 찾아온 겁니다."
+            },
+            {
+              "who": "narrator",
+              "text": "아들은 넥타이도 매지 않은 채였고, 며칠 면도를 못 한 얼굴이었습니다. 식탁에 올린 손가락이 쉬지 않고 탁자를 두드렸습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 솔직히 말할게요. 제가 친구 사업에 보증을 섰다가 2억 8천을 떠안았어요."
+            },
+            {
+              "who": "grandma",
+              "text": "2억 8천? 너 그걸 왜 이제야 말하니."
+            },
+            {
+              "who": "son",
+              "text": "다음 달까지 못 갚으면 우리 아파트가 경매로 넘어가요. 그 5억, 하늘이 도운 거예요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "어머님, 이 집도 곧 헐리잖아요. 입주권 나오면 저희 명의로 돌려 주시고, 어머님은 좋은 요양원으로 모실게요."
+            },
+            {
+              "who": "grandma",
+              "text": "요양원? 내 발로 멀쩡히 걷는데 요양원은 무슨."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "다 어머님 편하시라고 드리는 말씀이에요."
+            },
+            {
+              "who": "narrator",
+              "text": "며느리의 말투는 늘 이렇게 차가웠습니다. 할머니는 식은 보리차 잔만 두 손으로 감쌌습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때 열일곱 살 손녀 서윤이 부엌 문턱에 서서 할머니 손을 잡았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "서윤은 집안에서 유일하게 할머니 편을 드는 아이였습니다. 주말마다 버스를 두 번 갈아타고 언덕집에 와서 할머니 약봉지를 챙겼지요."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 그 반지 저도 보여 주세요. 진짜 사십 년 동안 안 팔았대요?"
+            },
+            {
+              "who": "grandma",
+              "text": "그래. 안쪽 글씨가 그대로야. 네 할아버지랑 결혼할 때 맞춘 거란다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "오후가 되자 할머니는 옆집 고물상으로 폐지를 들고 갔습니다. 배영감은 언제나처럼 퉁명스러웠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "고물상 마당에는 납작하게 눌린 상자들이 키보다 높이 쌓여 있었고, 녹슨 난로 위 주전자가 쉭쉭 소리를 냈습니다. 배영감은 이 동네에서 사십오 년째 고물상을 하는 홀아비였습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "폐지는 접어서 가져오라고 몇 번을 말하오. 그리고 그 5억, 함부로 떠벌리지 마시오."
+            },
+            {
+              "who": "grandma",
+              "text": "영감님이 그걸 어떻게 알아요. 어제 담 너머로 엿들으셨어요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "엿듣기는. 귀가 있으니 들리지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니는 고물상 구석을 보다 멈칫했습니다. 스티로폼 상자 하나에 달섬 수협 마른멸치라는 도장이 찍혀 있었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "영감님, 달섬 멸치를 어디서 받으셨어요. 거긴 태호 고향인데."
+            },
+            {
+              "who": "grandpa",
+              "text": "멸치가 다 거기서 거기지. 설마다 아는 사람이 보내 주는 거요."
+            },
+            {
+              "who": "narrator",
+              "text": "영감은 고개를 돌렸지만, 귀 끝이 빨갛게 달아올라 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니는 그제야 떠올렸습니다. 사십 년 동안 설 무렵이면, 대문 앞에 늘 이름 없는 멸치 한 상자가 놓여 있었다는 것을. 겨울이면 누가 놓고 갔는지 모를 연탄이 쌓여 있었다는 것을."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "엄마, 변호사한테 전화해 봤어요. 대리인이 있으면 엄마 대신 제가 섬에 가도 될 거래요. 위임장만 써 주세요."
+            },
+            {
+              "who": "grandma",
+              "text": "정민아, 그 돈이 무슨 돈인지도 모르고 받을 생각부터 하니."
+            },
+            {
+              "who": "son",
+              "text": "무슨 돈이면 어때요. 엄마한테 준다잖아요."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니는 대답 대신 반지를 다시 손가락에 끼웠습니다. 그런데 변호사가 남기고 간 서류 맨 아래 칸에, 처음엔 보지 못한 이름 하나가 적혀 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4장. 서류 속 대리인",
+      "image_prompts": [
+        "Elderly hands with reading glasses tracing a line on an official document on a kitchen table, warm lamp light, a gold ring beside it",
+        "A bundle of yellowed old letters tied with twine pulled from a wooden drawer in a dim scrap shop, a small coal stove glowing nearby"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "돋보기를 쓴 할머니의 눈이 서류 맨 아래 칸에서 멈췄습니다. 연락 대리인, 배영수. 옆집 고물상 영감의 이름이었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "서윤아, 이거 할머니가 잘못 본 거 아니지? 배영수, 맞지?"
+            },
+            {
+              "who": "grandchild",
+              "text": "맞아요, 할머니. 연락 대리인 배영수. 전화번호도 옆집 고물상 번호예요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니는 슬리퍼를 끌고 그대로 고물상으로 갔습니다. 영감은 난로 앞에서 고장 난 라디오를 고치고 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "고물상 안은 쇠 냄새와 기름 냄새가 뒤섞여 있었고, 라디오에서는 지직거리는 잡음만 흘러나왔습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "영감님. 사십 년 동안 나한테 퉁명스럽게만 굴던 양반이, 태호 대리인이라고요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "결국 봤구먼. 그 변호사가 서류를 너무 꼼꼼히 쓰는 사람이라서."
+            },
+            {
+              "who": "grandma",
+              "text": "언제부터예요. 언제부터 태호랑 연락했어요."
+            },
+            {
+              "who": "grandpa",
+              "text": "1984년 봄부터. 그 아이가 섬에서 편지를 보내왔소. 아주머니 소식만 좀 알려 달라고."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "영감은 서랍에서 노끈으로 묶은 편지 뭉치를 꺼냈습니다. 누렇게 바랜 봉투마다 달섬 우체국 소인이 찍혀 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "편지는 백 통이 넘어 보였습니다. 맨 위 봉투의 날짜는 1984년 3월, 맨 아래는 바로 지난달이었습니다. 사십 년 동안 한 해도 거르지 않은 편지였습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "설마다 대문 앞 멸치도, 겨울마다 놓인 연탄도, 반은 그 아이가 보낸 거요. 나는 심부름꾼이었고."
+            },
+            {
+              "who": "grandma",
+              "text": "그럼 왜 말을 안 했어요. 내가 그 아이를 얼마나 걱정했는데."
+            },
+            {
+              "who": "grandpa",
+              "text": "형님이 입 다물라 했소. 죽을 때까지 말순 씨한테는 말하지 말라고."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "형님. 영감이 형님이라고 부르는 사람은 세상에 단 한 명뿐이었습니다. 1995년에 세상을 떠난 남편, 박만수였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "남편은 정 많고 고집 센 사람이었습니다. 한번 한 약속은 손해를 보더라도 끝까지 지키는 사람이었지요. 그래서 더 알 수가 없었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "우리 그 양반이요? 태호를 내쫓은 사람이 우리 양반인데, 그 사람이 왜 입을 막아요."
+            },
+            {
+              "who": "grandpa",
+              "text": "그건 내 입으로 할 얘기가 아니오. 그리고 하나 더 알아 두시오. 그 5억, 태호가 쉽게 번 돈이 아니오."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 저녁, 한소영 변호사에게서 전화가 걸려 왔습니다. 목소리가 무척 조심스러웠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "창밖에는 진눈깨비가 내리기 시작했고, 할머니는 전화기 줄을 손가락에 감았다 풀었다 했습니다."
+            },
+            {
+              "who": "woman",
+              "text": "여사님, 미리 말씀드리지 못한 게 있습니다. 강태호 씨는 큰 부자가 아닙니다. 섬에서 평생 작은 염전을 하셨어요."
+            },
+            {
+              "who": "grandma",
+              "text": "그럼 5억은 어디서 나온 돈이에요."
+            },
+            {
+              "who": "woman",
+              "text": "염전 땅이 해상 풍력 단지로 수용되면서 받은 보상금입니다. 남은 재산 거의 전부를 여사님께 보내시는 거예요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "한 사람이 평생 일군 전부. 할머니는 수화기를 든 채 방바닥에 주저앉았습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "그 아이가 왜. 나는 반지 하나 준 것밖에 없는데. 우리 양반은 그 아이를 도둑으로 내쫓았는데."
+            },
+            {
+              "who": "woman",
+              "text": "그분이 하나 더 꼭 전해 달라고 하셨습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "변호사의 마지막 한마디가, 사십 년 묵은 겨울을 다시 흔들어 놓았습니다."
+            },
+            {
+              "who": "woman",
+              "text": "그날 밤 곗돈을 가져간 사람이 누구인지, 영수 아저씨가 알고 있다고요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5장. 잘려 나간 장부",
+      "image_prompts": [
+        "Dusty attic in an old Korean house lit by a flashlight beam, a stack of twelve worn ledger books, one opened with a page cleanly cut out",
+        "A woman in her forties seen from the side sitting alone at a kitchen table at dusk, her rough hands folded, a mother's hand resting on hers"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니는 그날 밤 다락에서 먼지 쌓인 하숙 장부 열두 권을 모두 꺼냈습니다. 손녀 서윤이 손전등을 비췄습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "다락에서는 사십 년 묵은 먼지 냄새가 났고, 서까래 사이로 찬바람이 새어 들었습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 1983년 장부는 이거예요. 그런데 12월 장이 이상해요."
+            },
+            {
+              "who": "grandma",
+              "text": "뭐가 이상한데."
+            },
+            {
+              "who": "grandchild",
+              "text": "12월 20일 다음 장이 반듯하게 잘려 나갔어요. 찢은 게 아니라 칼로 자른 거예요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "장부 글씨는 모두 할머니 글씨였지만, 잘린 자리 바로 앞 장 귀퉁이에만 남편의 굵은 연필 글씨가 남아 있었습니다. 칠 번, 섬, 이십일 일."
+            },
+            {
+              "who": "grandma",
+              "text": "이건 그 양반 글씨야. 장부는 평생 내가 썼는데, 왜 여기만 그 사람 글씨가 있을까."
+            },
+            {
+              "who": "grandchild",
+              "text": "칠 번은 7번 방이고, 섬은 태호 할아버지 고향이고, 이십일 일은 날짜 같아요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "이튿날 아침, 아들 정민이 위임장 서류를 들고 다시 찾아왔습니다. 이번엔 목소리가 한층 날카로웠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "아들의 구두에는 진흙이 말라붙어 있었습니다. 밤새 어디를 헤매다 온 얼굴이었습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 섬까지 가시면 몸살 나세요. 제가 가서 받아 올게요. 도장만 찍어 주세요."
+            },
+            {
+              "who": "grandma",
+              "text": "정민아, 이 돈은 받을지 말지도 아직 모른다. 그 아이가 평생 일군 전부래."
+            },
+            {
+              "who": "son",
+              "text": "엄마는 남의 자식 사정만 중요하고, 엄마 아들 집 넘어가는 건 안 보이세요?"
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "아들이 대문을 쾅 닫고 나간 뒤, 며느리 혜진이 혼자 남아 부엌 식탁에 앉았습니다. 한참을 망설이다 입을 열었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "혜진은 앞치마 끈만 만지작거렸습니다. 결혼하고 이십 년, 시어머니 앞에서 먼저 속 얘기를 꺼낸 건 처음이었습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "어머님, 저 그이랑 이혼할 생각이에요. 보증 선 거, 저한테 일 년 넘게 숨겼어요."
+            },
+            {
+              "who": "grandma",
+              "text": "혜진아, 그래도 애 아빠다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "아이 학원비 통장까지 손댔어요. 저는 이제 그 사람 말을 못 믿겠어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니는 며느리의 손을 처음으로 오래 잡아 보았습니다. 늘 차갑게만 느껴졌던 손이 뜻밖에 거칠었습니다. 마트 계산대에서 십 년을 일한 손이었습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "요양원 얘기도 사실은, 어머님 혼자 이 언덕집에서 겨울 나시는 게 무서워서 그랬어요. 작년에 빙판에서 넘어지셨잖아요."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "말을 예쁘게 못 해서 죄송해요. 저는 원래 이렇게밖에 말을 못 해요."
+            },
+            {
+              "who": "grandma",
+              "text": "너도 참 말 못하는 사람이구나. 우리 집 양반이 꼭 그랬다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 오후, 서윤이 숨이 턱에 닿아 달려 들어왔습니다. 손에는 녹슨 열쇠 하나가 들려 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "열쇠에는 붉은 녹이 덕지덕지 앉아 있었고, 낡은 이름표에는 희미하게 공구함이라고 적혀 있었습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 배 할아버지 고물상 창고에서 할아버지 이름이 적힌 리어카를 찾았어요. 손잡이에 이 열쇠가 묶여 있었어요."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니의 손에서 행주가 툭 떨어졌습니다. 남편이 세상을 떠난 뒤 감쪽같이 사라졌던, 바로 그 리어카였습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6장. 밤마다 끌던 리어카",
+      "image_prompts": [
+        "A rusty old coal briquette handcart standing in a dim storage shed covered in cobwebs, winter light through a cracked wooden door",
+        "A small worn pocket notebook with columns of handwritten names and numbers lying open on a rusty metal toolbox, an elderly hand beside it"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "고물상 창고 한쪽, 거미줄 사이로 녹슨 연탄 리어카 한 대가 서 있었습니다. 손잡이에는 흰 페인트로 박만수, 세 글자가 적혀 있었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "이건 우리 그 양반 리어카예요. 영감님, 이게 왜 여기 있어요."
+            },
+            {
+              "who": "grandpa",
+              "text": "형님이 세상 떠나기 전에 나한테 맡겼소. 버리지도 말고, 말순 씨 눈에 띄게도 하지 말라고."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니의 기억이 그해 겨울 이후로 흘러갔습니다. 1984년부터 남편은 밤마다 늦게 들어왔습니다. 손톱 밑은 늘 새까맸고, 몸에서는 연탄 냄새가 났습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 시절로 잠시 돌아가 볼까요. 1986년 겨울, 자정이 넘은 안방이었습니다. 문풍지가 바람에 떨고 있었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "당신 요즘 어디서 이렇게 늦게 와요. 손은 또 왜 이렇게 까매요."
+            },
+            {
+              "who": "man",
+              "text": "번영회 일 좀 도와주고 왔어. 신경 쓰지 말고 먼저 자."
+            },
+            {
+              "who": "grandma",
+              "text": "번영회 일을 몇 년째 밤에만 해요?"
+            },
+            {
+              "who": "man",
+              "text": "말순아, 나 믿지? 그럼 묻지 마. 언젠가 다 말해 줄게."
+            },
+            {
+              "who": "narrator",
+              "text": "그 언젠가는 끝내 오지 않았습니다. 남편은 1995년 봄, 말 한마디 남기지 못하고 갑자기 쓰러졌습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "서윤이 녹슨 열쇠로 리어카 아래 철제 공구함을 열었습니다. 끼익, 녹 부서지는 소리와 함께 손바닥만 한 수첩 한 권이 나왔습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 수첩이에요. 사람 이름이랑 숫자가 잔뜩 적혀 있어요. 김씨네 25만 원, 정육점 25만 원."
+            },
+            {
+              "who": "grandma",
+              "text": "그거 번영회 계원 이름들이다. 열두 집, 그해 곗돈 넣은 집들이야."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "수첩 맨 앞장에는 굵은 연필로 이렇게 적혀 있었습니다. 1984년 1월부터, 연탄 배달 품삯으로 갚음."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 마지막 장에 동그라미가 열두 개 다 쳐져 있어요. 1993년 12월, 다 갚음."
+            },
+            {
+              "who": "grandma",
+              "text": "다 갚음이라니. 그 돈을 왜 우리 양반이 갚아. 곗돈은 태호가 가져간 걸로 다 끝난 일인데."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니는 수첩을 몇 번이고 넘겼습니다. 한 장 한 장마다 날짜와 연탄 장수, 그리고 갚은 금액이 꼼꼼히 적혀 있었습니다. 연탄 한 장 나르고 받은 품삯이 모여 300만 원이 되기까지, 꼬박 십 년이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "배영감은 난로에 장작 하나를 더 넣고 오래 침묵했습니다. 탁탁 장작 튀는 소리만 창고를 채웠습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "십 년이오. 형님이랑 나랑 십 년을 밤마다 연탄을 날랐소. 계원들한테는 곗돈 잃어버린 게 미안해서 갚는다고 했지."
+            },
+            {
+              "who": "grandma",
+              "text": "그럼 계원들은 다 알았어요? 나만 몰랐어요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "계원들은 형님이 의리로 갚는 줄로만 알았소. 진짜 이유는 나 하나만 알았고."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니의 입술이 하얗게 말랐습니다. 사십 년 동안 할머니는 남편을 원망한 적이 있었습니다. 그 착한 아이를 매정하게 내쫓은 사람이라고."
+            },
+            {
+              "who": "narrator",
+              "text": "그런데 그 남편이, 누구에게도 들키지 않게 십 년 동안 밤마다 연탄을 날랐습니다. 대체 무엇을, 누구 대신 갚고 있었던 걸까요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7장. 터미널의 흑백 사진",
+      "image_prompts": [
+        "A quiet law office at dusk with an old black and white photograph lying on a desk, a man's hand hovering over it, city lights outside",
+        "An old rural Korean intercity bus terminal at dawn in 1983, falling snow, two men seen from behind beside a bus, one handing a thick envelope"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "같은 날, 아들 정민은 어머니 몰래 시내의 한소영 변호사 사무실을 찾아갔습니다. 엘리베이터 거울 속 자기 얼굴이 낯설었습니다."
+            },
+            {
+              "who": "son",
+              "text": "어머니는 연세가 많으셔서 섬까지 못 가십니다. 제가 아들이니 대신 받겠습니다."
+            },
+            {
+              "who": "woman",
+              "text": "죄송하지만 안 됩니다. 강태호 씨 조건은 분명합니다. 오말순 여사님이 직접 오셔야 합니다."
+            },
+            {
+              "who": "son",
+              "text": "안 오시면요? 그럼 그 돈은 어떻게 되는데요."
+            },
+            {
+              "who": "woman",
+              "text": "달섬 분교의 장학 기금으로 들어갑니다. 섬 아이들 공부시키는 데 쓰입니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "남의 집 엄마한테 5억을 주겠다는 사람이, 정작 그 집 아들 사정은 모른 척합니까."
+            },
+            {
+              "who": "woman",
+              "text": "박정민 씨, 강태호 씨는 정민 씨를 압니다. 1983년 겨울, 다섯 살 정민 씨를 업어 키우다시피 했다고 하셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "정민은 말문이 막혔습니다. 어렴풋한 기억 하나가 떠올랐습니다. 눈 쌓인 마당에서 자기를 목말 태워 주던 키 큰 대학생 형. 그 형의 머리카락에서 나던 비누 냄새."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "변호사는 서랍에서 빛바랜 흑백 사진 한 장을 꺼냈습니다. 뒷면에는 충주 시외버스 터미널, 1983년 12월 21일 새벽이라고 적혀 있었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "강태호 씨가 이 사진을 정민 씨께 꼭 보여 드리라고 했습니다. 터미널 앞 사진관 주인이 우연히 찍어서 나중에 건네준 거랍니다."
+            },
+            {
+              "who": "son",
+              "text": "이건 우리 아버지잖아요. 태호 형을 내쫓은 다음 날, 아버지가 왜 터미널에 있어요."
+            },
+            {
+              "who": "narrator",
+              "text": "사진 속 젊은 아버지는 버스 앞에서 태호에게 두툼한 누런 봉투 하나를 건네고 있었습니다. 두 사람 다 웃지 않았습니다. 아버지의 어깨에는 눈이 수북이 쌓여 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤, 정민은 사진을 들고 하숙집 부엌으로 왔습니다. 식탁 위에는 아버지의 연탄 수첩이 펼쳐져 있었고, 할머니와 며느리, 손녀가 둘러앉아 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 이거 보세요. 아버지가 태호 형을 쫓아낸 다음 날 새벽에, 형한테 봉투를 줬어요."
+            },
+            {
+              "who": "grandma",
+              "text": "봉투? 무슨 봉투. 그날 새벽에 그 양반이 집에 없었던 건 맞다. 번영회 사람들 만나러 간다고 했는데."
+            },
+            {
+              "who": "son",
+              "text": "이상하잖아요. 도둑한테 돈을 쥐여 보내는 사람이 어딨어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "입막음이었던 거 아니에요? 뭔가를 덮으려고요."
+            },
+            {
+              "who": "narrator",
+              "text": "며느리의 말에 부엌이 얼어붙었습니다. 가장 듣기 싫은 말이었지만, 누구도 반박하지 못했습니다. 잘려 나간 장부, 십 년 동안 몰래 갚은 곗돈, 그리고 새벽 터미널의 봉투."
+            },
+            {
+              "who": "grandma",
+              "text": "그만해라. 그 양반은 그런 사람이 아니다."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니의 목소리는 단호했지만, 손에 쥔 찻잔이 가늘게 떨리고 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandchild",
+              "text": "할머니, 배 할아버지가 대문 밖에 와 계세요. 뭘 품에 꼭 안고 계세요."
+            },
+            {
+              "who": "narrator",
+              "text": "영감의 품에는 낡은 비닐에 싼 공책 한 권이 들려 있었습니다. 표지에는 남편의 글씨로 일기라는 두 글자가 적혀 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "8장. 남편의 일기장",
+      "image_prompts": [
+        "A worn diary wrapped in old plastic lying on a kitchen table beside a coal briquette stove with a steaming kettle, tense dim evening light",
+        "An elderly Korean woman seen from behind at a kitchen table, shoulders trembling, an open diary with heavy pencil handwriting under a single hanging bulb"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "영감은 공책을 식탁 위에 내려놓고도 한동안 손을 떼지 못했습니다. 연탄난로 위 주전자가 쉭쉭 김을 뿜었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "창밖에서는 철거를 앞둔 빈집들 사이로 바람이 휘파람 소리를 냈습니다. 식탁 위 백열등이 흔들릴 때마다 다섯 사람의 그림자가 벽에서 크게 출렁였습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "형님이 쓰러지기 전날 나한테 맡긴 거요. 말순 씨가 진실을 찾으러 오거든, 그때 주라고."
+            },
+            {
+              "who": "narrator",
+              "text": "영감의 거칠고 굵은 손가락이 비닐 매듭을 천천히 풀었습니다. 사십 년 동안 한 번도 풀지 않은 매듭이었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "나 혼자 읽을게요. 다들 잠깐만 나가 있어."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 저도 읽을래요. 제 아버지 일이에요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니는 떨리는 손으로 1983년 12월 20일 장을 펼쳤습니다. 굵은 연필 글씨가 종이가 패도록 꾹꾹 눌려 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그리고 그 장을 소리 내어 읽은 건, 할머니 자신이었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "오늘 밤, 내가 뒤주에서 곗돈 300만 원을 꺼냈다. 말순이는 모른다. 내일 아침 나는 7번 방 아이를 도둑으로 몰 것이다."
+            },
+            {
+              "who": "narrator",
+              "text": "부엌에서 숨소리마저 사라졌습니다. 할머니는 다음 줄을 읽다가 목이 메어 한참을 멈췄습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "그 아이는 아무 말도 하지 않을 것이다. 나는 평생 죄인으로 살겠다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "아버지가. 아버지가 가져가 놓고, 태호 형한테 뒤집어씌운 거예요?"
+            },
+            {
+              "who": "grandma",
+              "text": "아니야, 그럴 리가 없어. 그 양반이 남의 돈에 손댈 사람이 아니야."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "어머님, 잘린 장부, 터미널 봉투, 십 년 동안 몰래 갚은 곗돈. 다 맞아떨어져요."
+            },
+            {
+              "who": "narrator",
+              "text": "며느리의 목소리가 떨렸습니다. 사십 년 동안 할머니가 지켜 온 남편의 얼굴이, 그 한 장 앞에서 무너지고 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "평생 정직하다고 믿었던 사람. 아이들 앞에서 거짓말하면 안 된다고 회초리를 들던 사람. 그 사람이 스무 살 남짓한 하숙생에게 도둑 누명을 씌웠다니요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "영감님. 영감님 다 알았죠. 그 양반이 그 아이한테 누명 씌운 거."
+            },
+            {
+              "who": "grandpa",
+              "text": "알았소. 그날 새벽, 연탄 내리러 갔다가 형님이 뒤주에서 돈 꺼내는 걸 내가 봤으니까."
+            },
+            {
+              "who": "grandma",
+              "text": "그런데 왜 사십 년을 가만있었어요. 그 아이 인생이 어떻게 됐는데."
+            },
+            {
+              "who": "grandpa",
+              "text": "그 아이가 먼저 부탁했소. 절대 말하지 말아 달라고."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "누명을 쓴 사람이 오히려 입을 다물어 달라고 했다는 말. 할머니는 도무지 이해할 수 없었습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 그 돈 받지 마세요. 아버지가 그런 짓을 했는데, 우리가 무슨 낯으로 그 돈을 받아요."
+            },
+            {
+              "who": "narrator",
+              "text": "사흘 전까지 5억은 하늘이 도운 돈이라던 아들이었습니다. 그 아들의 눈가가 붉게 젖어 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "정민아, 나 섬에 갈 거다. 돈 받으러 가는 게 아니야. 그 아이한테 무릎 꿇으러 간다."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니가 일기장을 덮으려던 순간이었습니다. 맨 뒤 속표지에서 무언가 툭 떨어졌습니다. 누렇게 바랜 우체국 영수증 한 장이었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "9장. 달섬 우체국 영수증",
+      "image_prompts": [
+        "A faded old postal money order receipt held under a smartphone flashlight on a dark kitchen table at night, faint ink, warm glow",
+        "An elderly woman's lap covered with an old knitted wool vest in a dark Korean bedroom at night, moonlight through a paper window"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "영수증의 잉크는 거의 지워져 있었지만, 서윤이 휴대폰 불빛에 비춰 한 글자씩 읽어 냈습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "1983년 12월 21일, 충주 우체국. 전신환 송금 300만 원. 받는 곳, 전남 달섬 우체국. 받는 사람, 김옥례."
+            },
+            {
+              "who": "narrator",
+              "text": "서윤의 목소리가 끝나자, 주전자 끓는 소리만 부엌에 남았습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "김옥례. 그 이름 내가 안다. 태호가 하숙집 들어올 때 보호자 칸에 쓴 이름이야. 태호 어머니야."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "잠깐만요. 아버지가 곗돈을 꺼내서, 태호 형 어머니한테 보냈다고요?"
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그럼 훔친 게 아니라 보낸 거잖아요. 그걸 왜 누명까지 씌워 가며 숨겨요."
+            },
+            {
+              "who": "narrator",
+              "text": "아무도 대답하지 못했습니다. 할머니는 그해 겨울, 태호가 부엌에서 하던 말을 떠올렸습니다. 어머니가 수술을 받으셔야 한대요. 저는 학교를 그만둬야 할 것 같습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그리고 장부 귀퉁이의 남편 글씨. 칠 번, 섬, 이십일 일. 그것은 7번 방, 달섬, 그리고 송금한 12월 21일이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니는 영감을 바라보았습니다. 영감은 이번에도 천천히 고개를 저었습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "거기서부터는 내가 할 얘기가 아니오. 그 아이 입으로 들어야 하오. 형님하고 그 아이, 둘만의 약속이었으니까."
+            },
+            {
+              "who": "grandma",
+              "text": "영감님은 끝까지 그 양반 편이네요."
+            },
+            {
+              "who": "grandpa",
+              "text": "편이 아니라 약속이오. 사내 둘이 눈 오는 터미널에서 한 약속."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤 할머니는 잠들지 못했습니다. 장롱 깊숙이 넣어 둔 남편의 낡은 털조끼를 꺼내 무릎에 덮었습니다. 남편 냄새는 사라진 지 오래였지만, 단추 하나가 떨어진 자리는 그대로였습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "여보, 당신 무슨 짓을 한 거예요. 그 아이한테 뭘 진 거예요. 왜 나한테는 한마디도 안 했어요."
+            },
+            {
+              "who": "narrator",
+              "text": "창밖에서 바람이 철거 통지문을 펄럭였습니다. 대답은 없었습니다. 할머니는 털조끼를 끌어안고 사십 년 만에 소리 내어 울었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "새벽 네 시, 부엌 불이 켜져 있었습니다. 아들 정민이 혼자 앉아 아버지의 연탄 수첩을 넘기고 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 저 결심했어요. 집사람한테 다 털어놓았어요. 빚은 제가 갚을게요. 아파트 팔고 작은 데로 가면 돼요."
+            },
+            {
+              "who": "grandma",
+              "text": "정민아."
+            },
+            {
+              "who": "son",
+              "text": "아버지는 남의 돈 300만 원 갚느라 십 년을 밤마다 연탄을 날랐대요. 저는 제 빚 하나 못 갚고 엄마 돈만 바라봤어요. 부끄러워요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그 말을 문 뒤에서 며느리 혜진이 듣고 있었습니다. 혜진은 조용히 들어와 남편 옆에 앉아, 식은 보리차를 데워 두 사람 앞에 내려놓았습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "같이 갚아요. 이혼 얘기는 섬에 다녀와서 다시 해요."
+            },
+            {
+              "who": "narrator",
+              "text": "12월 23일 밤, 다섯 사람은 남쪽으로 가는 마지막 기차에 올랐습니다. 배영감도 낡은 털모자를 눌러쓰고 말없이 맨 끝자리에 앉아 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "10장. 섬으로 가는 배",
+      "image_prompts": [
+        "A small passenger ferry crossing a grey winter sea toward a tiny Korean island, seagulls overhead, a family seen from behind at the railing",
+        "A lone gray-haired man standing at the end of a small island pier in winter, wearing worn knitted gloves and holding an old yellowed envelope"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "12월 24일 아침, 목포항. 바다는 잿빛이었고, 갈매기 소리가 찬 바람을 찢었습니다. 달섬까지는 작은 여객선으로 두 시간이었습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 춥지 않으세요? 제 목도리 두르세요."
+            },
+            {
+              "who": "grandma",
+              "text": "괜찮다. 사십 년 전 그 아이가 이 바다를 혼자 건넜다고 생각하니, 할머니는 춥지가 않다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "배 위에서 영감은 처음으로 자기 이야기를 꺼냈습니다. 엔진 소리 사이로 쉰 목소리가 끊어졌다 이어졌습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "나는 그때 연탄 배달꾼이었소. 그날 새벽 다섯 시, 형님이 터미널 쪽으로 뛰어가는 걸 봤지."
+            },
+            {
+              "who": "son",
+              "text": "아저씨도 터미널에 가셨어요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "따라갔소. 형님이 그 아이한테 봉투를 주면서 그러더군. 어머니 살려라, 그리고 다시는 이 동네 오지 마라."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "다시는 오지 말라고요? 돈을 주면서 왜 그런 모진 말을."
+            },
+            {
+              "who": "grandpa",
+              "text": "그 말 끝에 형님이 울었소. 다 큰 사내가 버스 앞에서, 소리도 못 내고."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니는 난간을 꼭 붙잡았습니다. 남편이 우는 걸 본 적은 평생 딱 한 번, 정민이 태어난 날뿐이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 사람은 아픈 것도, 힘든 것도, 서운한 것도 말하지 않는 사람이었습니다. 그런 사람이 남의 집 아들 앞에서 울었다니요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "배가 섬에 가까워질수록 바람에서 짠 소금 냄새가 진해졌습니다. 정민은 갑판 구석에서 아버지의 흑백 사진을 오래 들여다보았습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 저 어릴 때 기억나요. 태호 형이 떠나고 나서 아버지가 저를 안고 한참 마당에 서 있었어요. 눈 맞으면서요."
+            },
+            {
+              "who": "grandma",
+              "text": "그랬니. 나는 그걸 못 봤구나. 나는 그날 부엌에서 그 양반 원망만 하고 있었다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정오가 가까워질 무렵, 회색 수평선 너머로 작은 섬이 보였습니다. 하얀 소금 창고 지붕들이 겨울 햇빛에 반짝였습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 선착장에 누가 서 있어요. 머리가 하얀 할아버지예요."
+            },
+            {
+              "who": "narrator",
+              "text": "선착장 끝에 예순 넘은 남자가 서 있었습니다. 사십 년 전 할머니가 쥐여 준 바로 그 털장갑을 낀 손에, 누렇게 바랜 봉투 하나를 들고 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "father",
+              "text": "아주머니. 청솔 하숙집 아주머니."
+            },
+            {
+              "who": "grandma",
+              "text": "태호야. 네가 태호구나. 그 맑던 눈이 그대로구나."
+            },
+            {
+              "who": "narrator",
+              "text": "배가 닿기도 전에 할머니는 일어섰습니다. 손녀가 부축하려 하자 그 손을 놓고, 흔들리는 발판을 혼자 건넜습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "두 사람은 선착장 한가운데서 마주 섰습니다. 사십 년이라는 세월이 파도 소리 사이로 한꺼번에 밀려왔다가 빠져나갔습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "태호야, 미안하다. 우리 양반이 너한테 무슨 짓을 했는지 다 알았다. 일기장에 다 있었어."
+            },
+            {
+              "who": "father",
+              "text": "아주머니, 일기장만 보셨으면, 절반만 아신 겁니다."
+            },
+            {
+              "who": "narrator",
+              "text": "태호가 내민 봉투 겉면에는 사십 년 전 남편의 굵은 연필 글씨가 적혀 있었습니다. 말순이에게. 내가 먼저 가거든 줄 것."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "11장. 말순이에게 쓴 편지",
+      "image_prompts": [
+        "Inside a weathered wooden salt storage shed on a small Korean island, piles of coarse sea salt, an old folded letter in elderly hands, soft winter light",
+        "Close view of a yellowed folded ledger page with dense pencil handwriting on its back, resting on a burlap salt sack, dust in a shaft of light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "선착장 옆 작은 소금 창고 안. 바닷바람이 판자 틈으로 휘파람 소리를 냈고, 굵은 소금 냄새가 코끝에 맺혔습니다."
+            },
+            {
+              "who": "father",
+              "text": "사장님이 이 편지를 주시면서 그러셨습니다. 내가 먼저 가면, 말순이가 진실을 찾아올 때 이걸 주라고. 그 전에는 절대 말하지 말라고."
+            },
+            {
+              "who": "father",
+              "text": "아주머니가 그날 밤 버스 정류장에서 저를 안 믿는다고 하셨지요. 도둑이라고 안 믿는다고. 사장님은 그 말이 끝까지 지켜지길 바라셨어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "할머니는 봉투를 열었습니다. 그 안에는 하숙 장부에서 칼로 잘라 낸 바로 그 1983년 12월 장이 접혀 있었습니다. 앞면에는 7번 방 하숙비 미납, 그리고 뒷면에는 남편의 편지가 빼곡했습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니가 첫 줄을 읽기 시작하자, 마치 그 사람의 목소리가 창고 안에 울리는 것 같았습니다."
+            },
+            {
+              "who": "man",
+              "text": "말순아. 곗돈은 내가 꺼냈다. 7번 방 아이 어머니가 이번 달 안에 수술을 못 하면 겨울을 못 넘긴다고 한다."
+            },
+            {
+              "who": "man",
+              "text": "그 아이는 학교를 그만두고 섬으로 내려가겠다고 했다. 법 공부를 하던 아이다. 나는 그 아이 꿈까지 꺾이게 두고 싶지 않았다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "man",
+              "text": "그런데 곗돈은 열두 집 돈이다. 내가 빌려 줬다고 하면 계원들은 그 아이를 평생 빚쟁이로 볼 것이고, 그 아이는 다시는 고개를 못 들 것이다."
+            },
+            {
+              "who": "man",
+              "text": "그래서 내가 도둑을 만들었다. 도둑으로 쫓겨난 아이는 아무에게도 빚진 사람이 아니다. 빚은 내가 진다. 밤마다 연탄을 날라 갚겠다."
+            },
+            {
+              "who": "man",
+              "text": "당신에게 말하지 못한 건, 당신이 그 아이에게 반지까지 준 걸 알았기 때문이다. 당신까지 거짓말하는 사람으로 만들고 싶지 않았다. 미안하다, 말순아."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "편지를 다 읽기도 전에, 할머니는 무너지듯 소금 가마니 위에 주저앉았습니다. 아들 정민이 어머니 어깨를 감쌌습니다. 서윤은 할머니 손을 잡은 채 울었습니다."
+            },
+            {
+              "who": "son",
+              "text": "아버지가 도둑이 아니었어요. 아버지가 형을 살린 거였어요."
+            },
+            {
+              "who": "father",
+              "text": "정민아, 너희 아버지가 우리 어머니를 살리셨다. 어머니는 그 뒤로 이십 년을 더 사셨다."
+            },
+            {
+              "who": "narrator",
+              "text": "사십 년 동안 도둑으로 불린 사람은 사실 은혜를 입은 사람이었고, 그를 내쫓은 사람은 사실 그를 살린 은인이었습니다. 그리고 그 사실을 아는 세 사내는, 한 여자를 위해 평생 입을 다물었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그런데 태호의 고백은 거기서 끝나지 않았습니다."
+            },
+            {
+              "who": "father",
+              "text": "아주머니, 저는 끝내 법 공부를 다시 못 했습니다. 어머니 병간호하느라 이 섬 염전에 눌러앉았지요."
+            },
+            {
+              "who": "father",
+              "text": "사장님 뜻을 못 이룬 게 평생 죄스러웠습니다. 그래서 소금 판 돈으로 이 섬 아이들 열네 명을 공부시켰습니다. 그중 한 명이 한소영 변호사예요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "창고 문가에 서 있던 한소영 변호사가 고개를 깊이 숙였습니다. 그녀의 눈가도 젖어 있었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "저는 달섬 분교 출신입니다. 강 선생님 염전 소금 값으로 대학에 갔어요. 그래서 이 일만큼은 제가 꼭 맡고 싶었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "태호야, 그럼 그 5억은 네 평생의 전부잖아. 그걸 왜 나한테."
+            },
+            {
+              "who": "father",
+              "text": "사장님이 저한테 주신 건 300만 원이 아니라, 우리 어머니의 이십 년이었습니다. 저는 아직 다 못 갚았습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "12장. 하숙비 완납",
+      "image_prompts": [
+        "A small island elementary school playground in winter sunlight, a few children playing ball in the distance, elderly visitors seen from behind",
+        "An old boarding house ledger open on a bare floor in an empty Korean room at night, an elderly hand writing with a pencil, a pair of mended knitted gloves beside it"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 오후, 달섬 분교 운동장에 겨울 햇살이 비쳤습니다. 아이 몇이 공을 차다 낯선 손님들을 보고 꾸벅 인사했습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "태호야, 내 말 잘 들어라. 이 돈 다는 못 받는다. 우리 양반이 너한테 준 걸 내가 돌려받으면, 그 양반 십 년 연탄이 헛것이 된다."
+            },
+            {
+              "who": "father",
+              "text": "아주머니, 그래도 이건 제 마음입니다."
+            },
+            {
+              "who": "grandma",
+              "text": "그러니까 반은 이 분교 아이들한테 주자. 이름은 만수 장학금. 그 양반 이름으로."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "father",
+              "text": "그럼 나머지 반은요."
+            },
+            {
+              "who": "grandma",
+              "text": "나머지는 네 노후다. 혼자 염전 지키며 늙지 마라. 겨울에는 충주 올라와서 우리 집 7번 방에서 지내라. 이번엔 하숙비 안 받는다."
+            },
+            {
+              "who": "father",
+              "text": "아주머니, 그 집은 곧 헐린다면서요."
+            },
+            {
+              "who": "grandma",
+              "text": "새로 들어갈 집에도 방 번호는 내가 붙인다. 7번 방은 네 방이다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그 모습을 보던 아들 정민이 태호 앞으로 걸어 나왔습니다. 그리고 차가운 운동장 흙바닥에 천천히 무릎을 꿇었습니다."
+            },
+            {
+              "who": "son",
+              "text": "형, 저 처음엔 그 돈 욕심냈어요. 아버지 이름에 먹칠할 뻔했어요. 용서해 주세요."
+            },
+            {
+              "who": "father",
+              "text": "일어나라, 정민아. 네 목말 태워 주던 날, 너는 내 머리카락을 쥐고 놔주질 않았다. 그때부터 너는 내 동생이다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "아주버님, 저희 빚은 저희 힘으로 갚을게요. 대신 설마다 아이 데리고 이 섬에 오겠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정민은 아내의 손을 잡았습니다. 결혼하고 처음으로, 두 사람이 같은 방향을 보고 서 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "배영감은 멀찍이 떨어져 바다를 보고 있었습니다. 할머니가 다가가 영감의 굽은 등을 가만히 두드렸습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "영감님, 사십 년 동안 입 다무느라 고생 많았어요. 퉁명스러운 게 다 연기였네요."
+            },
+            {
+              "who": "grandpa",
+              "text": "연기는 무슨. 원래 이렇게 생겨 먹었소. 형님하고 한 약속은 이제 다 지켰으니, 나도 홀가분하오."
+            },
+            {
+              "who": "grandchild",
+              "text": "배 할아버지, 그럼 이제 우리 할머니한테 웃어 주셔도 되잖아요."
+            },
+            {
+              "who": "narrator",
+              "text": "영감의 입가가 아주 조금, 사십 년 만에 처음으로 올라갔습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "해 질 무렵, 태호는 할머니의 손에 털장갑 한 켤레를 끼워 드렸습니다. 사십 년 전 버스 정류장에서 받았던 바로 그 장갑이었습니다. 닳은 실밥이 몇 번이나 다시 꿰매져 있었습니다."
+            },
+            {
+              "who": "father",
+              "text": "아주머니, 이 장갑 덕분에 그해 겨울 배 위에서 손이 안 얼었습니다. 이제 돌려 드립니다."
+            },
+            {
+              "who": "grandma",
+              "text": "반지는 내가 받았으니, 장갑은 네가 가져라. 우리 둘이 하나씩 나눠 갖자. 그래야 또 만나지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "열흘 뒤, 청솔 하숙집이 헐리기 전날 밤. 텅 빈 안방에 앉은 할머니는 마지막으로 하숙 장부를 펼치고, 1983년 장 맨 아래 빈칸에 또박또박 적었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "7번 방 강태호, 하숙비 완납. 박만수, 곗돈 완납. 두 사람 다, 빚 없음."
+            },
+            {
+              "who": "narrator",
+              "text": "장부를 덮는 소리가 텅 빈 하숙집에 작게 울렸습니다. 대문 밖에는 올해도 이름 없는 멸치 한 상자가 놓여 있었습니다. 사람의 은혜는 돈으로 갚는 것이 아니라, 평생을 걸어 갚는 것인지도 모릅니다."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "사십 년을 건너 돌아온 은혜 이야기, 끝까지 들어 주셔서 고맙습니다. 오늘 사연이 마음에 남으셨다면 구독과 좋아요로 바람따라구름따라와 함께해 주세요.",
+  "description": "철거를 하루 앞둔 언덕 하숙집에 낯선 변호사가 찾아와 5억 원 증여 서류와 사십 년 전 금반지를 내밉니다.\n보낸 사람은 1983년 곗돈 300만 원 도둑으로 몰려 쫓겨난 7번 방 하숙생.\n보증 빚 2억 8천에 쫓기는 아들, 차갑기만 한 며느리, 그리고 사십 년 동안 무언가를 숨겨 온 옆집 고물상 영감.\n잘려 나간 장부 한 장과 남편의 일기장이 가리키는 그날 밤의 진실은 무엇일까요?\n\n여러분이라면 평생 원망한 사람의 진짜 속마음을 알게 됐을 때 어떻게 하시겠어요? 댓글로 들려주세요.\n구독과 좋아요는 큰 힘이 됩니다 🙏\n※ 이 영상은 사연을 바탕으로 각색했으며, AI 이미지와 AI 음성을 사용했습니다.",
+  "tags": [
+    "사연",
+    "반전사연",
+    "감동사연",
+    "보은사연",
+    "은인사연",
+    "하숙집사연",
+    "오디오북",
+    "시니어오디오북",
+    "사연라디오",
+    "라디오드라마",
+    "잠잘때듣는사연",
+    "1시간사연",
+    "인생사연",
+    "눈물사연"
+  ],
+  "coupang": {
+    "search": "남성 겨울 털장갑",
+    "url": "https://link.coupang.com/a/ifaRnbF8ua",
+    "keywords": [
+      "털장갑",
+      "방한장갑",
+      "겨울장갑"
+    ],
+    "reason": "사십 년 전 할머니가 쫓겨나는 하숙생에게 쥐여 주고, 마지막에 서로 나눠 갖는 털장갑이 사연의 상징이라 겨울 방한 장갑과 자연스럽게 연결됩니다."
+  }
+}
