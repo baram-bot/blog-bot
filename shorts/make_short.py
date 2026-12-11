@@ -850,6 +850,27 @@ def send(script, video, secs):
     return yt[0] if yt else None
 
 
+FORMULA = re.compile(r"몰래|빼돌린|챙긴|^\s*[\d,.]+\s*(억|만|천)|^[^,]{0,8}\d+\s*(억|만 원|천)")
+
+
+def hold_reason(script):
+    """시니어 채널: (1) 12/12~12/13 낮 회차는 쉬어 가기(노출 회복), (2) '금액+몰래/배신' 틀 제목이 3편 연속이면 보류."""
+    if CHANNEL != "senior":
+        return ""
+    import datetime as _dt
+    now = _dt.datetime.utcnow() + _dt.timedelta(hours=9)
+    if now.strftime("%m-%d") in ("12-12", "12-13") and now.hour < 16:
+        return "노출 회복 기간(12/12~13)에는 하루 1편(저녁)만 올림"
+    t = script.get("title", "")
+    if not FORMULA.search(t):
+        return ""
+    recent = sorted(glob.glob(os.path.join(DONE, "*.json")))[-2:]
+    same = sum(1 for f in recent if FORMULA.search(json.load(open(f, encoding="utf-8")).get("title", "")))
+    if same >= 2:
+        return "최근 제목과 같은 틀(금액·몰래·빼돌린)이 3편째 — 유튜브 반복 콘텐츠로 묶일 수 있어 보류"
+    return ""
+
+
 def main():
     os.makedirs(DONE, exist_ok=True)
     os.makedirs(OUT, exist_ok=True)
@@ -866,6 +887,17 @@ def main():
             continue
         try:
             script = json.load(open(path, encoding="utf-8"))
+            why = hold_reason(script)
+            if why:  # 반복 틀 제목·회복 기간이면 올리지 않고 보류함으로
+                hold = os.path.join(os.path.dirname(QUEUE), "hold")
+                os.makedirs(hold, exist_ok=True)
+                shutil.move(path, os.path.join(hold, os.path.basename(path)))
+                print(f"[보류] {name}: {why}")
+                try:
+                    tg("sendMessage", data={"chat_id": chat_id(), "text": f"[쇼츠] 보류: {script.get('title', '')}\n{why}"})
+                except Exception:  # noqa: BLE001
+                    pass
+                continue
             video = os.path.join(OUT, f"{name}.mp4")
             secs = build_video(script, video)
             print(f"[완성] {name}: {secs:.1f}초")
