@@ -1,0 +1,1931 @@
+{
+  "title": "간병한 막내의 비밀 통장 2억 1천",
+  "voice": "ko-KR-SunHiNeural",
+  "category": "⑫ 요양원·간병을 둘러싼 형제 갈등(양평 강가 요양원 면회실의 각서, 막내 이름의 농협 통장 2억 1천, 녹음되는 효도 라디오, 아버지의 카세트테이프 '미경이 몫', 쌀 됫박 열쇠고리, 수원 시장 앞 쌀가게 이층 집, 인력 사무소의 화요일, 요양원 김장 날, 팔순 잔치 등기부)",
+  "twists": [
+    "가해자·피해자 뒤바뀜: 막내를 2억 1천 도둑으로 몬 장남 정훈이, 효도 라디오 녹음 속에서 정작 어머니 예금 2억을 가져가 망한 회사를 막은 사람으로 드러난다",
+    "착한 사위의 이중생활: 칠 년 장모를 함께 모신 사위 동수가 일 년 반 전 회사를 그만두고 몰래 인력 사무소에 다니며, 막내 이름 통장 카드로 돈을 빼 장모의 이층 집을 사들이고 있었다",
+    "숨겨진 테이프·모르는 척 지켜본 어머니: 치매인 줄 알았던 어머니는 내내 정신이 멀쩡했고, 아버지 유언 테이프대로 막내 간병 품삯을 그 통장에 모아 왔으며, 사위는 그 돈과 제 퇴직금 1억 2천으로 집을 사 오늘 아침 막내 오미경 이름으로 등기했다"
+  ],
+  "thumbnail_text": "누구세요? 엄마의 거짓말",
+  "thumbnail_sub": "간병 7년 만의 각서",
+  "thumbnail_prompt": "shocked Korean woman in her fifties holding a paper in a nursing home room, elderly mother in a wheelchair looking away, both on the right, dramatic tearful lighting",
+  "ending": "따뜻한",
+  "from_short": "",
+  "chapters": [
+    {
+      "title": "1장. 면회실의 각서",
+      "image_prompts": [
+        "quiet Korean nursing home visiting room in winter, a folded paper and a bank passbook on a wooden table beside two cups of barley tea, soft gray window light",
+        "elderly Korean woman in a knitted cardigan seen from behind in a wheelchair by a frosted window, a small old portable radio glowing on the sill"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "탁. 양평 강가 요양원 면회실 탁자 위로 종이 한 장이 내리꽂혔습니다. 맨 위에는 굵은 글씨로 각서라고 적혀 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "미경아, 여기 서명해라. 칠 년 동안 어머니 통장에서 네 이름으로 빠져나간 돈이 2억 1천이다."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠, 무슨 소리야. 나는 그런 통장 만든 적이 없어."
+            },
+            {
+              "who": "narrator",
+              "text": "내가 모르는 내 이름의 통장. 이 통장은 누가 만들었고, 그 돈은 어디로 갔을까요. 이 일의 진실은 마지막에 모두 밝혀집니다. 끝까지 함께 들어 주세요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "막내딸 오미경, 쉰한 살. 칠 년 동안 어머니 곁을 지킨 사람입니다. 오빠가 내민 통장 내역을 보는 그녀의 손이 떨렸습니다."
+            },
+            {
+              "who": "son",
+              "text": "농협 통장이다. 예금주 오미경. 매달 10일마다 250만 원씩, 여든네 번이 들어갔어."
+            },
+            {
+              "who": "son",
+              "text": "그리고 들어간 돈은 하나도 안 남았다. 잔액이 0원이야."
+            },
+            {
+              "who": "daughter",
+              "text": "엄마한테 물어봐. 엄마는 알 거야. 엄마, 나야. 미경이."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경은 휠체어에 앉은 어머니 한순자 여사의 손을 붙잡았습니다. 다음 달 팔순을 맞는 어머니는 창밖 강물만 바라보고 계셨습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "누구세요? 우리 미경이는 학교 갔는데."
+            },
+            {
+              "who": "narrator",
+              "text": "면회실이 얼어붙었습니다. 지난주까지만 해도 미경이 까 드린 귤을 드시며 이름을 부르던 어머니였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "아가씨, 어머님 정신 흐려지신 지 오래예요. 이제 그만 인정하세요."
+            },
+            {
+              "who": "son",
+              "text": "서명하면 경찰에는 안 가마. 대신 집 판 돈 3억 2천에는 앞으로 손대지 마라."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠, 칠 년이야. 내가 일 그만두고 엄마 기저귀 갈 때 오빠는 어디 있었어."
+            },
+            {
+              "who": "son",
+              "text": "그러니까 그 값을 네가 알아서 챙겼다는 거 아니냐."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "면회실 안에는 보리차 끓는 냄새와 소독약 냄새가 뒤섞여 있었습니다. 복도 끝에서는 다른 어르신의 트로트 소리가 가늘게 새어 들어왔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 탁자 위 통장 내역을 다시 들여다보았습니다. 개설일은 칠 년 전 삼월. 아버지가 돌아가신 바로 그달이었습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "칠 년 전이면 아버지 돌아가신 해잖아. 그때 나는 장례 치르느라 은행 문턱도 못 넘었어."
+            },
+            {
+              "who": "son",
+              "text": "그러니까 더 괘씸하다는 거다. 아버지 상 치르는 와중에 통장부터 만들었으니."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "큰며느리 윤선영이 남편의 팔을 끌었습니다. 큰아들 오정훈은 각서를 탁자에 둔 채 일어섰습니다."
+            },
+            {
+              "who": "son",
+              "text": "일주일 준다. 서명 안 하면 어머니 후견인 신청도 내가 하겠다."
+            },
+            {
+              "who": "narrator",
+              "text": "구두 소리가 복도 끝으로 멀어졌습니다. 미경은 펜을 쥔 채 한참을 앉아 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때였습니다. 창가 선반 위, 어머니가 아끼던 작은 효도 라디오에서 빨간 불이 깜빡이고 있었습니다. 녹음 중이라는 표시였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그리고 어머니의 앙상한 손가락이, 미경의 손바닥을 두 번 꼭 눌렀습니다. 어릴 적 둘만 알던, 괜찮다는 신호였습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2장. 칠 년 전 그 봄",
+      "image_prompts": [
+        "old two story Korean shop house near a traditional market in early spring, a closed rice shop shutter on the ground floor, morning mist",
+        "elderly Korean woman's hands holding a small portable radio on a warm floor heated room, a folded quilt and a tray of tangerines nearby"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그해 봄으로 돌아가 볼까요. 칠 년 전 삼월, 수원 시장 앞 이층 상가 주택. 아래층 쌀가게 셔터는 그날 이후 다시 올라가지 않았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "마흔다섯 해 쌀을 팔던 아버지 오만철 씨가 갑자기 쓰러진 날이었습니다. 병원에 실려 간 지 보름 만에 아버지는 눈을 감으셨습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandpa",
+              "text": "순자야, 미안하다. 쌀값 외상 장부는 다 정리했다. 애들한테 빚은 안 남긴다."
+            },
+            {
+              "who": "grandma",
+              "text": "그런 말 마요. 당신 일어나서 셔터 올려야지."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지가 남긴 것은 이층 집 한 채와 예금 2억 5천, 그리고 낡은 쌀 됫박 하나였습니다. 그리고 홀로 남은 어머니의 굽은 허리였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "장례 뒤 남매가 마주 앉았습니다. 서울에서 건설 자재 회사를 하던 큰아들 정훈은 시계만 들여다보았습니다."
+            },
+            {
+              "who": "son",
+              "text": "나는 회사 때문에 서울을 못 떠난다. 요양 보호사를 쓰든지 해야지."
+            },
+            {
+              "who": "daughter",
+              "text": "내가 모실게. 병원 일은 그만두면 돼."
+            },
+            {
+              "who": "son_in_law",
+              "text": "그래요, 형님. 저희가 아래층으로 들어오면 됩니다. 장모님 혼자 두면 안 되지요."
+            },
+            {
+              "who": "narrator",
+              "text": "미경의 남편 김동수. 말수 적고 손이 부지런한 사위였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "장례식 날 밤, 텅 빈 쌀가게에는 묵은 쌀겨 냄새만 남아 있었습니다. 어머니는 아버지가 쓰던 놋쇠 됫박을 한참 쓰다듬으셨습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "니 아버지는 쌀 한 되를 팔아도 꼭 고봉으로 담아 줬다. 손해 보는 장사를 사십오 년이나 했어."
+            },
+            {
+              "who": "daughter",
+              "text": "그래서 동네 사람들이 다 아버지를 좋아했잖아."
+            },
+            {
+              "who": "grandma",
+              "text": "그래. 그런데 손해 본 것만큼 다 돌아오더라. 사람 마음은 그런 거다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 됫박 모양 열쇠고리가 훗날 이 집안의 운명을 바꾸게 될 줄은, 그때 아무도 몰랐습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경은 이십 년 다닌 동네 병원 간호조무사 일을 그만두었습니다. 그리고 어머니 생신에 작은 효도 라디오 하나를 사 드렸습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "엄마, 이거 트로트도 나오고, 이 빨간 단추 누르면 엄마 목소리도 녹음돼."
+            },
+            {
+              "who": "grandma",
+              "text": "별게 다 되는구나. 그럼 내가 너한테 할 말 있으면 여기다 해 두마."
+            },
+            {
+              "who": "narrator",
+              "text": "그날부터 어머니 머리맡에서는 늘 라디오 소리가 흘러나왔습니다. 가끔은 혼잣말을 녹음하시는 소리도 들렸습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정훈은 명절에만 왔습니다. 올 때마다 봉투 하나를 놓고, 집 시세를 물었습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 이 집 요즘 얼마나 해요. 역 생긴다던데."
+            },
+            {
+              "who": "grandma",
+              "text": "집은 왜 묻냐. 내 살아서는 못 판다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "미경아, 힘들면 언제든 말해라. 돈은 내가 보내마."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠는 오빠 회사나 잘 지켜. 엄마는 내가 지킬게."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그렇게 다섯 해가 흘렀습니다. 그리고 이 년 전 겨울, 어머니가 빙판 마당에서 넘어지셨습니다. 고관절이 부러졌다는 의사의 말에, 미경은 그 자리에 주저앉았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 겨울, 집안의 모든 것이 바뀌기 시작했습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3장. 팔린 이층 집",
+      "image_prompts": [
+        "Korean hospital corridor at night in winter, an empty wheelchair beside a window, a paper cup of instant coffee on a bench, dim warm light",
+        "riverside Korean nursing home building in snowy countryside seen from far away, bare trees and a quiet road, pale winter sky"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "수술실 앞 복도. 자판기 커피가 식어 가는 동안 큰며느리 선영이 먼저 말을 꺼냈습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "아가씨, 이제 집에서 모시는 건 무리예요. 좋은 요양원 알아봤어요."
+            },
+            {
+              "who": "daughter",
+              "text": "언니, 엄마는 집을 좋아하세요. 제가 더 잘하면 돼요."
+            },
+            {
+              "who": "son",
+              "text": "너 혼자 무슨 수로. 요양원비가 한 달에 이백이 넘는다. 집이라도 팔아야지."
+            },
+            {
+              "who": "grandma",
+              "text": "집은 안 된다. 아버지 예금으로 내라. 그 통장은 정훈이 니가 맡아라."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son_in_law",
+              "text": "여보, 장모님 짐은 제가 다 옮겨 놓을게요. 이불은 집에서 쓰시던 걸로요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "어머니는 양평 강가의 요양원으로 들어가셨습니다. 미경은 매주 월요일과 금요일, 버스를 두 번 갈아타고 면회를 갔습니다."
+            },
+            {
+              "who": "woman",
+              "text": "따님 오셨네. 어머님, 오늘은 화투 점수 계산을 저보다 빨리 하셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "요양보호사 박 여사였습니다. 쉰아홉, 손이 크고 웃음이 많은 사람이었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "미경아, 박 여사가 나한테 매번 져 준다. 그러니 내가 이기지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "요양원 첫날, 어머니는 창가 침대에 누워 효도 라디오부터 찾으셨습니다. 미경이 라디오를 머리맡에 놓아 드리자 그제야 눈을 감으셨습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "미경아, 이 라디오는 아무도 못 만지게 해라. 내 목소리가 들어 있다."
+            },
+            {
+              "who": "daughter",
+              "text": "엄마 목소리요? 무슨 얘기를 넣어 두셨는데요."
+            },
+            {
+              "who": "grandma",
+              "text": "나중에, 아주 나중에 들어 봐라. 엄마가 너한테 하는 숙제다."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 그 말을 어머니의 투정쯤으로 여겼습니다. 그 숙제가 무엇인지 알게 되기까지는 꼬박 두 해가 걸렸습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그런데 이상한 일이 있었습니다. 미경이 가지 않는 화요일마다 누군가 어머니를 찾아온다고 했습니다."
+            },
+            {
+              "who": "woman",
+              "text": "화요일에 오시는 분이 사위분이시죠? 늘 귤 한 봉지 들고 오세요."
+            },
+            {
+              "who": "daughter",
+              "text": "우리 남편이요? 화요일엔 회사 가는데요."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 웃어넘겼습니다. 착한 사람이니 짬을 내 들렀겠거니 했습니다. 그때는 몰랐습니다. 그 화요일이 무엇을 숨기고 있는지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "두 해 가까이 요양원비는 장남이 맡은 아버지 예금에서 나갔습니다. 그런데 올가을, 정훈은 어머니 몰래 이층 집을 부동산에 내놓았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "매매는 놀라울 만큼 빨랐습니다. 석 달 전 3억 2천만 원에 계약이 됐고, 잔금은 다음 달에 치른다고 했습니다."
+            },
+            {
+              "who": "son",
+              "text": "매수인은 무슨 투자회사 대리인이더라. 요양원비 대려면 어쩔 수 없다."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠, 엄마는 집 팔지 말라고 하셨잖아. 아버지 예금은 어쩌고."
+            },
+            {
+              "who": "son",
+              "text": "걱정 마라. 장남이 다 알아서 한다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다시 지금, 각서를 받은 그날 밤. 미경은 집 식탁에 통장 내역을 펼쳤습니다. 남편 동수가 그 종이를 보더니, 들고 있던 물컵을 내려놓았습니다."
+            },
+            {
+              "who": "son_in_law",
+              "text": "이게 어디서 났어."
+            },
+            {
+              "who": "narrator",
+              "text": "남편의 목소리가 처음 들어 보는 것처럼 낮았습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4장. 라디오 속 목소리",
+      "image_prompts": [
+        "small old portable radio with a cassette slot on a kitchen table at night, a pair of reading glasses and a notebook beside it, single warm lamp",
+        "Korean rural bank branch interior seen from a waiting chair, a numbered ticket in an elderly hand, winter coat sleeve, soft daylight"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "이튿날 아침, 미경은 농협 창구 앞에 앉았습니다. 예금주가 자기 자신이니 내역은 모두 볼 수 있었습니다."
+            },
+            {
+              "who": "man",
+              "text": "고객님 계좌 맞습니다. 칠 년 전 삼월에 대리인 신청으로 개설됐고요. 도장은 고객님 인감이 찍혀 있네요."
+            },
+            {
+              "who": "daughter",
+              "text": "대리인이 누구예요."
+            },
+            {
+              "who": "man",
+              "text": "그건 서류 보관소에 있어 바로는 어렵습니다. 그런데 현금카드가 한 장 발급돼 있어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "카드. 미경은 카드를 받은 적이 없었습니다. 은행원이 출금 내역을 짚었습니다."
+            },
+            {
+              "who": "man",
+              "text": "몇 해는 그냥 쌓이기만 했어요. 그러다 작년 가을 넉 달 동안 250만 원씩 빠지고, 석 달 전에 한 번에 2억이 이체됐습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "어디로요."
+            },
+            {
+              "who": "man",
+              "text": "법무사 사무소 계좌로 나갔습니다. 그 이상은 저희도 알 수가 없어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경은 은행 의자에 앉은 채 한동안 일어나지 못했습니다. 손에 쥔 번호표가 땀에 젖어 구겨졌습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "카드가 있다면, 누군가 그 카드를 쥐고 있다는 뜻이었습니다. 오빠일까, 언니일까. 아니면 그녀가 생각조차 못 한 사람일까."
+            },
+            {
+              "who": "daughter",
+              "text": "혹시 출금한 곳은 알 수 있을까요. 어느 동네 기계에서 뽑았는지요."
+            },
+            {
+              "who": "man",
+              "text": "현금 인출은 수원역 근처 기계에서 몇 번 있었네요. 나머지는 이체고요."
+            },
+            {
+              "who": "narrator",
+              "text": "수원역. 미경이 칠 년을 살던, 바로 그 동네였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 오후, 미경은 요양원으로 달려갔습니다. 박 여사가 어머니 서랍에서 효도 라디오를 꺼내 주었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "어머님이 이건 따님한테만 주라고 하셨어요. 정신 맑으실 때 몇 번이나요."
+            },
+            {
+              "who": "daughter",
+              "text": "엄마가요? 어제는 저를 못 알아보셨는데요."
+            },
+            {
+              "who": "woman",
+              "text": "글쎄요. 그날 아침에도 신문을 소리 내 읽으셨는데."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경은 요양원 마당 벤치에 앉아 재생 단추를 눌렀습니다. 바람 소리, 그리고 지지직 하는 잡음 너머로 목소리가 흘러나왔습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 아버지 예금에서 2억만 빌려줘요. 회사가 넘어가요. 이 도장만 찍으시면 돼요."
+            },
+            {
+              "who": "grandma",
+              "text": "정훈아, 그건 내 요양원비다. 미경이한테도 말 못 할 돈을 어찌 내가 내주냐."
+            },
+            {
+              "who": "son",
+              "text": "미경이는 몰라도 돼요. 엄마, 제발요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경의 귀가 먹먹해졌습니다. 자기를 도둑으로 몬 오빠가, 정작 어머니 예금 2억을 가져간 사람이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그리고 또 하나. 녹음 속 어머니의 목소리는 흐린 데가 하나도 없었습니다. 또렷하고 단단했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "잠시 정적이 흐른 뒤, 다른 날 녹음된 소리가 이어졌습니다. 문 여닫는 소리, 귤 봉지 바스락거리는 소리."
+            },
+            {
+              "who": "son_in_law",
+              "text": "장모님, 카드는 제가 잘 갖고 있어요. 미경이한테는 절대 말 안 할게요."
+            },
+            {
+              "who": "narrator",
+              "text": "미경의 손에서 라디오가 미끄러졌습니다. 그 목소리는 틀림없이, 그녀의 남편 김동수였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter",
+              "text": "여보, 당신이 왜."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 텅 빈 마당에서 저도 모르게 남편을 불렀습니다. 대답 대신 찬 강바람만 불어왔습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5장. 김장하는 날",
+      "image_prompts": [
+        "Korean nursing home courtyard on a cold morning during kimchi making day, large red rubber basins of salted cabbage and steam rising from a pot",
+        "women's hands in red rubber gloves spreading red pepper seasoning on cabbage leaves, wooden table, winter sunlight, no faces visible"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "사흘 뒤, 요양원은 해마다 하는 김장 잔치로 들썩였습니다. 마당 가득 절인 배추가 쌓였고, 고춧가루 냄새가 찬 공기에 매웠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그날은 가족들도 일손을 보태러 오는 날이었습니다. 정훈 부부도, 대학생 손자 준서도 왔습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "큰 고무 대야마다 소금에 절인 배추가 숨이 죽어 있었습니다. 어르신들은 휠체어에 앉아 무채를 썰고, 가족들은 장갑을 끼고 속을 넣었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "자, 양념은 이쪽으로요. 어르신들 매운 거 드시면 물 꼭 드세요."
+            },
+            {
+              "who": "grandma",
+              "text": "박 여사, 우리 집 김치는 생새우를 넣어야 시원하다. 내가 예전에 시장 앞에서 쌀 팔 때는 말이다."
+            },
+            {
+              "who": "woman",
+              "text": "어머님, 그 얘기만 세 번째예요. 그래도 오늘은 꼭 생새우 넣을게요."
+            },
+            {
+              "who": "narrator",
+              "text": "어머니의 말끝이 또렷했습니다. 미경은 그 목소리가 자꾸 녹음 속 목소리와 겹쳐 들렸습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "아가씨, 서명은 생각해 봤어요? 일주일 다 돼 가요."
+            },
+            {
+              "who": "daughter",
+              "text": "언니, 물어볼 게 있어요. 아버지 예금 2억 5천, 지금 얼마 남았어요?"
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그건 왜요. 요양원비로 잘 나가고 있어요."
+            },
+            {
+              "who": "narrator",
+              "text": "선영의 고무장갑 낀 손이 잠시 멈추었습니다. 버무리던 양념이 배추 위로 툭 떨어졌습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경은 장독대 뒤로 오빠를 불러냈습니다. 그리고 휴대 전화에 옮겨 둔 녹음을 틀었습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마, 아버지 예금에서 2억만 빌려줘요. 회사가 넘어가요."
+            },
+            {
+              "who": "narrator",
+              "text": "정훈의 얼굴이 하얗게 질렸습니다. 그러나 곧 목소리가 커졌습니다."
+            },
+            {
+              "who": "son",
+              "text": "그래, 빌렸다. 그런데 갚을 거야. 너처럼 몰래 빼먹은 게 아니라고."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠가 빌린 2억은 오빠 말이 다 맞고, 내 이름 통장은 내가 훔친 거야?"
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "그 통장 카드는 누가 갖고 있는데. 네 남편이잖아. 너희 부부가 짜고 한 거지."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 대답하지 못했습니다. 녹음 속 남편의 목소리가 귓가를 떠나지 않았습니다."
+            },
+            {
+              "who": "son",
+              "text": "어머니 후견인 신청 서류 이미 넣었다. 팔순 잔치 날 법무사가 온다. 그날 다 정리하자."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "여보, 사람들 다 봐요. 목소리 좀 낮춰요."
+            },
+            {
+              "who": "son",
+              "text": "내가 왜 낮춰. 도둑은 저쪽인데."
+            },
+            {
+              "who": "narrator",
+              "text": "선영이 정훈의 팔을 붙잡았습니다. 그러나 그녀의 눈은 미경이 아니라 바닥만 향하고 있었습니다. 무언가를 아는 사람의 눈이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "김장은 해가 질 때까지 이어졌습니다. 어머니는 휠체어에 앉아 배추 속을 한 장씩 말아 손자 준서 입에 넣어 주셨습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "우리 강아지, 많이 먹어라. 할미 김치는 이게 마지막일지도 모른다."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 그런 말 하지 마세요. 내년에도 제가 배추 나를게요."
+            },
+            {
+              "who": "narrator",
+              "text": "그런데 준서가 돌아서며 고모의 소매를 슬쩍 당겼습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "고모, 드릴 말씀이 있어요. 아빠 엄마 몰래요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6장. 손자의 고백",
+      "image_prompts": [
+        "snowy bus stop on a rural Korean road at dusk, a young man's hands holding a paper envelope, breath visible in cold air",
+        "stack of overdue bill envelopes and a calculator on a cluttered small office desk at night, cold fluorescent light, empty chair"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "버스 정류장. 해가 지자 강바람이 살을 에었습니다. 준서는 패딩 주머니에서 접힌 종이를 꺼냈습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "고모, 아빠 회사 작년에 문 닫았어요. 집에서도 쉬쉬해요."
+            },
+            {
+              "who": "daughter",
+              "text": "문을 닫아? 오빠는 아직도 매일 출근하던데."
+            },
+            {
+              "who": "grandchild",
+              "text": "출근하는 척하세요. 엄마가 친구 가게에서 일하시고요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "준서는 버스가 올 쪽을 몇 번이나 돌아보았습니다. 누가 들을까 겁이 나는 얼굴이었습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "고모, 저 등록금 대출받았어요. 아빠가 미안하다고 우셨어요. 아빠 우는 거 처음 봤어요."
+            },
+            {
+              "who": "daughter",
+              "text": "준서야, 그걸 왜 이제야 말해."
+            },
+            {
+              "who": "grandchild",
+              "text": "아빠가 고모한테만은 절대 말하지 말랬어요. 고모가 알면 할머니 귀에 들어간다고요."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 조카의 차가운 손을 감싸 쥐었습니다. 스물셋 청년의 손등이 겨울바람에 터 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "준서가 건넨 것은 요양원에서 보낸 독촉장이었습니다. 큰아들 집으로 온 우편이었습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니 요양원비가 작년 가을부터 넉 달이나 밀렸대요. 그런데 이상해요."
+            },
+            {
+              "who": "daughter",
+              "text": "뭐가."
+            },
+            {
+              "who": "grandchild",
+              "text": "그 넉 달치가 어느 날 다 들어왔대요. 아빠가 낸 게 아니래요. 입금자 이름이 그냥, 순자 딸."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "순자 딸. 미경은 그런 돈을 보낸 적이 없었습니다. 순간 은행원의 말이 떠올랐습니다. 작년 가을 넉 달 동안 250만 원씩 빠져나갔다는 말."
+            },
+            {
+              "who": "daughter",
+              "text": "준서야, 아빠가 2억을 빌려 간 거 알고 있었니."
+            },
+            {
+              "who": "grandchild",
+              "text": "회사 빚 막는 데 다 들어갔대요. 그래도 모자랐대요."
+            },
+            {
+              "who": "grandchild",
+              "text": "고모, 아빠가 고모한테 그러는 거, 사실은 무서워서 그래요. 할머니 돈 다 쓴 게 들킬까 봐요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter",
+              "text": "준서야, 혹시 그 독촉장 말고 다른 건 없었니. 이상한 서류 같은 거."
+            },
+            {
+              "who": "grandchild",
+              "text": "부동산에서 온 종이가 있었어요. 할머니 집 계약서 복사본이요. 아빠가 보자마자 찢어 버렸어요."
+            },
+            {
+              "who": "grandchild",
+              "text": "그런데 매수인 칸에 대리인 이름이 하나 있었는데, 아빠가 그걸 보고 한참 멍하니 계셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "그 이름이 누구였는지, 준서는 끝내 보지 못했다고 했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경은 눈을 감았습니다. 오빠를 미워해야 하는데, 이상하게 마음 한구석이 저렸습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "어릴 적 쌀 배달 자전거 뒤에 막내를 태우고 시장 골목을 누비던 오빠였습니다. 쌀가게 집 장남이라 공부도 일도 혼자 짊어졌던 오빠였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤, 미경은 남편이 잠든 사이 그의 외투 주머니를 뒤졌습니다. 그리고 낯선 물건 두 개를 찾아냈습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "하나는 그녀 이름이 새겨진 농협 현금카드였습니다. 또 하나는 열쇠 하나. 열쇠고리에는 손때 묻은 쌀 됫박 모양 장식이 달려 있었습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "이건, 아버지 쌀가게 열쇠고리잖아."
+            },
+            {
+              "who": "narrator",
+              "text": "팔려 버린 이층 집의 열쇠가, 왜 남편 주머니에 있는 걸까요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7장. 쌀 됫박 열쇠",
+      "image_prompts": [
+        "old house key with a small wooden rice measure keychain resting on a dark wool coat pocket, close up, dim bedroom light at night",
+        "quiet Korean market alley at early morning in winter, a shuttered old rice shop and frost on the ground, a man's back walking away in the distance"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "쌀 됫박 열쇠고리. 아버지가 마흔다섯 해 동안 쌀가게 셔터를 올릴 때마다 손에 쥐던 것이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 그 열쇠를 꼭 쥔 채 밤을 새웠습니다. 새벽 다섯 시, 남편이 출근 준비를 했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son_in_law",
+              "text": "오늘 좀 늦어. 거래처 들렀다 올게."
+            },
+            {
+              "who": "daughter",
+              "text": "여보, 요즘 회사는 괜찮아?"
+            },
+            {
+              "who": "son_in_law",
+              "text": "괜찮지. 왜."
+            },
+            {
+              "who": "daughter",
+              "text": "아니야. 추운데 목도리 하고 가."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 남편의 목에 목도리를 둘러 주었습니다. 그 손끝이 차갑게 떨렸습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "남편은 칠 년 동안 한 번도 장모님을 귀찮아한 적이 없었습니다. 휠체어를 들어 계단을 오르내린 것도, 한밤중 응급실로 업고 뛴 것도 그였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 그런 남편을 의심하는 자신이 미웠습니다. 그러나 녹음 속 그 목소리는 분명 남편이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경은 남편 회사에 전화를 걸었습니다. 경리 직원이 머뭇거리다 대답했습니다."
+            },
+            {
+              "who": "young_woman",
+              "text": "김동수 과장님이요? 작년 여름에 희망퇴직하셨는데요. 모르셨어요?"
+            },
+            {
+              "who": "daughter",
+              "text": "작년 여름이요?"
+            },
+            {
+              "who": "young_woman",
+              "text": "네, 퇴직금 정산도 그때 다 끝나셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "작년 여름. 오빠가 엄마 예금을 가져가고, 요양원비가 밀리기 시작한 바로 그 무렵이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "수화기를 내려놓은 미경은 안방 장롱 위 서류함을 열었습니다. 지난 일 년 반 동안 남편이 가져다준 월급 명세서가 고스란히 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그런데 회사 도장이 찍힌 명세서는 작년 여름이 마지막이었습니다. 그 뒤로는 남편이 직접 쓴 봉투만 있었습니다. 봉투마다 꼬박꼬박 같은 금액이 들어 있었습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "회사를 그만뒀는데 월급은 어디서 난 거야."
+            },
+            {
+              "who": "narrator",
+              "text": "봉투 하나 뒷면에 연필로 희미하게 적힌 글씨가 보였습니다. 인력 사무소, 화요일 세 시까지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "남편은 일 년 반 동안 매일 아침 넥타이를 매고 집을 나섰습니다. 그리고 매일 저녁 회사 일이 고되다며 돌아왔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 모든 날이 거짓이었습니다. 미경은 식탁 의자에 무너지듯 앉았습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "칠 년을 같이 엄마를 모신 사람인데. 당신까지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그 시각, 요양원. 박 여사가 미경에게 문자를 보냈습니다. 어머니가 이상한 말씀을 하신다는 것이었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "따님, 어머님이 화요일 귤 봉지 얘기를 자꾸 하세요. 이번 화요일엔 꼭 집에 가야 한다고요."
+            },
+            {
+              "who": "daughter",
+              "text": "집이요? 엄마 집은 팔렸는데요."
+            },
+            {
+              "who": "woman",
+              "text": "그러니까요. 그런데 표정이 하나도 안 흐리세요. 꼭 무슨 날을 기다리는 사람처럼요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter",
+              "text": "엄마, 화요일에 집에 가서 뭘 하시려고요."
+            },
+            {
+              "who": "grandma",
+              "text": "가 보면 안다. 귤 봉지 든 사람 따라가 봐라."
+            },
+            {
+              "who": "narrator",
+              "text": "박 여사가 바꿔 준 전화 너머로, 어머니는 그 한마디만 하고 끊으셨습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다음 날이 바로 화요일이었습니다. 미경은 남편 몰래 그 뒤를 밟기로 했습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "쌀 됫박 열쇠를 주머니에 넣고 나서며 그녀는 생각했습니다. 이 열쇠가 여는 문 뒤에, 무엇이 기다리고 있을까."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "8장. 사위의 화요일",
+      "image_prompts": [
+        "early morning street in a Korean suburb, a middle aged man in a work jacket seen from behind waiting in front of a day labor office, cold breath",
+        "second floor window of an old Korean shop house with a light on at dusk, a woman watching from across the street, seen from behind"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "화요일 새벽 다섯 시 반. 남편은 회사 방향과 반대로 가는 첫 버스를 탔습니다. 미경은 두 정거장 뒤에서 내렸습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "남편이 들어간 곳은 수원역 뒤 인력 사무소였습니다. 넥타이를 풀어 가방에 넣고, 작업 조끼를 꺼내 입었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "시멘트 바닥에 둘러선 사내들이 종이컵 커피를 홀짝였습니다. 난로 위 주전자에서 김이 피어올랐습니다. 남편은 그 무리 맨 끝에 서 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "쉰여섯. 넥타이 대신 작업 장갑을 낀 남편의 모습은 미경이 아는 사람이 아닌 것만 같았습니다."
+            },
+            {
+              "who": "man",
+              "text": "김 씨는 일 년 넘게 하루도 안 빠지고 나와. 화요일만 일찍 가고."
+            },
+            {
+              "who": "narrator",
+              "text": "사무소 사장이 다른 일꾼에게 하는 말이 바람결에 들려왔습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "man",
+              "text": "김 씨, 오늘은 이사 짐 나르는 현장이야. 오후 세 시면 끝나."
+            },
+            {
+              "who": "son_in_law",
+              "text": "네, 사장님. 세 시에 끝나야 해요. 들를 데가 있어서요."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 전봇대 뒤에서 입을 막았습니다. 남편의 굽은 등이 트럭 짐칸에 실려 멀어졌습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "오후 세 시 반. 남편은 흙 묻은 조끼 차림으로 시장 앞에 나타났습니다. 그리고 팔려 버린 이층 집 앞에 멈췄습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "남편이 주머니를 뒤지다 고개를 갸웃했습니다. 열쇠가 없다는 걸 안 것이었습니다. 그는 한참을 셔터 앞에 서 있다가 휴대 전화를 꺼냈습니다."
+            },
+            {
+              "who": "son_in_law",
+              "text": "법무사님, 김동수입니다. 열쇠를 잃어버린 것 같아요. 잔금 날까지는 아무도 들이면 안 되는데."
+            },
+            {
+              "who": "man",
+              "text": "걱정 마세요. 잔금 치르고 등기는 팔순 날 아침에 넣습니다. 매수인 쪽 서류도 다 됐고요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "남편이 통화를 마치고 셔터에 손을 얹었습니다. 그리고 아무도 없는 가게를 향해 혼잣말을 했습니다."
+            },
+            {
+              "who": "son_in_law",
+              "text": "장인어른, 조금만 기다리세요. 이번 달이면 다 됩니다."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 그 말의 뜻을 알 수 없었습니다. 그녀의 귀에는 그저, 남의 집을 가로채려는 사람의 다짐처럼만 들렸습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경은 더는 참지 못하고 길을 건넜습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "당신, 이 집을 사는 거야? 엄마 돈으로? 내 이름 통장 돈으로?"
+            },
+            {
+              "who": "son_in_law",
+              "text": "미경아, 너 여기 어떻게."
+            },
+            {
+              "who": "daughter",
+              "text": "회사는 작년에 그만뒀고, 엄마 돈은 당신 카드로 빠져나갔고, 엄마 집은 당신이 사들이고 있었어."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "남편은 아무 변명도 하지 않았습니다. 고개를 숙인 채, 흙 묻은 손으로 이마를 문질렀습니다."
+            },
+            {
+              "who": "son_in_law",
+              "text": "팔순 날까지만 기다려 줘. 그날 다 말할게."
+            },
+            {
+              "who": "daughter",
+              "text": "칠 년을 엄마 똥 기저귀 같이 갈아 놓고, 이제 와서 엄마 집을 가로채?"
+            },
+            {
+              "who": "narrator",
+              "text": "시장 골목에 겨울 해가 졌습니다. 그날 밤 미경은 친정어머니 사진을 안고 혼자 울었습니다. 오빠도, 남편도, 아무도 믿을 수 없었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "9장. 무너진 남매",
+      "image_prompts": [
+        "Korean apartment living room at night, a family photo frame lying face down on a low table beside a cold cup of tea, dim lamp light",
+        "elderly woman's wrinkled hand holding a younger woman's hand on a white nursing home blanket, soft morning light, close up"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "사흘 뒤, 정훈이 미경의 집 초인종을 눌렀습니다. 손에는 서류 봉투가 들려 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "이층 집 매수인이 투자회사가 아니었다. 법무사 사무소에 알아봤어. 대리인 이름이 김동수더라."
+            },
+            {
+              "who": "daughter",
+              "text": "나도 알아, 오빠."
+            },
+            {
+              "who": "son",
+              "text": "알아? 네 남편이 어머니 집을 몰래 사들였는데 그걸 알고만 있었어?"
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정훈의 목소리가 거실을 울렸습니다. 그런데 미경이 처음으로 오빠의 눈을 똑바로 보았습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠는 엄마 예금 2억 가져갔잖아. 회사 문 닫은 것도 숨겼잖아. 넉 달 요양원비 밀린 것도."
+            },
+            {
+              "who": "son",
+              "text": "누가 그래. 준서냐."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠, 우리 둘 다 엄마한테 떳떳하지 못해. 그런데 왜 나만 도둑이야."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정훈은 현관에서 구두를 신다 말고 돌아섰습니다. 그의 눈가가 붉었지만 목소리는 끝까지 단단했습니다."
+            },
+            {
+              "who": "son",
+              "text": "너는 모른다. 장남으로 산다는 게 어떤 건지. 아버지는 나한테 늘 쌀가게 집 기둥이 되라고 했다."
+            },
+            {
+              "who": "daughter",
+              "text": "그 기둥이 엄마 예금 털어서 회사 막는 거야?"
+            },
+            {
+              "who": "son",
+              "text": "그래서 갚는다고 했잖아. 갚을 길이 막혀서 그렇지."
+            },
+            {
+              "who": "narrator",
+              "text": "오빠의 마지막 말끝이 갈라졌습니다. 미경은 그 순간 오빠가 울고 있다는 걸 알았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정훈의 어깨가 처음으로 흔들렸습니다. 그러나 그는 끝내 고개를 들지 않았습니다."
+            },
+            {
+              "who": "son",
+              "text": "팔순 날 후견인 결정 나면 어머니 재산은 내가 맡는다. 동수가 산 집도 다시 찾아올 거다."
+            },
+            {
+              "who": "narrator",
+              "text": "문이 쾅 닫혔습니다. 남편 동수는 안방 문 앞에 서서 그 모든 말을 듣고 있었습니다."
+            },
+            {
+              "who": "son_in_law",
+              "text": "미경아, 미안하다. 그런데 지금은 말할 수가 없어. 장모님하고 약속했어."
+            },
+            {
+              "who": "daughter",
+              "text": "엄마하고? 엄마는 나도 못 알아보는데 무슨 약속을 해."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다음 날 미경은 요양원에 갔습니다. 어머니는 창가에서 졸고 계셨습니다. 미경은 어머니 무릎에 얼굴을 묻었습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "엄마, 나 어떡해. 오빠도 동수 씨도 다 엄마 돈만 봐. 나 혼자야."
+            },
+            {
+              "who": "narrator",
+              "text": "그때 어머니의 손이 미경의 머리를 천천히 쓸었습니다. 어릴 적 열이 나던 밤처럼."
+            },
+            {
+              "who": "grandma",
+              "text": "미경아, 사람 속은 귤 같아서 까 봐야 안다. 조금만 기다려라."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter",
+              "text": "엄마, 방금 뭐라고 하셨어요. 엄마, 나 알아보는 거지?"
+            },
+            {
+              "who": "narrator",
+              "text": "어머니는 대답 대신 미경의 손바닥을 두 번, 꾹 눌렀습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경이 놀라 고개를 들었습니다. 그러나 어머니는 다시 창밖만 보고 계셨습니다. 방금 그 목소리가 꿈이었나 싶을 만큼."
+            },
+            {
+              "who": "woman",
+              "text": "따님, 어머님 팔순 잔치 준비 다 됐어요. 어머님이 꼭 라디오를 가져오라고 하셨어요. 그리고 이것도요."
+            },
+            {
+              "who": "narrator",
+              "text": "박 여사가 내민 것은 누렇게 바랜 카세트테이프 하나였습니다. 겉에는 낯익은 아버지 글씨가 적혀 있었습니다. 미경이 몫."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "10장. 팔순 잔치",
+      "image_prompts": [
+        "small banquet hall in a Korean nursing home decorated for an eightieth birthday, a low table with rice cakes and fruit, paper lanterns, warm light",
+        "elderly Korean woman in a pale pink hanbok seen from behind sitting in a wheelchair at the front of a hall, family figures blurred in the background"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "팔순 잔칫날 아침. 요양원 강당에는 떡과 과일이 차려졌습니다. 분홍 한복을 입은 어머니가 휠체어에 앉아 맨 앞자리에 계셨습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정훈 부부와 준서, 미경과 동수. 그리고 검은 서류 가방을 든 법무사가 맨 뒷줄에 앉았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "강당 창으로 겨울 햇살이 비껴 들었습니다. 팔순 상 위에는 떡과 귤, 그리고 박 여사가 직접 구운 시루떡이 김을 올리고 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "동수는 오늘따라 새 양복을 입고 있었습니다. 그의 손에는 서류 봉투 하나가 꽉 쥐어져 있었습니다. 미경은 남편과 눈을 마주치지 않았습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "고모, 할머니 오늘 기분 좋아 보이세요. 아침에 제 이름도 부르셨어요."
+            },
+            {
+              "who": "daughter",
+              "text": "그래? 고모 이름은 안 부르시던데."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니가 고모 이름은 오늘 아껴 두신대요. 무슨 말인지 모르겠어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "young_woman",
+              "text": "오늘 한순자 어르신의 팔순을 진심으로 축하드립니다. 가족분들 한 말씀씩 해 주시겠어요?"
+            },
+            {
+              "who": "narrator",
+              "text": "사회를 맡은 요양원 사회복지사였습니다. 정훈이 먼저 일어섰습니다."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 팔순 축하드립니다. 그리고 오늘 가족 모두 있는 자리에서 정리할 게 있습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "아가씨, 오늘 끝내요. 우리도 지쳤어요."
+            },
+            {
+              "who": "daughter",
+              "text": "언니, 저는 끝낼 게 없어요. 엄마 생신 축하하러 왔어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "어머니 판단력이 흐려지셔서 제가 후견인 신청을 했습니다. 막내 이름 통장으로 2억 1천이 빠져나갔고, 어머니 집은 막내 사위가 사들였습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "다 서류로 확인한 거예요. 법무사님도 와 계세요."
+            },
+            {
+              "who": "narrator",
+              "text": "강당이 웅성거렸습니다. 다른 어르신 가족들의 시선이 미경에게 꽂혔습니다. 미경은 고개를 들 수 없었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "법무사가 가방에서 후견 신청 서류를 꺼냈습니다. 다른 어르신의 가족들은 숨을 죽인 채 지켜보았습니다."
+            },
+            {
+              "who": "man",
+              "text": "오늘은 가족분들 의견만 듣기로 했습니다. 결정은 법원에서 합니다."
+            },
+            {
+              "who": "son",
+              "text": "그래도 막내가 저지른 일은 다 밝혀야지요. 어머니 앞에서요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "미경아, 지금이라도 각서에 서명해라. 그럼 경찰엔 안 간다."
+            },
+            {
+              "who": "son_in_law",
+              "text": "형님, 잠깐만요. 오늘 아침 등기가 들어갔습니다. 이제 말씀드려도 됩니다."
+            },
+            {
+              "who": "son",
+              "text": "등기? 네가 산 집 등기 말이냐. 뻔뻔하게도."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때였습니다. 맨 앞자리에서 휠체어 바퀴가 끼익 돌았습니다. 어머니가 손자 준서의 팔을 잡고, 천천히 일어서셨습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "정훈아, 앉거라. 니 에미 아직 정신 멀쩡하다."
+            },
+            {
+              "who": "narrator",
+              "text": "강당 안의 모든 숨소리가 멎었습니다. 일 년 내내 흐리던 어머니의 눈이, 칼날처럼 맑았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter",
+              "text": "엄마."
+            },
+            {
+              "who": "grandma",
+              "text": "미경아, 그 라디오 가져왔지. 박 여사, 테이프 넣어 주게."
+            },
+            {
+              "who": "narrator",
+              "text": "박 여사가 미경이 몫이라고 적힌 테이프를 라디오에 밀어 넣었습니다. 딸깍. 재생 단추가 눌리는 소리가 강당에 울렸습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "11장. 아버지의 테이프",
+      "image_prompts": [
+        "hands pressing the play button of an old portable cassette radio on a banquet table, a faded handwritten cassette label blurred, soft light",
+        "old Korean rice shop interior in the 1990s style, wooden rice bins and a brass rice measure on a counter, dusty golden afternoon light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "잡음 너머로 기침 소리가 들렸습니다. 그리고 칠 년 전 세상을 떠난 아버지의 목소리가 흘러나왔습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "순자야, 내가 오래 못 갈 것 같아 이걸 남긴다. 미경이가 제 일 접고 당신 곁에 남겠다고 할 거다."
+            },
+            {
+              "who": "grandpa",
+              "text": "그 애는 돈 주면 안 받는다. 그러니 그 애 이름으로 통장 하나 만들어 다달이 넣어 줘라. 간병 품삯이다."
+            },
+            {
+              "who": "grandpa",
+              "text": "그리고 이 집은 절대 팔지 마라. 미경이 늙어서 살 집이다. 정훈이는 내가 대학 보내고 장사 밑천도 줬다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "강당 뒤편에서 누군가 훌쩍이는 소리가 들렸습니다. 아버지를 기억하는 요양원 어르신 한 분이 고개를 끄덕이셨습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "테이프 속 아버지의 숨소리는 가빴습니다. 병상에서 마지막 힘을 짜내 녹음한 목소리였습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "미경아, 이 말 들으면 엄마 원망하지 마라. 다 내가 시킨 거다. 우리 막내, 고맙다."
+            },
+            {
+              "who": "narrator",
+              "text": "딸깍. 테이프가 멈추었습니다. 정적 속에서 라디오의 작은 빨간 불만 깜빡였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "강당이 고요해졌습니다. 미경의 손에서 손수건이 떨어졌습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "그 통장, 내가 만들었다. 동수한테 도장 들려 보내서. 칠 년 동안 매달 10일에 250만 원씩 넣었다."
+            },
+            {
+              "who": "daughter",
+              "text": "엄마, 그럼 그 돈이 다 빠져나간 건."
+            },
+            {
+              "who": "grandma",
+              "text": "그것도 내가 시켰다. 작년 여름 정훈이가 내 예금 2억 가져가고, 요양원비가 밀리더라. 그래서 동수더러 미경이 통장에서 내 요양원비를 내라 했다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son_in_law",
+              "text": "장모님께서 형님 체면 상한다고, 입금자 이름을 순자 딸로 하라셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "정훈의 얼굴에서 핏기가 가셨습니다. 밀린 요양원비를 대신 내 준 순자 딸은 바로 막내의 통장이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "집은 정훈이가 몰래 내놨더라. 그래서 내가 먼저 손을 썼다. 사는 사람을 우리가 하자고."
+            },
+            {
+              "who": "grandma",
+              "text": "미경이 통장에 남은 2억에, 동수가 제 퇴직금 1억 2천을 보탰다. 그걸로 이 집을 3억 2천에 샀다."
+            },
+            {
+              "who": "grandma",
+              "text": "집값은 내 새 통장에 고스란히 있다. 동수 퇴직금부터 돌려주고, 나머지는 내 요양원비다."
+            },
+            {
+              "who": "son",
+              "text": "그럼 투자회사 대리인이라던 그 사람이."
+            },
+            {
+              "who": "son_in_law",
+              "text": "제가 법무사님 통해서 산 겁니다. 매수인 이름은 처음부터 제가 아니었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "동수가 쥐고 있던 서류 봉투를 열어 법무사에게 건넸습니다. 오늘 아침 접수된 등기부 등본이었습니다. 법무사가 안경을 고쳐 쓰고 소리 내 읽었습니다."
+            },
+            {
+              "who": "man",
+              "text": "수원시 상가 주택 소유자, 오미경. 오늘 오전 아홉 시 등기 완료되었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 숨을 쉴 수가 없었습니다. 남편이 사들였다던 집. 그 집의 주인은, 바로 그녀 자신이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경의 머릿속에서 지난 몇 주가 빠르게 되감겼습니다. 화요일의 귤 봉지, 사위가 들고 간 카드, 인력 사무소의 새벽, 셔터 앞의 혼잣말."
+            },
+            {
+              "who": "narrator",
+              "text": "남편이 셔터 앞에서 장인어른께 기다리라던 말. 그것은 집을 가로채겠다는 다짐이 아니라, 아버지의 집을 지켜 내겠다는 약속이었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "12장. 각서를 찢는 손",
+      "image_prompts": [
+        "torn pieces of a white paper scattered on a wooden floor of a banquet hall beside a wheelchair wheel, soft afternoon light, no writing visible",
+        "middle aged Korean man kneeling on a floor seen from behind, an elderly woman's hand resting on his shoulder, warm window light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "강당 안은 누구 하나 움직이지 않았습니다. 시루떡에서 오르던 김마저 멈춘 것만 같았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "동수는 새 양복 소매 끝으로 눈가를 훔쳤습니다. 일 년 반 동안 아내에게 거짓말을 하며 새벽 첫차를 탄 남자의 눈이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "미경이 남편을 돌아보았습니다. 흙 묻은 작업 조끼, 새벽 인력 사무소, 일 년 반의 거짓말."
+            },
+            {
+              "who": "daughter",
+              "text": "당신, 퇴직금을 다 넣은 거야? 그래서 새벽마다 일 나간 거야?"
+            },
+            {
+              "who": "son_in_law",
+              "text": "장모님 집이 남한테 넘어가면 당신 평생 못 웃을 것 같았어. 말하면 당신이 말렸을 거고."
+            },
+            {
+              "who": "son_in_law",
+              "text": "팔순 날 아침에 등기 끝나면 장모님이 직접 말씀하신다고 하셨어. 그때까지 입 다물기로 약속했어."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter",
+              "text": "엄마, 그럼 나를 못 알아본 척한 것도."
+            },
+            {
+              "who": "grandma",
+              "text": "정훈이가 후견인 서류를 들고 다니는데, 내가 정신 맑다 하면 등기 날 전에 무슨 짓을 할지 몰랐다. 미안하다, 내 새끼."
+            },
+            {
+              "who": "grandma",
+              "text": "그래도 매일 밤 니 손바닥은 두 번씩 눌렀다. 니는 알아들을 줄 알았다."
+            },
+            {
+              "who": "narrator",
+              "text": "미경은 어머니 무릎에 엎드려 소리 내 울었습니다. 칠 년 동안 한 번도 울지 않던 사람이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "강당 한가운데, 정훈이 홀로 서 있었습니다. 그의 손에 들린 각서가 바르르 떨렸습니다."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 제가 회사 망한 걸 숨기려고, 미경이를 도둑으로 몰았습니다."
+            },
+            {
+              "who": "son",
+              "text": "엄마 돈 2억 다 날리고, 그게 들킬까 무서워서 막내한테 다 뒤집어씌웠어요."
+            },
+            {
+              "who": "narrator",
+              "text": "정훈이 무릎을 꿇었습니다. 선영이 그 곁에 따라 앉아 얼굴을 감쌌습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정훈의 목소리는 쉬어 있었습니다. 그는 한 마디 한 마디를 토해 내듯 이어 갔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "회사가 무너지던 날, 그는 아내와 아들에게도 말하지 못했습니다. 아버지가 물려준 장남의 자리를 지키려다, 결국 가장 지켜야 할 사람들을 잃을 뻔한 것이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "아가씨, 미안해요. 저도 알면서 모른 척했어요. 그이가 무너질까 봐서요."
+            },
+            {
+              "who": "grandchild",
+              "text": "아빠, 이제 그만 숨어요. 저도 알바해서 같이 갚을게요."
+            },
+            {
+              "who": "narrator",
+              "text": "어머니가 정훈의 손에서 각서를 받아 들었습니다. 그리고 천천히, 두 번 찢었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "찢어진 종잇조각이 강당 바닥으로 하얗게 흩어졌습니다. 박 여사가 조용히 허리를 굽혀 그것을 한 장씩 주웠습니다."
+            },
+            {
+              "who": "woman",
+              "text": "어르신, 이건 제가 버릴게요. 오늘은 좋은 날이잖아요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "형제는 종이로 묶는 게 아니다. 니 아버지가 쌀 한 되도 외상 장부에만 적었지, 사람 마음은 안 적었다."
+            },
+            {
+              "who": "grandma",
+              "text": "2억은 갚아라. 내한테 말고, 니 동생 통장에다. 한 달에 얼마든 좋으니, 니 손으로 넣어라."
+            },
+            {
+              "who": "son",
+              "text": "예, 어머니. 꼭 그러겠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정훈이 동생을 돌아보았습니다. 미경이 먼저 손을 내밀었습니다. 수십 년 만에 잡아 보는 오빠의 손은, 쌀가게 시절처럼 거칠었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "13장. 다시 올린 셔터",
+      "image_prompts": [
+        "old rice shop shutter half raised in early spring morning at a Korean market street, a wheelchair at the doorway and plum blossoms nearby",
+        "warm floor heated room with an elderly woman's hand on a portable radio and tangerines on a tray, three generations' hands around a small table"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "이듬해 삼월, 수원 시장 앞 이층 집. 칠 년 동안 내려져 있던 쌀가게 셔터가 끼릭끼릭 소리를 내며 올라갔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "셔터를 올린 사람은 정훈이었습니다. 그는 작은 반찬가게 일을 시작했고, 매달 10일이면 동생 통장에 돈을 넣었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "봄볕이 쌀가게 안 깊숙이 들어왔습니다. 칠 년 묵은 먼지 속에서 아버지의 쌀통들이 나무 냄새를 풍겼습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정훈은 그 쌀통을 하나하나 닦아 반찬 진열대로 바꾸었습니다. 가게 이름은 그대로 두었습니다. 만철이네."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "미경아, 이번 달 오십만 원 넣었다. 적어서 미안하다."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠, 액수가 뭐가 중요해. 오빠가 이 셔터 올려 준 게 더 고마워."
+            },
+            {
+              "who": "son",
+              "text": "아버지 열쇠고리, 동수한테 돌려받았다. 이건 이제 네가 가져라."
+            },
+            {
+              "who": "narrator",
+              "text": "쌀 됫박 열쇠고리가 미경의 손바닥 위에서 반짝였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "아가씨, 반찬은 제가 만들게요. 그이는 배달하고요."
+            },
+            {
+              "who": "daughter",
+              "text": "언니 손맛이면 시장 사람들 줄 서겠어요."
+            },
+            {
+              "who": "narrator",
+              "text": "선영은 그날 처음으로 앞치마를 두르고 시누이 앞에서 웃었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "어머니는 요양원을 나와 다시 이층 집 아랫방으로 돌아오셨습니다. 고관절은 지팡이에 기대 걸을 만큼 나아졌습니다."
+            },
+            {
+              "who": "woman",
+              "text": "어르신, 저 놀러 왔어요. 오늘도 화투 한판 하셔야죠."
+            },
+            {
+              "who": "grandma",
+              "text": "박 여사, 오늘은 져 주지 마라. 내 정신 멀쩡한 거 다 들켰으니."
+            },
+            {
+              "who": "narrator",
+              "text": "박 여사는 쉬는 날마다 귤 한 봉지를 들고 찾아왔습니다. 집 안에 웃음소리가 가득했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "남편 동수는 인력 사무소 대신, 동네 이삿짐센터에 정식으로 일자리를 얻었습니다. 새벽 다섯 시 반, 이번에는 미경이 그의 목에 목도리를 둘러 주었습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "이제 거짓말 출근은 없는 거지?"
+            },
+            {
+              "who": "son_in_law",
+              "text": "없어. 화요일엔 장모님 귤 사 들고 일찍 올게."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "사위가 된 지 스물다섯 해. 동수는 처음으로 장모님 앞에서 큰 소리로 웃었습니다. 미경은 그 웃음을 오래 바라보았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "저녁이 되자 온 가족이 아랫방 밥상에 둘러앉았습니다. 준서가 할머니 김치를 길게 찢어 밥 위에 얹어 드렸습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "할머니, 작년에 마지막 김치라고 하셨잖아요. 올겨울에도 같이 담가요."
+            },
+            {
+              "who": "grandma",
+              "text": "그래, 우리 강아지. 할미가 거짓말 한 번 더 했구나."
+            },
+            {
+              "who": "narrator",
+              "text": "밥상 위로 웃음이 터졌습니다. 정훈도, 선영도, 오랜만에 소리 내어 웃었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤, 미경은 어머니 머리맡 효도 라디오의 빨간 단추를 눌렀습니다. 그리고 아버지께 들려드리듯 천천히 말했습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "아버지, 집 안 팔았어요. 오빠도 돌아왔어요. 우리 이제 괜찮아요."
+            },
+            {
+              "who": "narrator",
+              "text": "가족을 묶는 것은 각서 한 장이 아니라, 말없이 서로의 손바닥을 눌러 주는 마음이었습니다. 그 봄, 쌀가게 셔터는 다시는 내려가지 않았습니다."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "오늘 사연, 끝까지 들어 주셔서 정말 고맙습니다. 구독과 좋아요 눌러 주시면 더 따뜻한 사연으로 다시 찾아뵙겠습니다.",
+  "description": "칠 년 동안 어머니를 간병한 막내딸 미경 앞에, 큰오빠가 각서 한 장을 내밉니다.\n막내 이름의 통장으로 2억 1천만 원이 빠져나갔다는 것. 그런데 미경은 그 통장을 본 적도 없습니다.\n치매로 딸도 못 알아보는 어머니, 회사에 간다며 새벽마다 집을 나서는 남편, 그리고 녹음 버튼이 켜진 작은 효도 라디오.\n팔순 잔칫날, 아버지가 남긴 카세트테이프가 돌아가는 순간 모든 것이 뒤집힙니다.\n\n여러분이라면 끝까지 아무 말 없이 기다릴 수 있었을까요? 댓글로 들려주세요.\n구독과 좋아요는 큰 힘이 됩니다 🙏\n※ 이 영상은 사연을 바탕으로 각색했으며, AI 이미지와 AI 음성을 사용했습니다.",
+  "tags": [
+    "사연",
+    "반전사연",
+    "감동사연",
+    "간병사연",
+    "요양원사연",
+    "형제갈등",
+    "가족사연",
+    "오디오북",
+    "시니어오디오북",
+    "사연라디오",
+    "라디오드라마",
+    "잠잘때듣는사연",
+    "1시간사연",
+    "눈물사연"
+  ],
+  "coupang": {
+    "search": "효도 라디오",
+    "url": "https://link.coupang.com/a/ie26k4dtHo",
+    "keywords": [
+      "라디오",
+      "효도선물",
+      "어머니",
+      "녹음"
+    ],
+    "reason": "사연 속 어머니가 머리맡에 두고 녹음하던 효도 라디오와 연결"
+  }
+}
