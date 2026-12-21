@@ -1,0 +1,1017 @@
+{
+  "title": "느티나무 밑 항아리, 마을이 숨긴 것",
+  "voice": "ko-KR-InJoonNeural",
+  "category": "⑧ 시골·고향의 땅·이웃·마을 비밀(쇼츠 '느티나무 밑 항아리, 마을이 숨긴 것' 938회의 긴 이야기: 재개발 첫 삽에 나온 항아리, 1994년 곗돈 600만 원 도망 소문, 귀퉁이 깨진 아버지 도장, 서른여덟 집 도장 한지, 위조 양도각서와 보상금 2억 1천)",
+  "twists": [
+    "정체 반전: 곗돈 들고 도망친 도둑으로 알려진 아버지가 실은 서른여덟 집에 6년 동안 한 집도 빠짐없이 다 갚았고, 마을 사람 모두 그걸 알고도 입을 다물었다",
+    "가해자 반전: 아버지를 도둑이라 가장 먼저 떠든 이장 아들 성진이 1994년 양도각서를 위조해 보상금 2억 1천을 가로채려 했다(귀퉁이 깨진 도장으로 들통)",
+    "숨겨진 글·이미 알고 있던 가족: 한지 맨 아래 줄의 주인은 정우 자신 — 곗돈 600만 원은 열여섯 정우의 심장 수술비였고, 아버지는 아들이 빚을 지고 살지 않도록 스스로 도둑 누명을 썼으며 어머니는 32년 내내 알고 있었다"
+  ],
+  "thumbnail_text": "느티나무 밑 항아리",
+  "thumbnail_sub": "마을이 숨긴 것",
+  "thumbnail_prompt": "shocked middle-aged Korean man on the right side holding an old clay jar lid, tears in his eyes, elderly village chief kneeling behind him under a huge winter tree",
+  "ending": "따뜻한",
+  "from_short": "shorts/done/20261219-1251.json",
+  "chapters": [
+    {
+      "title": "1장. 항아리가 나온 날",
+      "image_prompts": [
+        "an old brown clay jar half buried in dark frozen soil among the thick roots of a huge old zelkova tree, a shovel blade beside it, gray winter morning",
+        "an elderly Korean man in a padded winter jacket kneeling on frosty ground before a construction site, seen from behind, village people standing far behind him"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "느티나무 밑을 파던 삽날에 낡은 항아리 하나가 걸려 올라왔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "삼십이 년 만에 내려온 고향, 마을 재개발 첫 공사 날이었습니다."
+            },
+            {
+              "who": "son",
+              "text": "저게 뭐예요? 누가 나무 밑에 항아리를 묻었대요?"
+            },
+            {
+              "who": "narrator",
+              "text": "그 순간, 항아리를 본 이장 최만호 어르신이 삽 든 사람들 앞에 털썩 무릎을 꿇었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "박정우의 아버지는 1994년, 마을 곗돈 육백만 원을 들고 밤사이 도망쳤다는 소리를 평생 듣다 돌아가셨습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 아버지는 정말 도둑이었을까요. 그 돈은 대체 어디로 갔을까요. 이 일의 진실은 마지막에 모두 밝혀집니다. 끝까지 함께 들어 주세요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandpa",
+              "text": "덕수야... 내가 미안하다. 내가 진작 파냈어야 했는데."
+            },
+            {
+              "who": "son",
+              "text": "이장님, 지금 우리 아버지 이름을 부르신 거예요? 이게 우리 아버지 항아리라고요?"
+            },
+            {
+              "who": "narrator",
+              "text": "이장님은 대답 대신 떨리는 손으로 항아리 뚜껑을 열었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "마을 사람들이 숨을 죽였습니다. 그런데 항아리 속에는 돈이 한 푼도 없었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "기름종이에 싼 나무 도장 하나, 그리고 여러 번 접힌 낡은 한지 한 장뿐이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "이장님이 그 도장을 들어 올리자, 둘러선 어르신 몇이 눈을 질끈 감았습니다."
+            },
+            {
+              "who": "son",
+              "text": "이건 아버지 도장이에요. 귀퉁이 깨진 것까지 똑같아요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우가 한지를 펼치자 마을 사람 서른여덟 명의 이름이 줄지어 나왔습니다. 이름마다 빨간 도장이 찍혀 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "김옥분, 최만호, 양순덕... 이거 다 그때 계원들 이름 아니에요?"
+            },
+            {
+              "who": "narrator",
+              "text": "맨 아래 한 줄만은 따로 접혀 붙어 있었습니다. 정우가 그 줄을 펴려는 순간, 이장님이 정우의 손목을 붙잡았습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "그 줄은 읽지 말게. 자네는 그 줄을 읽으면 안 돼."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때 사람들 틈을 헤치고 굵은 목소리가 끼어들었습니다. 이장님의 아들 최성진이었습니다."
+            },
+            {
+              "who": "man",
+              "text": "아버지, 왜 도둑놈 물건 앞에서 무릎을 꿇으세요. 마을 땅에서 나왔으면 마을 겁니다."
+            },
+            {
+              "who": "narrator",
+              "text": "성진은 정우의 손에서 한지를 낚아채 품에 넣었습니다. 그리고 정우의 귀에 대고 낮게 말했습니다."
+            },
+            {
+              "who": "man",
+              "text": "너희 아버지가 무슨 짓을 했는지 온 동네가 다 안다. 괜히 들쑤시지 마라."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지는 정말 무슨 짓을 했던 걸까요. 정우는 그날, 그 대답을 꼭 들어야겠다고 마음먹었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2장. 도둑의 아들",
+      "image_prompts": [
+        "a small rural guesthouse room in a Korean village at night, a middle-aged man sitting alone on a heated floor, seen from behind, paper door trembling in the wind",
+        "a winter apple orchard in the Korean countryside at dusk, bare branches, a huge old zelkova tree standing alone at the edge of the field"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤, 정우는 마을 어귀 민박집 방에 혼자 앉아 있었습니다. 멀리서 개 짖는 소리가 들려왔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "섣달 찬바람이 문풍지를 흔들 때마다, 정우는 버릇처럼 왼쪽 가슴을 문질렀습니다. 열여섯 살 여름에 받은 수술 자국이 추우면 욱신거렸습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "이 마을은 산 아래 서른여덟 집이 모여 사는 솔미마을입니다. 마을 한가운데 삼백 년 된 느티나무가 서 있고, 그 나무를 옮겨 심는 것이 공사의 첫 순서였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그해 여름, 정우는 과수원에서 쓰러져 서울 큰 병원에서 심장 수술을 받았습니다. 수술비는 아버지 공사판에서 가불을 해 줬다고 들었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그런데 수술을 마치고 깨어나 보니, 식구들은 이미 고향을 떠나 서울 단칸방에 살고 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "왜 이사 왔냐고 물으면 아버지는 늘 한마디만 하셨죠. 묻지 마라, 다 지난 일이다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "몇 해 뒤, 정우는 친척 결혼식에서 처음으로 그 수군거림을 들었습니다. 저 집 아버지가 곗돈 육백 들고 튄 사람이라고."
+            },
+            {
+              "who": "son",
+              "text": "그날부터 저는 아버지 얼굴을 똑바로 보지 못했습니다. 2009년에 아버지가 돌아가실 때까지요."
+            },
+            {
+              "who": "narrator",
+              "text": "정우는 그 뒤로 고향 쪽으로는 고개도 돌리지 않았습니다. 명절에도, 아버지 제사 때도 고향 얘기는 집 안에서 금기였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우가 이번에 내려온 데는 이유가 있었습니다. 느티나무가 선 자리는 원래 아버지 과수원 땅이었고, 보상금 2억 1천만 원이 걸려 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그런데 오후에 시행사 현장 사무실에서 들은 말은 뜻밖이었습니다."
+            },
+            {
+              "who": "young_man",
+              "text": "박정우 님, 마을 법인에서 이의를 냈습니다. 이 땅은 1994년에 이미 마을로 넘어갔다고요. 법인 대표가 최성진 씨입니다."
+            },
+            {
+              "who": "son",
+              "text": "넘어가다니요? 아버지는 그런 말씀 한 번도 안 하셨어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우는 서울에 계신 어머니 이순례 여사에게 전화를 걸었습니다. 여든셋, 귀가 조금 어두워진 어머니였습니다."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 느티나무 밑에서 항아리가 나왔어요. 아버지 도장하고 마을 사람들 이름 적힌 종이가 들어 있었어요."
+            },
+            {
+              "who": "narrator",
+              "text": "수화기 너머로 한참 동안 아무 소리도 들리지 않았습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "그 항아리가... 아직 거기 있었구나."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 알고 계셨어요? 뭘 알고 계셨던 거예요?"
+            },
+            {
+              "who": "grandma",
+              "text": "전화로 할 얘기가 아니다. 내가 내려가마. 그때까지 그 종이 맨 아래 줄은 절대 펴지 마라."
+            },
+            {
+              "who": "narrator",
+              "text": "어머니까지 같은 말을 했습니다. 도대체 그 한 줄에 무엇이 적혀 있기에."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3장. 서른여덟 개의 도장",
+      "image_prompts": [
+        "an old folded sheet of Korean hanji paper spread on a warm floor mat, rows of small red seal marks, a wooden seal stamp wrapped in oiled paper beside it",
+        "an elderly Korean man's weathered hands handing over a folded paper at a guesthouse doorway at dawn, breath visible in cold air"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "이튿날 새벽, 민박집 문을 두드린 사람은 뜻밖에도 이장님이었습니다. 하얀 입김을 뿜으며 품에서 한지를 꺼냈습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "어젯밤 성진이 방에서 도로 가져왔네. 이건 자네 아버지 것이니 자네가 가지고 있어야지."
+            },
+            {
+              "who": "son",
+              "text": "이장님, 어제 왜 무릎을 꿇으셨어요? 우리 아버지한테 미안할 일이 뭐가 있으세요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "그건 다 읽고 나면 말하겠네. 맨 아래 줄만 빼고 읽어 보게."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우는 방바닥에 한지를 펼쳤습니다. 맨 위에는 붓글씨로 한 줄이 적혀 있었습니다. 1994년 8월, 느티나무 아래 서른여덟 집."
+            },
+            {
+              "who": "narrator",
+              "text": "이름 옆마다 계원의 도장과 아버지의 도장이 나란히 찍혀 있었고, 숫자와 날짜가 적혀 있었습니다. 십오만 팔천 원, 1995년 3월. 십오만 팔천 원, 1996년 11월."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지 도장 자국은 하나같이 오른쪽 위 귀퉁이가 동그랗게 비어 있었습니다. 어릴 적 정우가 경운기에서 떨어뜨려 깨진 바로 그 자리였습니다."
+            },
+            {
+              "who": "son",
+              "text": "이건 빌려 간 사람 명단이 아니네요. 돈을 돌려받았다는 표시예요."
+            },
+            {
+              "who": "grandpa",
+              "text": "그렇네. 자네 아버지는 서른여덟 집에 한 집도 빠짐없이 다 갚았어. 육 년이 걸렸지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우는 머릿속으로 셈을 해 보았습니다. 육백만 원을 서른여덟 집으로 나누면 한 집에 십오만 팔천 원 남짓. 숫자가 딱 맞았습니다."
+            },
+            {
+              "who": "son",
+              "text": "그럼 우리 아버지는 도둑이 아니었네요. 그런데 왜 아무도 말을 안 했어요? 이 동네 사람들, 다 알고 있었던 거잖아요!"
+            },
+            {
+              "who": "grandpa",
+              "text": "알았지. 다 알았어. 그래서 어제 다들 고개를 못 든 거네."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우는 숨이 막혔습니다. 삼십이 년 동안 아버지를 도둑이라 부른 마을이, 사실은 진실을 알고 있었던 것입니다."
+            },
+            {
+              "who": "son",
+              "text": "이장님, 그럼 처음에 그 육백만 원은 왜 가져가신 거예요? 그 돈은 어디로 간 거예요?"
+            },
+            {
+              "who": "narrator",
+              "text": "이장님은 창밖 느티나무 쪽을 오래 바라보았습니다. 마치 그 나무에게 허락이라도 구하는 얼굴이었습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "그건 자네 어머니가 오시면 들어야 하네. 나 혼자 입에 올릴 수 없는 약속이 있어."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때 민박집 마당으로 트럭 한 대가 거칠게 들어섰습니다. 성진이 서류 봉투를 흔들며 내렸습니다."
+            },
+            {
+              "who": "man",
+              "text": "정우야, 항아리 보고 감동받을 거 없다. 너희 아버지는 돈으로 다 못 갚아서 땅으로 갚은 거야."
+            },
+            {
+              "who": "narrator",
+              "text": "정우는 성진의 눈을 똑바로 보았습니다. 어제까지만 해도 고개를 숙였을 눈이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "봉투에서 나온 것은 누렇게 바랜 양도각서 한 장이었습니다. 맨 아래 박덕수라는 이름 옆에, 빨간 도장이 또렷하게 찍혀 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4장. 계주 할머니",
+      "image_prompts": [
+        "a traditional Korean tile roof house at the end of a village lane in winter, frost on a stone wall, a bare persimmon tree with a few dried fruits",
+        "an elderly Korean woman's wrinkled finger gently tracing small red seal marks on old hanji paper on a low wooden table, soft window light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "양도각서를 본 정우는 그길로 마을 끝 기와집으로 걸어갔습니다. 서리 낀 돌담 위로 감나무 가지가 앙상했습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그곳에는 1994년에 계를 맡았던 계주, 여든여덟 살 김옥분 할머니가 살고 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "마당에는 장독 몇 개가 볕을 쬐고 있었고, 방 안에서는 라디오 트로트 소리가 작게 흘러나왔습니다. 할머니는 지팡이를 짚고 마루 끝까지 나와 정우를 맞았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "woman",
+              "text": "아이고, 덕수네 정우 아니냐. 이리 와라, 얼굴 좀 보자."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니는 정우의 손을 꼭 잡더니, 뜬금없이 정우의 가슴께를 바라보았습니다."
+            },
+            {
+              "who": "woman",
+              "text": "가슴은 이제 괜찮으냐. 겨울 되면 시리지는 않고?"
+            },
+            {
+              "who": "son",
+              "text": "할머니가 그걸 어떻게 아세요? 제가 수술한 거, 고향에서는 아무도 모르는데요."
+            },
+            {
+              "who": "woman",
+              "text": "알지. 내가 왜 모르겄냐."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우는 품에서 한지를 꺼내 보였습니다. 할머니의 주름진 손가락이 자기 이름 옆 도장을 천천히 쓸었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "이 도장, 내가 찍었다. 마지막 돈 받던 날, 덕수가 내 앞에서 넙죽 절을 하더구나. 이제 다 갚았습니다, 하고."
+            },
+            {
+              "who": "son",
+              "text": "할머니, 그럼 처음에 아버지가 곗돈 상자를 들고 간 건 맞는 거죠?"
+            },
+            {
+              "who": "woman",
+              "text": "들고 간 게 아니다. 내가 내 손으로 건넸다. 그날 밤, 느티나무 아래서."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우는 귀를 의심했습니다. 곗돈을 맡은 계주가 직접 돈을 내줬다니요."
+            },
+            {
+              "who": "son",
+              "text": "왜요? 왜 아버지한테 그 돈을 주셨어요?"
+            },
+            {
+              "who": "woman",
+              "text": "그건 내 입으로는 못 한다. 덕수하고 서른여덟 집이 손가락 걸고 한 약속이다. 네 어머니한테 물어보거라."
+            },
+            {
+              "who": "narrator",
+              "text": "할머니는 그 말을 끝으로 입을 꾹 다물었습니다. 아무리 물어도 고개만 저을 뿐이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "대신 할머니는 다른 이야기를 꺼냈습니다."
+            },
+            {
+              "who": "woman",
+              "text": "그런데 정우야, 도둑이라는 말은 우리 계원들 입에서 나온 게 아니다. 그해 가을, 버스 정류장에서 제일 먼저 소리친 사람이 있었지."
+            },
+            {
+              "who": "son",
+              "text": "누군데요?"
+            },
+            {
+              "who": "woman",
+              "text": "최 이장네 성진이. 그 녀석은 그날 밤 모임에 없었거든. 그런데 그해 가을에 그 녀석이 새 트럭을 한 대 뽑더구나."
+            },
+            {
+              "who": "narrator",
+              "text": "정우의 머릿속에서 무언가가 덜컥 맞물렸습니다. 아버지를 도둑이라 부른 사람, 그리고 그해 가을에 생긴 새 트럭."
+            },
+            {
+              "who": "narrator",
+              "text": "하지만 정우는 아직 몰랐습니다. 그 트럭 이야기가, 이 마을이 숨긴 일의 절반도 안 된다는 것을요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5장. 귀퉁이 깨진 도장",
+      "image_prompts": [
+        "inside a small construction site office container in winter, a kerosene heater glowing, two old documents laid side by side on a metal desk",
+        "close up of an old wooden seal stamp with a chipped corner resting on an ink pad, a fresh red seal impression on white paper beside it"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "컨테이너 창밖에서는 포클레인이 느티나무 둘레 흙을 조심스레 걷어 내고 있었습니다. 책상 위에는 양도각서 한 장과 보상금 서류 뭉치가 놓여 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "다음 날 오전, 시행사 현장 사무실 컨테이너 안은 난로 기름 냄새로 매캐했습니다. 보상금 이의 신청을 따지는 자리였습니다."
+            },
+            {
+              "who": "young_man",
+              "text": "최성진 대표님이 내신 1994년 양도각서가 진짜라면, 보상금 2억 1천만 원은 마을 법인 통장으로 들어갑니다."
+            },
+            {
+              "who": "man",
+              "text": "진짜고말고요. 덕수 아저씨가 떠나기 전날, 우리 아버지 앞에서 직접 찍은 겁니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "그 법인 통장, 관리하는 사람이 누구예요?"
+            },
+            {
+              "who": "young_man",
+              "text": "대표이신 최성진 씨입니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정우는 대답 대신 주머니에서 기름종이 꾸러미를 꺼냈습니다. 항아리에서 나온 아버지의 나무 도장이었습니다."
+            },
+            {
+              "who": "son",
+              "text": "이건 아버지가 평생 쓰신 하나뿐인 도장입니다. 한번 보시죠."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정우는 도장에 인주를 묻혀 흰 종이에 꾹 눌렀습니다. 그리고 양도각서 옆에 나란히 놓았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지 도장 자국은 오른쪽 위 귀퉁이가 동그랗게 비어 있었습니다. 그런데 양도각서의 도장은 귀퉁이까지 반듯했습니다."
+            },
+            {
+              "who": "son",
+              "text": "아버지 도장은 1993년 겨울에 경운기 위에서 떨어져 귀퉁이가 깨졌습니다. 1994년 여름에 찍은 도장이 이렇게 멀쩡할 수가 없어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "young_man",
+              "text": "최 대표님, 설명을 좀 해 주시겠습니까?"
+            },
+            {
+              "who": "man",
+              "text": "그, 그건... 도장을 새로 팠을 수도 있잖아요."
+            },
+            {
+              "who": "son",
+              "text": "항아리 속 한지에는 1995년부터 2000년까지 아버지 도장이 서른여덟 번 찍혀 있습니다. 전부 귀퉁이가 깨져 있어요. 새 도장은 한 번도 없습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "컨테이너 안이 쥐 죽은 듯 조용해졌습니다. 성진의 이마에 땀방울이 맺혔습니다."
+            },
+            {
+              "who": "young_man",
+              "text": "위조가 의심되는 서류는 받을 수 없습니다. 확인이 끝날 때까지 보상금 지급은 전부 멈추겠습니다. 필요하면 경찰에 확인도 요청하겠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "성진은 의자를 박차고 일어나며 정우를 노려보았습니다."
+            },
+            {
+              "who": "man",
+              "text": "너, 너희 아버지가 깨끗한 줄 알아? 그 돈 육백, 어디다 썼는지 너만 모르는 거야!"
+            },
+            {
+              "who": "narrator",
+              "text": "정우는 컨테이너 밖으로 나와 느티나무를 올려다보았습니다. 아버지는 대체 그 돈을 어디에 쓰셨을까요. 성진의 말이 귓가에서 떠나지 않았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 말이 정우의 가슴에 박혔습니다. 정말로, 이 마을에서 자기만 모르는 것이 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6장. 이장의 무릎",
+      "image_prompts": [
+        "a huge old zelkova tree at night surrounded by a flapping white construction tarp, a lone elderly man standing beneath it, seen from far away, cold starry sky",
+        "headlights of a taxi entering a dark Korean village road in winter, an elderly woman stepping out holding a small thermos bottle to her chest, seen from behind"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "한낮의 소란이 지나간 마을은 고요했습니다. 집집마다 굴뚝에서 저녁 연기가 오르고, 멀리 경로당 불빛만 깜빡였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그날 저녁, 해가 지자 느티나무 둘레에 쳐 둔 공사 천막이 바람에 펄럭였습니다. 이장님이 홀로 그 아래 서 있었습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "정우야. 성진이가 그 서류를 꾸민 것, 나는 짐작하고 있었네. 알면서도 못 말렸어. 내 자식이라고."
+            },
+            {
+              "who": "son",
+              "text": "이장님, 어제 무릎 꿇으신 게 그래서였어요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "그것만이 아니네. 나는 자네 아버지하고 약속을 하나 했었지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandpa",
+              "text": "덕수가 2000년 봄에 마지막 빚을 갚고 저 항아리를 묻으면서 부탁했어. 언젠가 이 땅을 파게 되면, 남들 보기 전에 형님이 먼저 꺼내 달라고."
+            },
+            {
+              "who": "grandpa",
+              "text": "그런데 내가 늙어서 첫 삽 뜨는 날인 줄도 모르고 늦게 나왔네. 항아리가 사람들 앞에 올라오는 걸 보는 순간, 다리가 그냥 풀리더군."
+            },
+            {
+              "who": "narrator",
+              "text": "이장님의 목소리가 갈라졌습니다. 정우는 그제야 노인의 무릎에 아직 흙이 묻어 있는 것을 보았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "그럼 성진이 형이 그해 가을에 산 트럭은요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "그건 내가 소 두 마리 팔아서 사 준 거네. 제대한 놈 일 하라고. 성진이는 곗돈 근처에도 안 갔어."
+            },
+            {
+              "who": "son",
+              "text": "그런데 왜 그렇게 아버지를 도둑이라고 떠들었대요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "그날 밤 모임에 없었으니까. 그놈 눈에는 덕수네가 새벽에 짐 싸서 사라진 것만 보였지. 내가 바로잡으려 하니, 덕수가 오히려 말리더군."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때 어둠 속에서 발소리가 들렸습니다. 성진이었습니다. 고개를 푹 숙인 채였습니다."
+            },
+            {
+              "who": "man",
+              "text": "정우야, 미안하다. 그 각서는 내가 만들었다. 마을 법인 빚이 쌓여서, 보상금으로 막아 보려고 그랬다."
+            },
+            {
+              "who": "man",
+              "text": "아저씨는 도둑이니까 그 땅쯤은 마을이 가져도 된다고, 나 스스로를 속였다. 이의 신청은 다 거둬들이고, 대표 자리도 내놓겠다."
+            },
+            {
+              "who": "narrator",
+              "text": "이장님은 아들의 등을 한참 바라보다가 돌아섰습니다. 늙은 아버지의 어깨가 바람 속에서 작게 떨렸습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandpa",
+              "text": "내일 마을 회의에서 네 입으로 다 말해라. 서른여덟 집 앞에서."
+            },
+            {
+              "who": "narrator",
+              "text": "성진이 고개를 끄덕이는 그때, 마을 어귀로 택시 한 대가 불빛을 비추며 들어왔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "차에서 내린 사람은 작은 보온병 하나를 품에 안은 정우의 어머니, 이순례 여사였습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "만호 씨, 오랜만이에요. 이제 우리 정우한테 다 얘기할 때가 됐네요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7장. 그해 여름 우박",
+      "image_prompts": [
+        "an elderly Korean woman pouring warm barley tea from a thermos into a cup on a wooden platform under a huge old tree at night, steam rising",
+        "a Korean apple orchard after a summer hailstorm in 1994, fallen green apples covering the ground, a farmer in a straw hat sitting among them, seen from behind"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "어머니는 느티나무 아래 평상에 앉아 보온병 뚜껑을 열었습니다. 따뜻한 보리차 김이 차가운 밤공기 속으로 피어올랐습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "정우야, 너 그해 여름 기억나니? 과수원에 우박 쏟아지던 날."
+            },
+            {
+              "who": "son",
+              "text": "기억나요. 사과가 다 떨어져서 아버지가 밭에 주저앉아 계셨잖아요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그해 여름으로 돌아가 볼까요. 1994년 7월, 하늘에서 쏟아진 우박이 덕수네 과수원 사과를 한 알도 남김없이 떨궜습니다. 농협 빚은 이미 천만 원이 넘었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그리고 사흘 뒤, 떨어진 사과를 줍던 열여섯 살 정우가 그 자리에서 쓰러졌습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "우박이 그친 과수원은 온통 떨어진 풋사과로 덮여 있었습니다. 덕수는 밀짚모자를 벗어 든 채, 해가 질 때까지 그 자리에 앉아 있었습니다."
+            },
+            {
+              "who": "father",
+              "text": "정우야! 정우야, 눈 좀 떠 봐라! 여보, 경운기 시동 걸어!"
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "읍내 병원 의사는 서울 큰 병원으로 당장 가라고 했습니다. 서울 의사의 말은 더 무거웠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "한 달 안에 심장 판막 수술을 해야 한다는 것, 그리고 수술비가 육백만 원이라는 것이었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "네 아버지가 병원 복도 의자에서 밤새 한마디도 안 하더라. 은행이고 친척이고 다 돌았는데, 빌려주는 데가 없었어."
+            },
+            {
+              "who": "narrator",
+              "text": "병원 복도 끝 창밖으로 서울의 불빛이 끝도 없이 이어져 있었습니다. 그 많은 불빛 중에, 덕수에게 육백만 원을 빌려줄 곳은 한 군데도 없었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "father",
+              "text": "여보, 내가 고향에 내려갔다 올게. 무슨 수를 써서든 돈 만들어 올게."
+            },
+            {
+              "who": "grandma",
+              "text": "그 사람이 그렇게 내려간 날 밤에, 바로 이 느티나무 아래서 일이 벌어진 거다."
+            },
+            {
+              "who": "son",
+              "text": "육백만 원이요? 어머니, 그럼 그 곗돈이..."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandpa",
+              "text": "그날 밤 얘기는 내가 하지. 내가 그 자리에 있었으니까."
+            },
+            {
+              "who": "narrator",
+              "text": "이장님이 평상 끝에 걸터앉으며 느티나무 둥치를 올려다보았습니다. 삼십이 년 전 그 밤도 오늘처럼 별이 많았다고 했습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "덕수가 계주 옥분이 아주머니 집 앞에 무릎을 꿇고 있었어. 곗돈 탈 순서는 한참 남았는데, 그 돈을 먼저 좀 달라고."
+            },
+            {
+              "who": "grandpa",
+              "text": "그래서 계원들을 다 불러 모았지. 서른여덟 집 가장들이 이 나무 아래 둘러섰어."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지는 그 밤 무엇을 걸고 빌었을까요. 그리고 왜, 평생 도둑으로 불리는 길을 골랐을까요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "8장. 서른여덟 개의 손",
+      "image_prompts": [
+        "a summer night in 1994 under a huge old zelkova tree in a Korean village, a small oil lamp glowing on the ground, many villagers standing in a circle, seen from far away",
+        "an elderly Korean woman's hands resting on an old household account book with neat handwritten rows, a dim kitchen at night, a single bulb overhead"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다시 1994년 8월의 밤입니다. 느티나무 아래 등잔불 하나를 가운데 두고, 서른여덟 집 가장들이 둘러섰습니다."
+            },
+            {
+              "who": "father",
+              "text": "우리 정우가 심장 수술을 받아야 합니다. 육백만 원이 없으면 그 애가 죽습니다. 평생을 걸고 갚겠습니다. 한 번만 살려 주십시오."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "아무도 말이 없었습니다. 그 곗돈은 누구에게는 딸 혼수였고, 누구에게는 송아지 살 돈이었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "나는 내놓을란다. 애가 죽는다는데 곗돈이 다 무슨 소용이여."
+            },
+            {
+              "who": "narrator",
+              "text": "계주 옥분 아주머니가 제일 먼저 손을 들었습니다. 그러자 하나, 둘, 손이 올라가더니 서른여덟 개의 손이 모두 올라갔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "손을 든 사람 중에는 딸 혼수를 미루게 된 양순덕 아주머니도 있었고, 송아지 살 돈을 내놓은 윗말 정 씨 아저씨도 있었습니다. 그날 밤 느티나무 아래 반대한 사람은 아무도 없었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "father",
+              "text": "고맙습니다. 대신 한 가지만 약속해 주십시오. 우리 정우한테는 이 일을 평생 비밀로 해 주십시오."
+            },
+            {
+              "who": "grandpa",
+              "text": "그게 무슨 소린가. 애가 알면 고마워할 일이지."
+            },
+            {
+              "who": "father",
+              "text": "저놈 성질을 압니다. 알면 학교 그만두고 그 가슴으로 공사판에 나가 돈 벌겠다고 할 겁니다. 빚은 아비 혼자 지면 됩니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다음 날 새벽, 덕수네 식구는 아무에게도 인사하지 못하고 서울로 떠났습니다. 그 뒷모습을 휴가 나온 성진이 멀리서 보았습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "가을에 성진이가 정류장에서 덕수가 곗돈 들고 튀었다고 떠들었지. 내가 바로잡으려 하니, 덕수가 서울에서 전화를 했더군."
+            },
+            {
+              "who": "father",
+              "text": "형님, 그냥 두십시오. 도둑이라 불려야 정우가 고향 얘기를 안 묻습니다. 묻지 않아야 끝까지 모릅니다."
+            },
+            {
+              "who": "narrator",
+              "text": "덕수는 서울 변두리 공사판에서 새벽부터 벽돌을 날랐습니다. 그리고 월급날이면 한 집 몫씩 봉투에 넣어 고향 이장님 앞으로 부쳤습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "네 아버지는 그 뒤로 육 년 동안 공사판에서 번 돈을 한 달도 안 거르고 고향에 부쳤다. 나는 그걸 가계부에 한 줄 한 줄 적었고."
+            },
+            {
+              "who": "son",
+              "text": "어머니는... 처음부터 다 알고 계셨던 거네요. 삼십이 년 동안이나요."
+            },
+            {
+              "who": "grandma",
+              "text": "알았지. 네가 아버지를 원망할 때마다, 나는 부엌에서 입을 틀어막고 울었다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "어머니가 정우의 손에서 한지를 받아 들었습니다. 그리고 따로 접혀 붙어 있던 맨 아래 줄을, 손톱으로 천천히 떼어 냈습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "정우야. 이 줄은 네 아버지가 마지막 빚을 갚던 날 쓴 거다. 이제는 네가 읽을 때다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "9장. 맨 아래 한 줄",
+      "image_prompts": [
+        "a middle-aged Korean man's trembling hands unfolding the bottom fold of an old hanji sheet under a huge tree at night, warm lamp light, his mother's hand on his shoulder",
+        "a young zelkova tree newly transplanted in front of a Korean village hall on a clear winter morning, a small plain stone beside it, villagers standing far away"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "어머니가 등불을 조금 더 가까이 들어 주었습니다. 한지 위로 노란 불빛이 번졌습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정우는 떨리는 손으로 맨 아래 줄을 펼쳤습니다. 그 줄에는 도장이 하나도 없었습니다. 서툰 붓글씨 몇 줄뿐이었습니다."
+            },
+            {
+              "who": "son",
+              "text": "박정우, 열여섯 살. 이 마을 서른여덟 집이 살린 목숨."
+            },
+            {
+              "who": "son",
+              "text": "아들아, 너는 아무것도 갚지 마라. 갚는 건 아비가 다 했다. 너는 그저 가슴 펴고 살아라."
+            },
+            {
+              "who": "son",
+              "text": "그리고 누가 네 앞에 무릎 꿇거든, 먼저 손 내미는 사람이 되어라. 2000년 봄, 아비 박덕수."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "느티나무 아래, 아무도 말을 잇지 못했습니다. 바람만 천막을 흔들었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "맨 아래 줄의 주인은 도둑이 아니었습니다. 그 돈으로 살아난 사람, 바로 정우 자신이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "어머니는 아무 말 없이 아들의 등을 쓸었습니다. 이장님도 모자를 벗어 가슴에 댄 채 고개를 숙였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정우는 무너지듯 주저앉아, 수술 자국이 있는 왼쪽 가슴을 두 손으로 움켜쥐었습니다."
+            },
+            {
+              "who": "son",
+              "text": "아버지... 저는 평생 아버지를 부끄러워했어요. 결혼식 날에도 아버지 이름이 싫어서 고개를 숙였어요. 그런데 저를 살린 게 그 이름이었네요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "네 아버지가 돌아가시기 전날 그러더라. 정우 녀석, 가슴은 괜찮은가. 그게 마지막 말이었다."
+            },
+            {
+              "who": "narrator",
+              "text": "정우는 어머니 무릎에 얼굴을 묻고 오래도록 울었습니다. 삼십이 년 동안 삼켜 온 울음이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 곁에서 성진이 무릎을 꿇었습니다. 정우는 아버지의 글을 떠올리며, 말없이 성진에게 먼저 손을 내밀었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그해 겨울, 느티나무는 마을 회관 앞마당으로 옮겨 심어졌습니다. 정우는 그 밑에 아버지의 도장과 한지를 새 항아리에 담아 다시 묻었습니다."
+            },
+            {
+              "who": "son",
+              "text": "아버지, 이제 아버지 이름은 제가 지키겠습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "나무 옆 작은 돌에는 이렇게 새겼습니다. 서른여덟 집과 박덕수가 함께 지킨 나무."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "오늘 사연, 끝까지 들어 주셔서 고맙습니다. 구독과 좋아요 눌러 주시면 더 따뜻한 사연으로 찾아뵙겠습니다.",
+  "description": "삼십이 년 만에 내려온 고향, 재개발 첫 삽에 느티나무 밑에서 낡은 항아리가 나왔습니다.\n항아리를 본 이장님은 무릎을 꿇었고, 마을 사람들은 고개를 떨궜습니다. 1994년 곗돈 600만 원을 들고 도망쳤다는 소리를 평생 듣다 떠난 아버지.\n항아리 속 도장과 서른여덟 명의 이름, 그리고 아무도 읽지 말라던 맨 아래 한 줄. 보상금 2억 1천을 노리는 사람까지 나타납니다.\n쇼츠로 보셨던 '느티나무 밑 항아리' 이야기, 그 전체를 들려드립니다.\n\n여러분 고향 마을에도 다들 입을 다무는 이야기가 있었나요? 댓글로 들려주세요.\n구독과 좋아요는 큰 힘이 됩니다 🙏\n※ 이 영상은 사연을 바탕으로 각색했으며, AI 이미지와 AI 음성을 사용했습니다.",
+  "tags": [
+    "사연",
+    "반전사연",
+    "감동사연",
+    "고향사연",
+    "마을사연",
+    "아버지사연",
+    "누명",
+    "오디오북",
+    "시니어오디오북",
+    "사연라디오",
+    "라디오드라마",
+    "잠잘때듣는사연",
+    "눈물사연"
+  ],
+  "coupang": {
+    "search": "보온병 스텐 텀블러",
+    "url": "https://link.coupang.com/a/ie25dKstHM",
+    "keywords": [
+      "보온병",
+      "겨울",
+      "어머니"
+    ],
+    "reason": "어머니가 품에 안고 내려와 느티나무 아래서 보리차를 따라 준 보온병"
+  }
+}
