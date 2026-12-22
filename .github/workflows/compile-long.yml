@@ -1,0 +1,43 @@
+name: compile-long
+# 잘 된 쇼츠를 묶은 '사연 몰아보기' 롱폼 (손으로 실행)
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "쇼츠 ID (쉼표, 보여 줄 순서)", required: true}
+      title: {description: "제목 (비우면 자동)", required: false, default: ""}
+      publish_kst: {description: "공개 시각 YYYY-MM-DD HH:MM (비우면 내일 19:00)", required: false, default: ""}
+permissions:
+  contents: write
+concurrency:
+  group: compile-long
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 도구 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk > /dev/null
+          pip install -q requests pillow edge-tts yt-dlp
+      - name: 모음 롱폼 만들기 + 예약 업로드
+        env:
+          IDS: ${{ inputs.ids }}
+          TITLE: ${{ inputs.title }}
+          PUBLISH_KST: ${{ inputs.publish_kst }}
+          SHORTS_BOT_TOKEN: ${{ secrets.SHORTS_BOT_TOKEN }}
+          YT_CLIENT_ID: "247650144997-6bqc20isrbqi12fcsani6joed6jrvff5.apps.googleusercontent.com"
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python -u tools/compile_long.py
+      - name: 기록
+        if: always()
+        run: |
+          git config user.name "longform-bot"
+          git config user.email "longform-bot@users.noreply.github.com"
+          git add data/compilations.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "사연 모음 롱폼 기록" && git pull -q --rebase && git push -q)
