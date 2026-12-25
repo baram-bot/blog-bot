@@ -1,0 +1,1060 @@
+{
+  "title": "아버지 도시락통, 이중 바닥",
+  "voice": "ko-KR-InJoonNeural",
+  "category": "⑩ 구박하던 가족의 숨겨진 희생(구두쇠 아버지, 낡은 도시락통 이중 바닥, 납입 영수증, 비워 오지 않은 도시락)",
+  "twists": [
+    "아들 이름으로 13년간 돈을 보낸 곳은 아버지가 몰래 돌본 '다른 가족'의 집처럼 보인다",
+    "1991년 겨울 문구점 화재는 열아홉 아들이 끄지 않은 난로 때문이었고, 아버지는 아들 앞길을 지키려 아들 이름으로 변상금을 대신 갚았으며 그 집 아들은 친자식이 아니었다"
+  ],
+  "thumbnail_text": "아버지 도시락통 이중 바닥",
+  "thumbnail_sub": "그 뒷이야기 전체",
+  "thumbnail_prompt": "an elderly Korean man in his fifties on the right side, tears streaming, clutching an old dented aluminum lunchbox in a dim room, dramatic emotional lighting",
+  "ending": "따뜻한",
+  "from_short": "shorts/done/20261224-2051.json",
+  "chapters": [
+    {
+      "title": "1장. 도시락통의 바닥",
+      "image_prompts": [
+        "an old dented aluminum lunchbox on a low wooden table in a quiet Korean home, its inner bottom plate slightly lifted, soft gray winter daylight",
+        "a thick stack of yellowed folded paper receipts pressed flat inside an old metal lunchbox, a man's rough hand lifting them, close up, warm lamp light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "아버지 도시락통 바닥이 이상하게 두꺼웠습니다. 장례 사흘째였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "사십 년을 들고 다니신 낡은 알루미늄 도시락통이었습니다. 정민수 씨는 그 통을 버리려던 참이었습니다."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 이건 버려도 되죠? 다 찌그러져서 쓰지도 못하겠어요."
+            },
+            {
+              "who": "grandma",
+              "text": "그거 버리지 마라. 네 아버지 그 도시락, 사십 년 동안 한 번도 비워 온 적이 없다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "평생 구두쇠였던 아버지. 용돈도 대학 등록금도 안 된다던 그 아버지는, 왜 싸 간 밥을 한 번도 드시지 않았을까요."
+            },
+            {
+              "who": "narrator",
+              "text": "그리고 그 도시락통 바닥에 숨겨진 돈은 대체 누구에게 흘러갔을까요. 이 일의 진실은 마지막에 모두 밝혀집니다. 끝까지 함께 들어 주세요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "민수 씨가 뚜껑 안쪽을 손톱으로 밀자, 바닥판 한쪽이 슬며시 들렸습니다."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 이거 보세요. 바닥이 두 겹이에요. 밑에 뭐가 잔뜩 들어 있어요."
+            },
+            {
+              "who": "narrator",
+              "text": "접힌 종이가 겹겹이 눌려 있었습니다. 세어 보니 백예순 장이었습니다. 전부 납입 영수증이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "종이마다 같은 글씨체로 날짜와 금액이 적혀 있었고, 귀퉁이에는 빨간 도장이 하나씩 찍혀 있었습니다. 민수 씨는 맨 위 한 장을 조심스럽게 펼쳤습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "변상금 납입 확인, 금 십오만 원. 납입자 정민수. 이거 제 이름이잖아요."
+            },
+            {
+              "who": "narrator",
+              "text": "맨 위 한 장의 날짜는 1992년 1월 25일이었습니다."
+            },
+            {
+              "who": "son",
+              "text": "저는 그해 한 푼도 낸 적이 없어요. 변상금이라니요. 제가 뭘 변상을 해요?"
+            },
+            {
+              "who": "grandma",
+              "text": "나도 처음 보는 거다. 네 아버지가 이걸 왜 도시락통에다 숨겼는지."
+            },
+            {
+              "who": "narrator",
+              "text": "사십 년을 한 집에 산 어머니조차 모르는 돈이었습니다. 민수 씨는 영수증을 한 장씩 넘기며 날짜를 확인했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "영수증 아래쪽에는 돈을 받은 사람의 이름이 또박또박 적혀 있었습니다. 이정희."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 이정희가 누구예요? 아버지가 제 이름으로 이 사람한테 돈을 보내셨어요."
+            },
+            {
+              "who": "grandma",
+              "text": "이정희... 그 이름, 장례식장 방명록에서 봤다."
+            },
+            {
+              "who": "narrator",
+              "text": "어머니의 얼굴이 하얗게 질렸습니다. 첫날 밤, 검은 옷을 입고 와 영정 앞에 한참을 엎드려 있던 낯선 여자가 있었던 겁니다."
+            },
+            {
+              "who": "son",
+              "text": "그 여자가 누구든, 아버지가 제 이름을 왜 빌려 썼는지는 꼭 알아야겠어요."
+            },
+            {
+              "who": "narrator",
+              "text": "그러나 그 이름 뒤에는, 민수 씨가 삼십오 년 동안 까맣게 잊고 살았던 어느 겨울밤이 숨어 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2장. 구두쇠 아버지",
+      "image_prompts": [
+        "a small Korean iron foundry in the 1990s on a snowy winter evening, a worker in a stained uniform walking away from behind, holding a lunchbox",
+        "an old kerosene heater glowing in a dim Korean room at night, an elderly man's hand reaching to check the knob, quiet and warm"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "영수증은 1992년 1월부터 2005년 4월까지, 한 달도 빠짐없이 이어져 있었습니다. 날짜는 전부 25일이었습니다."
+            },
+            {
+              "who": "son",
+              "text": "십삼 년이 넘어요. 한 달에 십오만 원씩이면, 다 합쳐서 이천사백만 원이에요."
+            },
+            {
+              "who": "grandma",
+              "text": "그 돈이면 너 대학 네 번은 보냈겠다."
+            },
+            {
+              "who": "narrator",
+              "text": "어머니의 그 한마디에, 민수 씨 가슴 깊은 곳의 오래된 상처가 다시 벌어졌습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 돈만 있었어도 인생이 달라졌을 거라고, 민수 씨는 평생 그렇게 생각하며 살아왔기 때문입니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "1991년 겨울로 돌아가 볼까요. 골목마다 연탄재가 쌓이고, 처마 끝에 고드름이 길게 매달리던 시절입니다."
+            },
+            {
+              "who": "narrator",
+              "text": "열아홉 살 민수는 서울의 한 대학에 붙었습니다. 그는 합격 통지서를 들고 아버지가 일하던 주물공장 앞까지 뛰어갔습니다."
+            },
+            {
+              "who": "son",
+              "text": "아버지, 저 붙었어요. 서울에 있는 대학이에요."
+            },
+            {
+              "who": "grandpa",
+              "text": "등록금은 없다. 대학은 안 된다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "아버지는 작업복에 묻은 쇳가루를 털며 그 말만 남기고 돌아섰습니다. 손에는 그 알루미늄 도시락통이 들려 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "그해 가을까지만 해도 아버지는 대학 꼭 가라고 하셨어요. 그런데 겨울이 지나자 말이 싹 바뀌셨죠."
+            },
+            {
+              "who": "grandma",
+              "text": "그랬지. 그 겨울 이후로 나는 네 아버지가 웃는 걸 거의 못 봤다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "민수 씨는 대학 대신 공장에 들어갔고, 스물다섯에 집을 나왔습니다. 그 뒤로 아버지와는 명절에나 겨우 얼굴을 마주했습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지에게는 이상한 버릇이 하나 있었습니다. 잠들기 전 꼭 석유난로 앞에 쪼그려 앉아, 불이 꺼졌는지 두 번씩 확인하셨습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "민수야. 불은 꼭 두 번 확인해라. 한 번은 눈으로, 한 번은 손으로."
+            },
+            {
+              "who": "son",
+              "text": "또 그 말씀이세요. 아버지는 평생 불 걱정만 하시네요."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지는 대꾸도 없이 난로 손잡이를 한 번 더 만져 보고서야 이불 속으로 들어가셨습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때는 그저 지겨운 잔소리로만 들렸던 말이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "민수 씨가 영수증 뭉치를 다시 넘기다 손을 멈췄습니다. 받는 사람 칸에 찍힌 빨간 도장, 거기에는 한빛이라는 두 글자가 새겨져 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "한빛... 어디서 많이 들어 본 이름인데요."
+            },
+            {
+              "who": "grandma",
+              "text": "읍내에 그런 이름 가게가 있었던 것 같기도 하고. 오래돼서 잘 모르겠다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 이름이 왜 그렇게 낯익은지, 민수 씨는 그날 밤 끝내 떠올리지 못했습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3장. 장례식장의 여자",
+      "image_prompts": [
+        "a white paper condolence envelope lying on a funeral hall guestbook table in Korea, chrysanthemums softly blurred in the background, quiet evening light",
+        "an elderly Korean woman in a black hanbok kneeling and bowing low before a flower altar, seen from behind, a middle aged man standing beside her"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 저녁, 아내 윤선영 씨가 장례식장 부의금 봉투를 정리하다가 봉투 하나를 들고 왔습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "여보, 이 봉투 좀 보세요. 이름이 없어요. 대신 고맙습니다, 이 한마디만 적혀 있어요."
+            },
+            {
+              "who": "son",
+              "text": "고맙습니다? 부의금 봉투에 웬 고맙다는 말이야."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "이거 첫날 밤에 그 검은 옷 입은 분이 두고 가신 거예요. 아드님 같은 남자분이랑 같이 오셨어요."
+            },
+            {
+              "who": "son",
+              "text": "이상하네. 아버지 친척 중에는 그런 분이 없는데."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "선영 씨는 그날 밤을 또렷이 기억하고 있었습니다. 일흔 남짓한 여자가 영정 앞에 엎드려 한참을 일어나지 못했다고 했습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "옆에 있던 남자분은 마흔 중반쯤이었어요. 당신 얼굴을 한참 쳐다보더라고요. 꼭 할 말이 있는 사람처럼요."
+            },
+            {
+              "who": "son",
+              "text": "나를? 나는 그런 사람 본 기억도 없는데."
+            },
+            {
+              "who": "narrator",
+              "text": "사흘 내내 조문객을 맞느라 정신이 없었던 민수 씨였습니다. 그런데 이상하게도, 그 남자의 얼굴이 떠오르지 않는다는 사실이 마음에 걸렸습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "선영 씨는 그 남자가 신발을 신으며 무언가를 망설이다, 끝내 아무 말 없이 돌아섰다고 했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "봉투 속에는 돈과 함께 작게 접힌 쪽지 하나가 들어 있었습니다. 민수 씨가 그것을 소리 내어 읽었습니다."
+            },
+            {
+              "who": "son",
+              "text": "태식 씨, 이제 편히 쉬세요. 남은 약속은 제가 지키겠습니다. 이정희."
+            },
+            {
+              "who": "grandma",
+              "text": "남은 약속이라니. 네 아버지가 그 여자한테 무슨 약속을 했단 말이냐."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "어머니는 한참 동안 창밖만 바라보시다가, 천천히 입을 열었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "네 아버지는 매달 25일이면 읍내에 나갔다. 약 타러 간다고 했지. 나는 그 말을 이십 년 넘게 믿었다."
+            },
+            {
+              "who": "son",
+              "text": "25일이요? 영수증 날짜가 전부 25일이에요."
+            },
+            {
+              "who": "grandma",
+              "text": "그런데 그 양반은 평생 약 한 봉지 안 먹던 사람이었다."
+            },
+            {
+              "who": "narrator",
+              "text": "어머니의 목소리가 떨렸습니다. 사십 년을 함께 산 남편에게, 끝까지 모르는 얼굴이 있었다는 것을 처음 깨달은 사람의 목소리였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "민수 씨는 영수증 맨 아래 적힌 주소를 휴대폰에 옮겨 적었습니다. 읍내 장터 길, 옛 버스 정류장 건너편이었습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "여보, 가 보려고요? 어떤 일은 모르는 게 나을 수도 있어요."
+            },
+            {
+              "who": "son",
+              "text": "내 이름으로 십삼 년이야. 나는 알아야겠어."
+            },
+            {
+              "who": "narrator",
+              "text": "그날 밤 민수 씨는 한숨도 자지 못했습니다. 그리고 다음 날 아침, 그 주소 앞에서 그는 숨이 멎는 줄 알았습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4장. 매달 25일의 집",
+      "image_prompts": [
+        "a tiny old stationery shop on a quiet Korean small town street in winter, faded awning, notebooks and crayons stacked behind a glass door",
+        "a middle aged Korean man in a cardigan standing in the dim back doorway of a small shop, seen from the side, an old woman at the counter"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그 주소는 작은 문구점이었습니다. 빛바랜 차양 아래 공책과 크레파스가 놓여 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "유리문에는 성에가 하얗게 끼어 있었고, 문을 밀자 낡은 종이 짤랑 울렸습니다. 난로 위 주전자에서 김이 조용히 피어올랐습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "가게 안에서 백발의 여자가 고개를 들었습니다. 장례식장의 바로 그 여자였습니다."
+            },
+            {
+              "who": "woman",
+              "text": "오셨네요. 태식 씨 아드님이시죠. 언젠가는 오실 줄 알았어요."
+            },
+            {
+              "who": "son",
+              "text": "제 아버지를 어떻게 아세요? 이 영수증들, 전부 아주머니 이름이에요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때 가게 안쪽 문이 열리고 마흔 중반의 남자가 나왔습니다. 장례식장에서 민수 씨를 쳐다보던 바로 그 남자였습니다."
+            },
+            {
+              "who": "man",
+              "text": "어머니, 손님이세요? 아, 형님 되시는 분이시군요."
+            },
+            {
+              "who": "son",
+              "text": "형님이라니요? 지금 저를 형님이라고 부르셨어요?"
+            },
+            {
+              "who": "man",
+              "text": "아저씨는 십오 년 동안 저희 집에 오셨어요. 제 운동회에도, 졸업식에도 오셨죠."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "민수 씨의 머릿속이 하얘졌습니다. 아들 운동회에는 한 번도 와 본 적 없는 아버지였습니다."
+            },
+            {
+              "who": "son",
+              "text": "제 졸업식엔 오지도 않으셨어요. 공장 일이 바쁘다고요. 그런데 남의 집 아이 졸업식엔 가셨다고요?"
+            },
+            {
+              "who": "woman",
+              "text": "그 일은 제가 드릴 말씀이 없어요."
+            },
+            {
+              "who": "narrator",
+              "text": "여자는 고개를 숙인 채 계산대 위 공책 모서리만 만지작거렸습니다. 남자는 무언가 말하려다 어머니의 눈치를 보며 입을 다물었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "son",
+              "text": "그럼 이건 뭡니까. 제 이름으로 십삼 년 동안 돈을 보내셨어요. 이 집 생활비를 대 주신 거죠?"
+            },
+            {
+              "who": "woman",
+              "text": "그렇게 생각하셔도 됩니다."
+            },
+            {
+              "who": "narrator",
+              "text": "여자는 부정하지 않았습니다. 그 침묵이 민수 씨에게는 곧 대답이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "아들에게는 등록금 한 푼 못 준다던 아버지가, 다른 집에 아이를 두고 아들 이름까지 빌려 돈을 보내고 있었던 겁니다."
+            },
+            {
+              "who": "son",
+              "text": "구두쇠인 줄만 알았는데, 아버지한테는 다른 가족이 있었군요."
+            },
+            {
+              "who": "narrator",
+              "text": "돌아서는 민수 씨 앞에, 여자가 누런 봉투 하나를 내밀었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "태식 씨가 맡기신 거예요. 아드님이 찾아오면 꼭 전해 달라고 하셨어요."
+            },
+            {
+              "who": "son",
+              "text": "필요 없습니다. 이제 와서 무슨 말을 더 듣겠어요."
+            },
+            {
+              "who": "narrator",
+              "text": "남자가 뒤따라 나오며 형님, 하고 불렀지만 민수 씨는 돌아보지 않았습니다. 눈 덮인 장터 길을 걷는 내내, 그의 주먹은 꽉 쥐어져 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "민수 씨는 봉투를 받지 않고 문을 나섰습니다. 그 봉투 안에 무엇이 들었는지 알았다면, 결코 그렇게 돌아서지 않았을 겁니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5장. 어머니의 침묵",
+      "image_prompts": [
+        "an elderly Korean woman's wrinkled hands holding a worn old pocket notebook with a torn cover, sitting on a heated floor beside a wooden wardrobe",
+        "a warm bowl of rice being reheated on an old gas stove in a simple Korean kitchen at dusk, an aluminum lunchbox open on the counter"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "집으로 돌아온 민수 씨는 어머니께 모든 것을 털어놓았습니다. 그런데 어머니는 조금도 놀라지 않았습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "그 집에 아이가 있었다고? 그 아이가 지금 몇 살이더냐."
+            },
+            {
+              "who": "son",
+              "text": "마흔 중반이요. 아버지가 그 집 아이 졸업식까지 챙기셨대요."
+            },
+            {
+              "who": "grandma",
+              "text": "민수야. 그 아이가 네 아버지 자식이었다면, 나는 벌써 알았을 거다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "어머니는 장롱 깊은 곳에서 오래된 수첩 하나를 꺼냈습니다. 손때 묻은 표지가 반쯤 떨어져 나가 있었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "1992년 봄에, 나도 네 아버지를 몰래 따라간 적이 있다. 그 문구점 앞까지."
+            },
+            {
+              "who": "son",
+              "text": "어머니도 아셨어요? 그런데 왜 여태 가만히 계셨어요?"
+            },
+            {
+              "who": "narrator",
+              "text": "어머니는 수첩을 펼쳤습니다. 그 안에는 1992년부터 매달 25일 옆에 작은 점 하나씩이 찍혀 있었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "네 아버지가 읍내 나간 날마다 표시해 둔 거다. 언젠가는 물어보려고."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "그 여자한테 봉투를 건네고 나오는 네 아버지를 붙잡았지. 저 여자가 누구냐고."
+            },
+            {
+              "who": "grandma",
+              "text": "그랬더니 네 아버지가 길바닥에 그대로 주저앉더라. 그러고는 이러더라."
+            },
+            {
+              "who": "grandpa",
+              "text": "순례야, 이건 내 죄를 갚는 거다. 내가 죽을 때까지 묻지 말아 다오."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 이후 어머니는 정말로 묻지 않았다고 했습니다. 다만 매일 아침 도시락을 싸고, 저녁이면 그대로 돌아온 밥을 데워 드셨습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "점심을 왜 안 먹느냐고 물으면, 입맛이 없다고만 했다. 그런데 그 사람 손에는 늘 다른 공장 기름때가 묻어 있었다."
+            },
+            {
+              "who": "son",
+              "text": "다른 공장이요?"
+            },
+            {
+              "who": "narrator",
+              "text": "어머니는 그 말을 하며 빈 도시락통을 손바닥으로 천천히 쓸었습니다. 찌그러진 모서리마다 사십 년의 세월이 묻어 있었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "점심시간마다 옆 공장에 가서 짐을 날랐단다. 그 품삯이 하루 오천 원이었다지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그때 아내 선영 씨가 영수증 한 장을 들고 조심스럽게 말을 꺼냈습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "여보, 이상해요. 생활비라면 변상금이라고 적을 리가 없잖아요. 변상금은 뭘 물어 줄 때 쓰는 말이에요."
+            },
+            {
+              "who": "son",
+              "text": "물어 준다고? 아버지가 그 집에 뭘 물어 줘야 했다는 거야."
+            },
+            {
+              "who": "narrator",
+              "text": "거실에 무거운 침묵이 내려앉았습니다. 민수 씨는 영수증 뭉치를 내려다보며, 오래전 기억의 문고리를 더듬었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 순간, 민수 씨의 머릿속에 도장 속 두 글자가 번쩍 떠올랐습니다. 한빛. 1991년 겨울, 열아홉 민수가 아르바이트를 하던 가게의 이름이었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6장. 1991년 겨울밤",
+      "image_prompts": [
+        "a small Korean town street at night in heavy snow in the early 1990s, a young man in a padded jacket hurrying away from a shuttered shop, seen from behind",
+        "the charred empty frame of a small shop at dawn under falling snow in a Korean town, gray smoke drifting, neighbors standing far away"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "1991년 12월로 다시 돌아가 볼까요. 눈이 발목까지 쌓였던 그해 겨울입니다."
+            },
+            {
+              "who": "narrator",
+              "text": "열아홉 민수는 읍내 한빛문구에서 저녁 아르바이트를 했습니다. 주인은 한창수 아저씨와 그 아내 이정희 씨였습니다."
+            },
+            {
+              "who": "father",
+              "text": "민수야, 오늘은 일찍 들어가라. 눈이 많이 온다. 난로만 꼭 끄고 가거라."
+            },
+            {
+              "who": "son",
+              "text": "네, 아저씨. 걱정 마세요."
+            },
+            {
+              "who": "narrator",
+              "text": "가게 한가운데에는 둥근 석유난로가 놓여 있었습니다. 손님이 드문 겨울 저녁이면, 민수는 그 난로 옆에서 합격 통지를 기다리며 공책을 정리하곤 했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤 민수는 친구들과의 약속에 마음이 급했습니다. 석유난로 손잡이를 돌리고는, 불꽃이 꺼졌는지 제대로 보지도 않고 셔터를 내렸습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "새벽 두 시, 조용하던 읍내에 사이렌이 울렸습니다. 한빛문구가 불길에 휩싸였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그 시각 민수는 친구 집 아랫목에서 곤히 자고 있었습니다. 불이 났다는 소식은 다음 날 점심때가 되어서야 들었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "다 타 버린 가게 앞에서, 이정희 씨는 아무 말 없이 민수를 한참 바라보았습니다. 민수는 그 눈빛의 뜻을 그때는 알지 못했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "가게 뒤 살림방에서 자던 한 씨네 식구들은 겨우 빠져나왔습니다. 그러나 장부를 꺼내려 다시 들어갔던 한 아저씨는 연기를 많이 마셔 그 뒤로 오래 앓았습니다."
+            },
+            {
+              "who": "son",
+              "text": "그때 사람들은 다들 전기 누전이라고 했어요. 저도 그렇게 믿었고요."
+            },
+            {
+              "who": "grandma",
+              "text": "그날 새벽 네 아버지가 어디론가 나갔다가 아침에야 들어왔다. 옷에서 탄내가 진동을 했지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 아침, 아버지는 밥상 앞에서 한 숟가락도 뜨지 않았습니다. 그리고 처음으로 아들의 얼굴을 똑바로 보지 못했습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "민수야. 대학 얘기는 없던 걸로 하자. 등록금은 없다."
+            },
+            {
+              "who": "son",
+              "text": "아버지, 지난달까지는 가라고 하셨잖아요. 갑자기 왜요?"
+            },
+            {
+              "who": "grandpa",
+              "text": "묻지 마라. 없는 건 없는 거다."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지는 도시락통을 챙겨 들고 서둘러 집을 나섰습니다. 그날 도시락은 저녁에 그대로 돌아왔다고, 어머니는 기억했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그리고 바로 그날부터였습니다. 아버지가 잠들기 전 난로를 두 번씩 확인하기 시작한 것은."
+            },
+            {
+              "who": "son",
+              "text": "설마, 그날 난로를... 저는 끈 줄 알았어요. 분명히 손잡이를 돌렸는데요."
+            },
+            {
+              "who": "grandma",
+              "text": "민수야, 너 지금 무슨 소리를 하는 거냐."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 그 가게 이름이 한빛문구였어요. 영수증 도장의 그 한빛이요."
+            },
+            {
+              "who": "narrator",
+              "text": "민수 씨의 손이 덜덜 떨렸습니다. 삼십오 년 동안 한 번도 의심하지 않았던 그 겨울밤이, 처음으로 전혀 다른 얼굴을 하고 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7장. 누런 봉투",
+      "image_prompts": [
+        "a weathered yellow paper envelope and an old handwritten agreement on a glass shop counter, an elderly woman's trembling hands pushing it forward",
+        "an old Korean father kneeling in deep snow before a burned small shop at dawn, seen from far behind, a woman standing at the doorway"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다음 날 아침, 민수 씨는 어머니를 모시고 다시 한빛문구를 찾았습니다. 이번에는 문을 열기 전에 한참을 서 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "아주머니. 어제 그 봉투, 이제 받겠습니다. 그리고 1991년 겨울 이야기를 듣고 싶습니다."
+            },
+            {
+              "who": "woman",
+              "text": "결국 거기까지 오셨군요."
+            },
+            {
+              "who": "narrator",
+              "text": "여자는 떨리는 손으로 누런 봉투를 내밀었습니다. 그 안에는 빛바랜 합의서 한 장과 아버지의 편지가 들어 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "woman",
+              "text": "그날 밤 불은 난로에서 났어요. 소방서에서 그렇게 알려 줬어요. 마지막으로 가게 문을 닫은 건 민수 학생이었고요."
+            },
+            {
+              "who": "son",
+              "text": "그럼... 제가 그 불을 낸 거군요."
+            },
+            {
+              "who": "woman",
+              "text": "경찰에 알리면 민수 학생은 대학도, 취직도 어려워진다고 했어요. 그런데 그날 새벽, 태식 씨가 저를 찾아오셨어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "눈 내리던 새벽, 아버지는 불탄 가게 앞 잿더미 위에 무릎을 꿇었다고 했습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "아주머니, 제 아들 앞길만은 막지 말아 주십시오. 그 대신 제가 평생을 걸고 다 갚겠습니다."
+            },
+            {
+              "who": "woman",
+              "text": "저는 그 손을 뿌리쳤어요. 남편이 숨도 제대로 못 쉬는데 무슨 소리냐고요. 그런데 태식 씨는 다음 날도, 그다음 날도 오셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "열흘째 되던 날, 아버지는 도시락통 하나를 들고 왔다고 했습니다. 이 밥을 먹을 시간까지 일해서 갚겠다고, 그러니 믿어 달라고요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "결국 두 사람은 합의서를 썼습니다. 변상금 이천사백만 원. 책임은 아들 정민수, 갚는 사람은 아버지 정태식."
+            },
+            {
+              "who": "man",
+              "text": "아저씨는 영수증을 꼭 형님 이름으로 써 달라고 하셨대요. 언젠가 형님이 내 손으로 다 갚았다고 떳떳하게 말할 수 있게요."
+            },
+            {
+              "who": "son",
+              "text": "제가 떳떳하게..."
+            },
+            {
+              "who": "narrator",
+              "text": "합의서 맨 아래에는 두 사람의 도장이 나란히 찍혀 있었습니다. 아버지의 도장은 너무 세게 눌러서인지 종이가 살짝 패어 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "man",
+              "text": "그리고 1999년에 저희 아버지가 병으로 돌아가신 뒤로는, 저한테 아버지 노릇까지 해 주셨어요. 운동회도, 졸업식도요."
+            },
+            {
+              "who": "man",
+              "text": "저는 아저씨 친아들이 아니에요. 형님, 그분은 형님 대신 그 겨울을 짊어지신 거예요."
+            },
+            {
+              "who": "narrator",
+              "text": "가게 안에는 벽시계 초침 소리만 들렸습니다. 어머니가 민수 씨의 손을 꼭 잡았습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "내 죄라더니... 그게 자식 죄를 대신 지겠다는 말이었구나."
+            },
+            {
+              "who": "narrator",
+              "text": "민수 씨는 그제야 아버지의 편지를 펼쳤습니다. 첫 줄을 읽자마자, 그는 가게 바닥에 그대로 주저앉고 말았습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "8장. 아버지의 편지",
+      "image_prompts": [
+        "an old handwritten letter on thin lined paper held by a middle aged man's shaking hands, a single tear drop on the paper, soft window light",
+        "an elderly Korean laborer sitting alone on a factory loading dock at noon in the 1990s, an unopened aluminum lunchbox beside him, seen from the side"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "grandpa",
+              "text": "민수야. 네가 이 편지를 읽는다면, 아비는 이제 네 곁에 없겠구나."
+            },
+            {
+              "who": "grandpa",
+              "text": "그해 겨울 일은 네 잘못이 아니다. 열아홉 아이가 실수 한 번 한 것뿐이다. 그걸 감당 못 할 아비라면, 애초에 아비 자격이 없지."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandpa",
+              "text": "등록금을 못 준 건 미안하다. 그 돈이 그 집 아저씨 약값이었다. 너를 대학에 보내면, 그 집 아이가 학교를 못 다녔다."
+            },
+            {
+              "who": "grandpa",
+              "text": "너는 나를 구두쇠라 미워했지. 그래도 괜찮았다. 네가 그 겨울을 모르고 웃으며 살 수 있다면, 그 미움쯤은 얼마든지 받을 수 있었다."
+            },
+            {
+              "who": "grandpa",
+              "text": "네 졸업식에 못 간 날도 그 집 아이 운동회에 갔다. 그 아이 아비 자리를 비게 만든 게 우리 집이니, 그건 내가 채워야 했다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "편지를 읽는 민수 씨의 목소리가 자꾸만 끊겼습니다. 어머니는 말없이 눈물을 훔쳤습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "도시락은 네 어미한테 미안해서 들고 다녔다. 점심시간에 옆 공장에서 일하면 하루 오천 원이 더 나왔다. 그 돈을 모아 매달 25일에 갖다 드렸다."
+            },
+            {
+              "who": "son",
+              "text": "아버지... 그 밥을 그렇게 오래, 한 번도 안 드셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "민수 씨는 그제야 어머니의 말을 떠올렸습니다. 사십 년 동안 한 번도 비워 온 적이 없던 도시락. 아버지는 그 밥을 먹을 시간에, 아들의 겨울을 갚고 있었던 겁니다."
+            },
+            {
+              "who": "narrator",
+              "text": "문구점 안의 난로가 조용히 타올랐습니다. 이정희 씨가 그 난로 손잡이를 한 번, 그리고 또 한 번 확인했습니다."
+            },
+            {
+              "who": "woman",
+              "text": "저도 이 버릇이 생겼어요. 태식 씨가 오실 때마다 이렇게 두 번씩 확인하셨거든요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "여자가 서랍에서 마지막 영수증 한 장을 꺼냈습니다. 2005년 4월 25일. 그 위에 빨간 글씨로 완납이라고 적혀 있었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "이날 제가 그랬어요. 이제 그만 오셔도 된다고요. 그런데 태식 씨는 그 뒤에도 도시락을 들고 다니셨어요."
+            },
+            {
+              "who": "son",
+              "text": "다 갚으셨는데 왜요? 왜 그 뒤에도 점심을 안 드셨어요?"
+            },
+            {
+              "who": "woman",
+              "text": "저도 물었어요. 그랬더니 아직 갚을 게 하나 남았다고 하셨어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "아직 갚을 게 남았다. 민수 씨는 그 말을 몇 번이고 되뇌었습니다."
+            },
+            {
+              "who": "grandpa",
+              "text": "민수야. 도시락통 바닥판 밑에 한 겹이 더 있다. 그건 내가 너한테 진 빚이다."
+            },
+            {
+              "who": "narrator",
+              "text": "그것이 편지의 마지막 줄이었습니다. 민수 씨는 어머니의 손을 잡고 정신없이 집으로 달려갔습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "9장. 빈 도시락",
+      "image_prompts": [
+        "a thin hidden metal plate lifted from the bottom of an old aluminum lunchbox, revealing a small worn bank passbook underneath, close up, warm light",
+        "a Korean family standing together before a grassy hillside grave mound in early winter sunlight, an aluminum lunchbox placed on the stone table, seen from behind"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "집에 돌아온 민수 씨는 도시락통을 다시 뒤집었습니다. 영수증을 들어낸 자리 아래, 얇은 철판 한 장이 더 끼워져 있었습니다."
+            },
+            {
+              "who": "son",
+              "text": "어머니, 여기 한 겹이 더 있어요. 아버지가 이걸 이렇게 깊이 숨기셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "철판 밑에서 나온 것은 낡은 통장 한 권이었습니다. 첫 장의 예금주 칸에는 정하은, 민수 씨 딸의 이름이 적혀 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "통장을 넘기는 민수 씨의 손이 떨렸습니다. 매달 25일마다 몇 만 원씩, 이십 년 동안 한 줄도 빠짐없이 찍혀 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "장례를 마치고 서울로 올라갈 채비를 하던 대학생 손녀 하은이, 그 통장을 받아 들었습니다."
+            },
+            {
+              "who": "grandchild",
+              "text": "아빠, 이거 할아버지 글씨예요. 하은이 등록금, 이렇게 적혀 있어요."
+            },
+            {
+              "who": "narrator",
+              "text": "하은이는 올봄 대학에 들어가며 등록금을 어떻게 마련하나 걱정했었습니다. 그때 할아버지가 아무 말 없이 봉투 하나를 건네셨던 일이 떠올랐습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "2006년 5월부터구나. 그 빚 다 갚은 바로 다음 달부터 시작했어."
+            },
+            {
+              "who": "son",
+              "text": "아버지는 저한테 못 해 준 등록금을, 손녀한테 갚으신 거예요. 빚을 다 갚고 나서도 점심을 굶으시면서요."
+            },
+            {
+              "who": "narrator",
+              "text": "아버지가 끝까지 도시락을 들고 나가신 이유가, 그 통장 한 권에 고스란히 담겨 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandchild",
+              "text": "할아버지가 저한테 늘 그러셨어요. 하은아, 너는 꼭 하고 싶은 공부 해라. 돈 걱정은 할아버지가 한다."
+            },
+            {
+              "who": "son",
+              "text": "저는 아버지 장례식에서 눈물 한 방울 안 흘렸어요. 아버지, 정말 죄송합니다."
+            },
+            {
+              "who": "son",
+              "text": "평생 구두쇠라고, 저한테는 아무것도 안 해 주셨다고 원망만 했어요. 아버지는 제 인생 전부를 대신 갚아 주셨는데요."
+            },
+            {
+              "who": "narrator",
+              "text": "사흘 내내 메말라 있던 민수 씨의 눈에서 그제야 눈물이 쏟아졌습니다. 그는 낡은 도시락통을 끌어안고 아이처럼 울었습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "민수야, 실컷 울어라. 네 아버지는 너 웃는 얼굴 하나 지키려고 평생을 버틴 사람이다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "여보, 아버님은 끝까지 당신 걱정만 하셨네요."
+            },
+            {
+              "who": "narrator",
+              "text": "그날 밤 민수 씨는 아버지가 그랬던 것처럼, 거실 난로 손잡이를 한 번은 눈으로, 한 번은 손으로 확인했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "며칠 뒤, 아버지 산소 앞에 두 가족이 함께 섰습니다. 이정희 씨와 그 아들, 그리고 민수 씨네 식구들이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "민수 씨는 어머니가 싸 주신 밥을 그 알루미늄 도시락통에 담아 와, 아버지 앞에서 한 톨도 남기지 않고 먹었습니다."
+            },
+            {
+              "who": "son",
+              "text": "아버지, 보세요. 이 도시락, 이제 빈 채로 돌아갑니다. 아버지가 남긴 그 사랑, 제가 평생 갚으며 살겠습니다."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "오늘 사연, 끝까지 들어 주셔서 고맙습니다. 구독과 좋아요 눌러 주시면 더 따뜻한 사연으로 찾아뵙겠습니다.",
+  "description": "장례 사흘째, 아버지가 사십 년을 들고 다닌 낡은 도시락통 바닥이 들렸습니다.\n그 밑에는 아들 이름이 적힌 변상금 영수증 백예순 장, 그리고 낯선 여자의 이름이 있었습니다.\n등록금 한 푼 못 준다던 구두쇠 아버지는 왜 십삼 년 동안 아들 이름으로 돈을 보냈을까요.\n쇼츠로 보셨던 '아버지 도시락통, 이중 바닥' 이야기, 그 전체를 들려드립니다.\n\n여러분은 부모님의 마음을 언제 처음 알게 되셨나요? 댓글로 들려주세요.\n구독과 좋아요는 큰 힘이 됩니다 🙏\n※ 이 영상은 사연을 바탕으로 각색했으며, AI 이미지와 AI 음성을 사용했습니다.",
+  "tags": [
+    "사연",
+    "반전사연",
+    "감동사연",
+    "아버지사연",
+    "가족사연",
+    "눈물사연",
+    "도시락",
+    "시니어사연",
+    "오디오북",
+    "시니어오디오북",
+    "사연라디오",
+    "라디오드라마",
+    "잠잘때듣는사연"
+  ],
+  "coupang": {
+    "search": "스테인리스 보온도시락",
+    "url": "https://link.coupang.com/a/ifaRgMLIQu",
+    "keywords": [
+      "도시락",
+      "아버지",
+      "출근"
+    ],
+    "reason": "아버지가 사십 년 들고 다닌 낡은 도시락통 장면과 연결"
+  }
+}
