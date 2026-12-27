@@ -1,0 +1,884 @@
+{
+  "title": "시어머니 김치통 바닥의 쪽지",
+  "voice": "ko-KR-SunHiNeural",
+  "category": "④ 자식·며느리·사위의 배신(시댁·며느리 반전: 김치통 바닥 쪽지, 2009년 식당 외상값, 박 사장, 매달 스무닷새)",
+  "twists": [
+    "시어머니가 며느리 단골들 집을 돌며 외상값을 받아 빚을 갚은 것처럼 보였지만, 실은 아무에게도 돈을 받지 않고 김치만 나눠 주고 왔다",
+    "봉투 속 돈은 일흔 노인이 매달 배추 오십 포기를 담가 판 김칫값이었고, 손님 이름은 며느리가 사람을 미워하지 않게 하려고 직접 적은 것이며, 빚을 갚은 뒤에도 십오 년간 김치를 팔아 며느리 가게 보증금 이천팔백만 원을 모아 두었다"
+  ],
+  "thumbnail_text": "김치통 바닥의 쪽지",
+  "thumbnail_sub": "그 뒷이야기 전체",
+  "thumbnail_prompt": "a Korean woman in her late fifties on the right side, tears streaming, clutching a small yellowed note beside an old red-lid kimchi container, dramatic emotional lighting",
+  "ending": "따뜻한",
+  "from_short": "shorts/done/20261225-2051.json",
+  "chapters": [
+    {
+      "title": "1장. 김치통 속 쪽지",
+      "image_prompts": [
+        "an old red-lid plastic kimchi container on a Korean kitchen floor, a small folded yellowed note lying at its empty bottom, soft gray morning light",
+        "a middle-aged Korean woman's trembling hands unfolding a small yellowed paper note beside an empty kimchi container, close up, warm dim kitchen light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "장례를 마치고 시어머니 김치통을 비우다, 바닥에서 접힌 쪽지가 나왔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "삼십 년 동안 며느리를 단 한 번도 칭찬하지 않으셨던 시어머니, 최순례 여사의 김치통이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "김치통은 빨간 뚜껑이 다 바랜 낡은 플라스틱 통이었습니다. 김치를 덜어 내고 물로 헹구는데, 바닥에 붙어 있던 종이 한 장이 물 위로 떠올랐습니다. 비닐로 두 번 싸고 테이프로 단단히 붙여 둔 쪽지였습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "이게 뭐야. 김치통 밑에 왜 종이가 깔려 있어."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "매달 스무닷새만 되면 시장에 다녀온다며 혼자 나가시던 시어머니. 그분은 그날마다 누구를 만나셨고, 쪽지 속 날짜들은 무엇을 뜻할까요."
+            },
+            {
+              "who": "narrator",
+              "text": "이 일의 진실은 마지막에 모두 밝혀집니다. 끝까지 함께 들어 주세요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "쪽지 맨 위에는 며느리 이름 세 글자, 윤정숙이 적혀 있었습니다. 그 밑으로 날짜가 스물네 줄 이어졌습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "2009년 3월 25일, 4월 25일, 5월 25일. 전부 25일이네. 어머님 시장 가시던 날이잖아."
+            },
+            {
+              "who": "narrator",
+              "text": "맨 위 날짜는 2009년 3월이었습니다. 정숙 씨가 오 년 동안 꾸려 온 칼국수집이 문을 닫은 바로 그달이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "가게가 망한 그달부터, 이 년 동안 하루도 빠짐없이 매달 25일. 시어머니는 대체 무엇을 적어 두신 걸까요. 정숙 씨는 날짜를 손가락으로 하나씩 짚어 내려갔습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그해 봄, 시어머니가 했던 말이 지금도 귀에 쟁쟁했습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "남한테 외상 퍼주다 망할 줄 알았다. 우리 집 돈은 한 푼도 못 내놓으니, 네가 알아서 해라."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그 말씀 하시던 분이, 왜 제 이름을 이렇게 적어 두셨어요. 어머님."
+            },
+            {
+              "who": "narrator",
+              "text": "그 뒤로 십칠 년. 정숙 씨는 그 말을 한 번도 잊은 적이 없었습니다. 명절에도 제사에도, 시어머니와 눈을 맞추지 않았습니다. 그런데 그 시어머니가 숨겨 둔 쪽지 맨 위에, 자기 이름이 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "날짜마다 옆에는 같은 이름이 붙어 있었습니다. 박 사장. 그리고 맨 아래 전화번호 하나."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 떨리는 손으로 번호를 눌렀습니다. 신호가 몇 번 가고, 나이 든 남자 목소리가 들렸습니다."
+            },
+            {
+              "who": "man",
+              "text": "네, 여보세요."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 무슨 말부터 해야 할지 몰라 한참을 머뭇거렸습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "최순례 씨 며느리 되는 사람입니다. 어머님이 지난주에 돌아가셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "수화기 너머가 한참 조용했습니다."
+            },
+            {
+              "who": "man",
+              "text": "결국 가셨군요. 사모님, 어머님과 한 약속이 아직 남아 있습니다. 내일 청솔시장으로 한번 와 주시겠습니까."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2장. 삼십 년의 냉기",
+      "image_prompts": [
+        "a quiet Korean apartment living room at night with a framed funeral portrait covered in white chrysanthemums, a middle-aged couple sitting from behind",
+        "a small old Korean noodle restaurant interior from 2009 with empty wooden tables and stacked chairs, dusty winter light through the window, deserted and sad"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤, 정숙 씨는 남편에게 쪽지를 내밀었습니다. 빈소를 정리하고 돌아온 집 안에는 국화 냄새가 아직 남아 있었습니다."
+            },
+            {
+              "who": "father",
+              "text": "박 사장? 어머니가 박 사장을 어떻게 알아. 시장에 그런 사람이 한둘인가."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "제 칼국수집에 채소랑 밀가루 대 주던 분이 박 사장님이에요. 청솔시장 반찬가게 하시는 분."
+            },
+            {
+              "who": "narrator",
+              "text": "상철 씨는 돋보기를 찾아 쓰고 쪽지를 불빛 쪽으로 가져갔습니다. 칠 년 전 은퇴한 뒤로 눈이 부쩍 어두워진 탓이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "남편 김상철 씨는 쪽지를 오래 들여다보았습니다. 굵은 손가락이 2009년 3월 25일 위에서 멈췄습니다."
+            },
+            {
+              "who": "father",
+              "text": "가게 문 닫던 그달이네. 그때 우리, 박 사장한테 갚을 돈이 남아 있었지."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "천이백만 원이요. 외상 대금이요. 동네 사람들한테 외상을 주다 보니 제가 박 사장님 물건값을 못 냈잖아요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그해 겨울로 돌아가 볼까요. 공장들이 하나둘 문을 닫던 해였습니다. 단골들은 월급이 밀렸다며 국수값을 장부에 달아 두었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 그 사람들 얼굴을 알았습니다. 그래서 한 번도 돈 달라는 소리를 못 했습니다. 외상장부는 석 달 만에 두 권이 되었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 그때 마흔한 살이었습니다. 새벽 네 시에 일어나 반죽을 치대고, 밤 열 시에야 가게 불을 껐습니다. 그렇게 오 년을 버텼지만, 장부에 쌓인 외상은 끝내 감당할 수 없었습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그 장부도 이상해요. 가게 정리하던 날 분명히 계산대 서랍에 있었는데, 그날 이후로 아무리 찾아도 없었어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정숙 씨가 시집온 것은 1996년 가을이었습니다. 첫 김장날, 시어머니는 며느리가 버무린 김치를 한 입 먹어 보고 말없이 통을 다시 엎으셨습니다. 그날부터 정숙 씨는 시어머니 앞에서 늘 작아졌습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "시누이 김미경 씨가 과일 접시를 들고 거실로 나왔습니다. 오빠 부부의 얘기를 듣고는 한숨부터 쉬었습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "언니, 엄마가 언니한테 얼마나 모질게 했는지 나도 알아. 제사 때마다 국 간이 짜다, 손이 크다, 그 소리만 했잖아."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "삼십 년이에요, 아가씨. 잘했다는 말은 한 번도 못 들었어요. 그런데 왜 내 이름을 김치통 밑에 넣어 두셨을까."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter",
+              "text": "근데 엄마, 매달 25일엔 꼭 김치통 들고 나갔어. 시장 간다고. 그건 나도 봤어."
+            },
+            {
+              "who": "father",
+              "text": "맞다. 그날은 아침부터 손이 시뻘개서 들어오셨지. 배추를 그렇게 많이 사 오시더니."
+            },
+            {
+              "who": "narrator",
+              "text": "그 말을 들으며 정숙 씨는 사라진 외상장부를 다시 떠올렸습니다. 우연이라기엔 너무 많은 것이 그달에 겹쳐 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 잠든 남편 옆에서 쪽지를 다시 펼쳤습니다. 스물네 줄의 날짜가 내일 무엇을 알려 줄지, 그녀는 아직 몰랐습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3장. 반찬가게 박 사장",
+      "image_prompts": [
+        "a busy traditional Korean market alley in winter morning, a small side dish shop with stacked kimchi containers, seen from behind a middle-aged woman walking",
+        "an elderly Korean shopkeeper's wrinkled hands holding a worn notebook and a bundle of old white envelopes on a wooden counter, close up, soft light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "이튿날 아침, 청솔시장 골목은 김장철 끝물이라 배추 실은 손수레가 연신 오갔습니다. 정숙 씨는 십칠 년 만에 그 반찬가게 앞에 섰습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "가게 앞 좌판에는 깍두기, 총각김치, 파김치가 빨간 통마다 수북했습니다. 정숙 씨가 가게를 하던 시절, 새벽마다 채소 상자를 받으러 오던 바로 그 집이었습니다."
+            },
+            {
+              "who": "man",
+              "text": "윤 사장님, 아니 정숙 씨. 정말 오랜만입니다. 얼굴이 많이 상하셨네요."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "사장님, 그때 제가 갚을 돈도 못 갚고 도망치듯 가게를 닫았어요. 정말 죄송했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "박만수 사장은 손을 내저었습니다. 일흔을 넘긴 얼굴에 주름이 깊었습니다. 그는 계산대 밑에서 낡은 공책과 봉투 한 묶음을 꺼냈습니다."
+            },
+            {
+              "who": "man",
+              "text": "죄송할 거 없습니다. 그 돈은 다 갚아졌어요. 한 푼도 빠짐없이요."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "네? 누가요? 저는 한 번도 낸 적이 없는데요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "man",
+              "text": "어머님이요. 2009년 3월 25일부터 꼬박 이 년, 스물네 번. 매달 25일 아침이면 김치통 하나랑 봉투 하나를 들고 오셨습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "공책에는 날짜와 함께 오십만 원이라는 숫자가 반듯하게 적혀 있었습니다. 쪽지 속 스물네 줄과 날짜가 똑같았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 공책에 적힌 날짜들을 쪽지와 하나씩 맞춰 보았습니다. 한 줄도 어긋나지 않았습니다."
+            },
+            {
+              "who": "man",
+              "text": "오십만 원씩 스물네 번이면 천이백만 원. 사모님 외상 대금 딱 그만큼입니다."
+            },
+            {
+              "who": "narrator",
+              "text": "박 사장은 공책을 한 장씩 넘겼습니다. 장마다 맨 끝에는 다 받았음, 이라는 글씨와 함께 동그란 도장이 찍혀 있었습니다. 마지막 장의 날짜는 2011년 2월 25일이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 공책을 쥔 채 그 자리에 주저앉을 뻔했습니다. 귓가에 그 봄날의 목소리가 다시 울렸습니다. 우리 집 돈은 한 푼도 못 내놓는다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그렇게 모질게 말씀하시고, 뒤로는 어머님 돈으로 제 빚을 갚으셨다고요? 왜요. 왜 저한테 한마디도 안 하셨어요."
+            },
+            {
+              "who": "man",
+              "text": "어머님이 신신당부하셨어요. 며느리한테는 죽을 때까지 말하지 말라고요."
+            },
+            {
+              "who": "narrator",
+              "text": "박 사장의 목소리는 낮았지만 단호했습니다. 그는 이 약속을 십칠 년 동안 지켜 온 사람이었습니다. 정숙 씨는 손수건을 꺼내 눈가를 눌렀습니다. 그렇다면 쪽지에 적힌 날짜는, 시어머니가 빚을 갚은 날의 기록이었던 셈입니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "박 사장은 봉투 묶음을 천천히 정숙 씨 앞으로 밀었습니다. 누렇게 바랜 흰 봉투 스물네 장. 봉투 앞면마다 무언가 적혀 있었습니다."
+            },
+            {
+              "who": "man",
+              "text": "그런데요, 사모님. 이건 꼭 말씀드려야겠습니다. 그 돈이 다 어머님 돈은 아니었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4장. 봉투 위의 이름들",
+      "image_prompts": [
+        "twenty four old yellowed white envelopes spread in rows on a wooden counter in a Korean market shop, each with faded handwriting, close up, warm light",
+        "an elderly Korean woman seen from behind climbing stairs of an old apartment building in winter, carrying a red-lid kimchi container, cold blue evening light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "봉투 앞면에는 금액 대신 사람 이름이 적혀 있었습니다. 오순자, 철물점 김 씨, 경비 아저씨, 세탁소 부부."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "이 이름들, 다 제 가게 단골이에요. 외상장부에 있던 사람들이에요. 이게 어떻게 여기 있어요."
+            },
+            {
+              "who": "man",
+              "text": "어머님이 그 장부를 가지고 계셨습니다. 가게 닫던 날 계산대 서랍에서 챙겨 가셨다고 하셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "스물네 장의 봉투마다 이름이 서너 개씩 적혀 있었습니다. 정숙 씨는 그 이름 하나하나에 얼굴이 떠올랐습니다. 아이 셋을 데리고 와 국수 두 그릇을 나눠 먹던 순자 이모님, 퇴근길에 막걸리 한 잔을 곁들이던 철물점 김 씨."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "사라진 외상장부. 정숙 씨가 그토록 찾던 그 두 권이었습니다."
+            },
+            {
+              "who": "man",
+              "text": "매달 25일이 월급날이잖습니까. 어머님은 그날 아침 장부에 적힌 집들을 한 집씩 찾아가셨다고 들었습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "찾아가서요? 제 손님들한테 돈 받으러 다니셨다고요?"
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "박 사장은 고개를 끄덕였습니다. 그리고 봉투 하나를 뒤집어 보였습니다. 뒷면에는 작은 글씨로 몇 동 몇 호가 적혀 있었습니다."
+            },
+            {
+              "who": "man",
+              "text": "받은 돈은 이름을 써서 봉투에 넣어 오셨지요. 그렇게 모은 걸로 사모님 빚을 갚으신 겁니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 봉투를 넘기며 손을 떨었습니다. 매달 다른 집, 매달 다른 이름. 시어머니는 일흔이 다 된 몸으로 이 년 동안 그 계단을 오르내리신 셈이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 저녁, 정숙 씨는 시누이에게 전화를 걸었습니다. 미경 씨는 한참 기억을 더듬더니 낮게 말했습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "언니, 나 그거 본 적 있어. 엄마가 김치통 들고 주공아파트 계단을 오르내리는 거. 집집마다 문을 두드리더라고."
+            },
+            {
+              "who": "daughter",
+              "text": "난 엄마가 김치 장사하는 줄 알았지. 그게 언니 손님들 집이었구나."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 전화를 끊고 오래 앉아 있었습니다. 그제야 십칠 년 묵은 수수께끼 하나가 풀리는 것 같았습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그래서였어요. 가게 닫고 나서 단골들이 저만 보면 고개를 돌렸어요. 시장에서 마주쳐도 모른 척 지나갔어요."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "어머님이 집집마다 찾아가 빚 독촉을 하셨으니, 얼마나 창피했겠어요. 제 손님들을 다 쫓아내신 거예요."
+            },
+            {
+              "who": "narrator",
+              "text": "그 시절이 하나둘 떠올랐습니다. 세탁소 부부는 길 건너편으로 돌아서 갔고, 경비 아저씨는 정숙 씨가 지나가면 경비실 창문을 닫았습니다. 정숙 씨는 그게 다 자기가 망한 사람이라서인 줄만 알았습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "고마움인 줄 알았던 마음이 다시 서운함으로 뒤집혔습니다. 정숙 씨는 봉투 맨 위의 이름을 보았습니다. 오순자. 내일 이 사람부터 찾아가 사과하기로 마음먹었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5장. 오순자 아주머니",
+      "image_prompts": [
+        "a narrow hallway of an old Korean apartment in winter, an elderly woman seen from behind opening a worn metal door, dim fluorescent light",
+        "two Korean women seen from the side sitting on a heated floor at a low table with cups of barley tea, an old kimchi container between them, warm light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "주공아파트 3동 4층. 녹슨 철문 앞에서 정숙 씨는 한참을 서 있었습니다. 초인종을 누르자 허리 굽은 할머니가 문을 열었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "아이고, 이게 누구야. 칼국수집 정숙이 아니야? 어서 들어와, 어서."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "순자 이모님. 그동안 연락도 못 드리고, 정말 죄송했어요."
+            },
+            {
+              "who": "narrator",
+              "text": "현관 신발장 위에는 아이 셋의 졸업 사진이 나란히 놓여 있었습니다. 국수 두 그릇을 나눠 먹던 그 꼬마들이 이제는 다 큰 어른이 되어 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "방바닥은 따뜻했고, 보리차 주전자가 낮게 끓고 있었습니다. 정숙 씨는 조심스럽게 봉투 하나를 꺼냈습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "이모님, 저희 시어머니가 그때 외상값 받으러 오셨죠. 얼마나 무안하셨어요. 제가 대신 사과드리려고 왔어요."
+            },
+            {
+              "who": "narrator",
+              "text": "순자 이모님은 대답 대신 정숙 씨 손을 꼭 잡았습니다. 마른 손등 위로 핏줄이 도드라져 있었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "외상값? 무슨 소리야. 나 그 돈 한 푼도 못 갚았어."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정숙 씨의 손에서 봉투가 미끄러졌습니다. 봉투에는 분명히 오순자라는 이름이 적혀 있었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "그 양반이 매달 25일에 오긴 왔지. 근데 돈 달라는 소리는 한 번도 안 했어. 김치 한 통 놓고 가셨어."
+            },
+            {
+              "who": "woman",
+              "text": "우리 영감 공장 잘리고 애들 셋 굶을 때야. 그 김치로 겨울을 났어. 그걸 이 년을 그러셨다고."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 그제야 깨달았습니다. 시어머니는 빚을 받으러 간 것이 아니었습니다. 김치를 주러 간 것이었습니다. 그렇다면 봉투 속 돈은 누가 낸 걸까요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "그럼 왜 저를 피하셨어요. 시장에서 저를 보면 고개를 돌리셨잖아요."
+            },
+            {
+              "who": "woman",
+              "text": "미안해서 그랬지. 네 외상 못 갚고, 시어머니한테 김치까지 얻어먹고. 무슨 낯으로 네 얼굴을 봐."
+            },
+            {
+              "who": "woman",
+              "text": "그 양반이 그러더라. 외상은 다 갚아졌다고 생각하라고. 대신 며느리 보거든 피하지 말고, 국수 맛있었다고 한마디만 해 주라고."
+            },
+            {
+              "who": "narrator",
+              "text": "순자 이모님은 장롱 위에서 빨간 뚜껑 김치통 하나를 내려 보여 주었습니다. 그 양반이 마지막으로 두고 간 통이라 차마 못 버렸다고 했습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 대답하지 못했습니다. 돌아오는 버스 안에서 봉투 스물네 장을 무릎 위에 펼쳤습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "이름은 제각각인데, 글씨는 하나같이 같았습니다. 끝이 살짝 올라가는 그 글씨. 제사 때마다 지방을 쓰던 시어머니의 글씨였습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 봉투를 하나씩 다시 넘겨 보았습니다. 철물점 김 씨도, 세탁소 부부도, 모두 같은 글씨였습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "손님들이 낸 돈이 아니었어. 그럼 이 돈은, 대체 어디서 나온 거야."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6장. 붉어진 손",
+      "image_prompts": [
+        "a Korean courtyard in early winter morning with dozens of salted napa cabbages piled in large rubber basins, an elderly woman's red hands from behind",
+        "a middle-aged Korean man seen from the side sitting alone on a balcony at night, looking at an old photograph of his mother, cold blue light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "그날 밤, 정숙 씨는 봉투를 식탁 위에 늘어놓고 남편과 시누이를 불렀습니다. 세 사람은 말없이 같은 글씨를 들여다보았습니다."
+            },
+            {
+              "who": "father",
+              "text": "어머니 글씨가 맞네. 이름만 손님들 거고, 돈은 어머니가 넣으신 거야."
+            },
+            {
+              "who": "daughter",
+              "text": "오빠, 엄마한테 그런 돈이 어디 있어. 아버지 돌아가시고 연금도 얼마 안 됐잖아."
+            },
+            {
+              "who": "narrator",
+              "text": "식탁 위 형광등이 가늘게 떨렸습니다. 봉투 스물네 장이 하나같이 같은 사람의 손에서 나왔다는 것, 그것만은 이제 분명했습니다. 문제는 그 돈의 출처였습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "상철 씨가 무언가 생각난 듯 고개를 들었습니다."
+            },
+            {
+              "who": "father",
+              "text": "배추. 어머니가 그 무렵부터 매달 배추를 오십 포기씩 사셨어. 우리 먹을 것도 아닌데 왜 그렇게 담그나 했지."
+            },
+            {
+              "who": "daughter",
+              "text": "맞아. 엄마 손이 늘 빨갰어. 고춧물이 손톱에 배어서 겨울 내내 안 빠졌어. 손 아프다고 밤마다 끙끙 앓으셨고."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 손을 무릎 위에 모았습니다. 시어머니의 붉은 손톱이 고춧물 때문이었다는 것을, 삼십 년 동안 한 번도 물어본 적이 없었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 그 손을 기억했습니다. 제사상 앞에서 국 간을 보라며 숟가락을 내밀던, 거칠고 붉은 손."
+            },
+            {
+              "who": "narrator",
+              "text": "그해 봄으로 다시 돌아가 볼까요. 가게 문을 닫던 날, 정숙 씨는 남편 몰래 집을 담보로 돈을 빌릴 생각까지 했습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그 전날이었어요. 제가 은행 서류를 받아 왔는데, 어머님이 그걸 보시고 그 모진 말씀을 하셨어요."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "father",
+              "text": "그날 어머니가 나를 따로 부르셨어. 집 서류는 당신이 맡아 두겠다고. 그 애가 집까지 잃으면 다시는 못 일어난다고."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그런 말씀을, 왜 그동안 한 번도 안 하셨어요, 여보."
+            },
+            {
+              "who": "father",
+              "text": "나도 그냥 어머니가 당신을 미워해서 그러는 줄 알았어. 미안해. 정말 미안해."
+            },
+            {
+              "who": "narrator",
+              "text": "상철 씨는 베란다로 나가 어머니 사진을 오래 들여다보았습니다. 정숙 씨는 처음으로 그 모진 말이 다르게 들렸습니다. 집 서류를 지키려던 말, 며느리가 무너지지 않게 붙잡으려던 말이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "다음 날 아침, 정숙 씨는 다시 청솔시장을 찾았습니다. 박 사장은 기다렸다는 듯 가게 셔터를 반만 올려 두고 있었습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "사장님, 손님들은 돈을 안 냈대요. 봉투 글씨는 전부 어머님 글씨예요. 이제 다 말씀해 주세요."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 시어머니가 이 골목을 이백 번 넘게 오갔다는 사실을 떠올렸습니다. 박 사장은 앞치마에 손을 닦으며 한참 뜸을 들였습니다."
+            },
+            {
+              "who": "man",
+              "text": "그 김치통 말입니다, 사모님. 어머님은 그 통을 한 번도 빈손으로 들고 오신 적이 없습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7장. 남아 있던 약속",
+      "image_prompts": [
+        "rows of red-lid kimchi containers stacked neatly on shelves in the back room of a small Korean market side dish shop, soft morning light",
+        "an elderly Korean man's hands sliding an old bankbook and a worn notebook across a wooden counter toward a woman's hands, close up, emotional warm light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "박 사장은 가게 안쪽 창고 문을 열었습니다. 선반에는 빨간 뚜껑 김치통들이 차곡차곡 쌓여 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "창고 안은 서늘했고 마늘과 젓갈 냄새가 짙게 배어 있었습니다. 맨 위 선반 구석에는 빛바랜 빨간 뚜껑 통 하나가 따로 놓여 있었습니다. 시어머니의 이름이 매직으로 적힌 통이었습니다."
+            },
+            {
+              "who": "man",
+              "text": "어머님 김치는 우리 가게에서 제일 잘 팔렸습니다. 매달 25일에 한 통씩 받아서 팔고, 그 값을 봉투에 넣어 드렸지요."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "그 봉투가, 제 빚 갚은 그 봉투였어요?"
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "man",
+              "text": "네. 어머님이 그 돈에 손님들 이름을 하나씩 적으셨습니다. 이건 순자 씨 몫, 이건 철물점 몫, 그러시면서요."
+            },
+            {
+              "who": "man",
+              "text": "제가 여쭸습니다. 그냥 어머님 이름으로 갚으시지 왜 남의 이름을 쓰시냐고요."
+            },
+            {
+              "who": "narrator",
+              "text": "박 사장은 잠시 말을 멈췄습니다. 창고 안에 시장 골목 소음만 희미하게 들어왔습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "그러니까 봉투 속 돈은 손님들 돈도 아니었고, 시어머니가 모아 둔 돈도 아니었습니다. 일흔 노인이 매달 배추 오십 포기를 절이고 버무려 번 김칫값이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "man",
+              "text": "어머님이 그러셨습니다. 우리 며느리는 남한테 퍼주다 망했다. 그런데 그 애가 사람을 미워하게 되면, 그게 진짜 망하는 거라고."
+            },
+            {
+              "who": "man",
+              "text": "언젠가 이 장부를 보면, 손님들이 다 갚았구나, 내가 헛퍼준 게 아니구나, 그렇게 믿게 해 주고 싶다고 하셨어요."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 입을 막았습니다. 아무 소리도 나오지 않았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "박 사장은 서랍에서 통장 하나와 낡은 공책 두 권을 꺼냈습니다. 정숙 씨가 십칠 년 동안 찾던, 그 외상장부였습니다."
+            },
+            {
+              "who": "man",
+              "text": "빚은 이 년 만에 끝났습니다. 그런데 어머님은 그 뒤로도 십오 년을 매달 김치를 담가 오셨어요."
+            },
+            {
+              "who": "man",
+              "text": "그 돈은 사모님 이름으로 된 이 통장에 모았습니다. 이천팔백만 원입니다. 며느리가 다시 가게를 열면 그때 보증금 하라고요."
+            },
+            {
+              "who": "narrator",
+              "text": "통장을 펼치자 매달 25일마다 같은 금액이 찍혀 있었습니다. 2011년 3월부터 지난달까지 한 달도 빠지지 않았습니다. 마지막 입금은 시어머니가 쓰러지시기 사흘 전이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "어머님이, 저를 위해서요? 저한테 잘했단 소리 한 번 안 하신 분이요?"
+            },
+            {
+              "who": "man",
+              "text": "살아 계실 때 주면 안 받을 거라고 하셨습니다. 그 애 고집은 나를 닮았다고요. 그래서 돌아가시면 전해 달라, 그게 저와의 약속이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "박 사장은 고개를 숙였습니다. 그의 눈가도 붉어져 있었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 외상장부를 넘겼습니다. 이름마다 붉은 줄이 그어지고, 옆에 갚음이라고 적혀 있었습니다. 그리고 마지막 장에, 시어머니의 글씨로 몇 줄이 더 남아 있었습니다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "8장. 장부의 마지막 장",
+      "image_prompts": [
+        "an old Korean family grave on a quiet winter hillside with a bowl of homemade kimchi and white chrysanthemums placed before it, a woman kneeling seen from behind",
+        "a small warm Korean noodle restaurant at evening with steaming bowls of hand-cut noodles and a red-lid kimchi container on a wooden table, cozy light"
+      ],
+      "scenes": [
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "주말 아침, 세 식구는 시어머니 산소에 올랐습니다. 정숙 씨는 무덤 앞에 앉아 외상장부 마지막 장을 소리 내어 읽기 시작했습니다."
+            },
+            {
+              "who": "grandma",
+              "text": "정숙아. 이걸 볼 때면 나는 없겠구나. 그해 봄, 모진 소리 해서 미안하다."
+            },
+            {
+              "who": "grandma",
+              "text": "집까지 잃을까 봐 겁이 나서 그랬다. 네가 미워서가 아니었다. 칭찬을 하면 네가 또 남한테 다 퍼줄까 봐, 그 말을 삼켰다."
+            },
+            {
+              "who": "narrator",
+              "text": "정숙 씨는 무릎을 꿇은 채 종이를 두 손으로 받쳐 들었습니다. 바람이 차가웠지만 아무도 일어서지 않았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "grandma",
+              "text": "그래도 이건 알아 둬라. 내가 평생 먹어 본 국수 중에 네 칼국수가 제일 맛있었다. 네 김치는 나보다 낫다."
+            },
+            {
+              "who": "grandma",
+              "text": "다시 가게를 열거든 외상도 주고 퍼주기도 해라. 대신 너 먹을 밥은 꼭 먼저 챙겨라. 우리 며느리, 고생 많았다."
+            },
+            {
+              "who": "narrator",
+              "text": "읽는 목소리가 끝내 갈라졌습니다. 삼십 년 만에 처음 들은 칭찬이었습니다."
+            },
+            {
+              "who": "narrator",
+              "text": "시어머니가 생전에 한 번도 하지 않던 말, 끝내 입 밖에 내지 못한 말들이 그 종이 위에 꾹꾹 눌러 적혀 있었습니다. 글씨는 군데군데 번져 있었습니다. 쓰다가 몇 번이나 손을 멈추신 흔적이었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "daughter_in_law",
+              "text": "어머님, 저는 어머님이 저를 싫어하시는 줄만 알았어요. 그래서 저도 어머님한테 정 한번 안 드렸어요. 죄송해요, 어머님."
+            },
+            {
+              "who": "father",
+              "text": "어머니, 제가 못나서 몰랐습니다. 이제라도 이 사람 잘 지키겠습니다."
+            },
+            {
+              "who": "daughter",
+              "text": "엄마, 김치는 이제 언니한테 배울게. 엄마 맛 그대로 낼 수 있게."
+            },
+            {
+              "who": "narrator",
+              "text": "세 사람은 한참을 그렇게 앉아 있었습니다. 누구도 먼저 산을 내려가자고 말하지 않았습니다. 삼십 년 동안 그 집안에 고여 있던 오해가, 그 겨울 산소 앞에서 조용히 녹아내리고 있었습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "바람이 산소 위의 국화잎을 가만히 흔들었습니다. 정숙 씨는 가져온 김치 한 보시기를 무덤 앞에 놓았습니다. 장례 날 김치통에서 덜어 두었던, 시어머니의 마지막 김치였습니다."
+            },
+            {
+              "who": "daughter_in_law",
+              "text": "어머님, 어머님 김치예요. 이제는 제가 이 맛 꼭 이어 갈게요."
+            },
+            {
+              "who": "narrator",
+              "text": "김치는 조금 짰습니다. 정숙 씨는 그 짠맛이 싫지 않았습니다."
+            }
+          ]
+        },
+        {
+          "lines": [
+            {
+              "who": "narrator",
+              "text": "이듬해 봄, 청솔시장 골목 끝에 작은 칼국수집이 다시 문을 열었습니다. 첫 손님은 순자 이모님이었습니다."
+            },
+            {
+              "who": "woman",
+              "text": "정숙아, 국수 맛있다. 이번엔 내가 제값 내고 먹는다."
+            },
+            {
+              "who": "narrator",
+              "text": "식탁마다 빨간 뚜껑 김치통이 하나씩 놓였습니다. 그리고 매달 25일이면, 형편 어려운 이웃에게 그 가게 국수는 공짜였습니다."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "오늘 사연, 끝까지 들어 주셔서 고맙습니다. 구독과 좋아요 눌러 주시면 더 따뜻한 사연으로 찾아뵙겠습니다.",
+  "description": "장례를 마치고 시어머니의 김치통을 비우던 며느리는 바닥에서 비닐에 싸인 쪽지 한 장을 발견합니다.\n며느리 이름과 스물네 줄의 날짜, 그리고 박 사장이라는 이름.\n삼십 년 동안 칭찬 한 번 없던 시어머니는 왜 매달 25일마다 김치통을 들고 혼자 나가셨을까요.\n쇼츠로 보셨던 '시어머니 김치통 바닥의 쪽지' 이야기, 그 전체를 들려드립니다.\n\n여러분은 시어머니나 부모님의 마음을 뒤늦게 알게 된 적이 있으신가요? 댓글로 들려주세요.\n구독과 좋아요는 큰 힘이 됩니다 🙏\n※ 이 영상은 사연을 바탕으로 각색했으며, AI 이미지와 AI 음성을 사용했습니다.",
+  "tags": [
+    "사연",
+    "반전사연",
+    "감동사연",
+    "시어머니",
+    "며느리",
+    "시댁사연",
+    "고부갈등",
+    "눈물사연",
+    "김치",
+    "시니어사연",
+    "오디오북",
+    "시니어오디오북",
+    "사연라디오",
+    "라디오드라마"
+  ],
+  "coupang": {
+    "search": "김치통 밀폐용기",
+    "url": "https://link.coupang.com/a/ifaQwxm6Ee",
+    "keywords": [
+      "통장",
+      "지갑",
+      "가족"
+    ],
+    "reason": "사연 속 쪽지·김치통과 가까운 생활용품(목록에서 가장 가까운 줄)"
+  }
+}
