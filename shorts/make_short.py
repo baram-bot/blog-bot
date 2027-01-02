@@ -425,8 +425,11 @@ MOOD_SCENERY = [
     (r"봄|벚꽃|꽃",
      ["cherry blossom trees by a river", "spring flower field under blue sky"]),
 ]
-PEOPLE_OK = ("photorealistic korean drama still, emotional facial expression, cinematic dramatic lighting, "
-             "no text, no letters, no watermark, vertical")
+PEOPLE_OK = ("photorealistic korean drama still, intense emotional facial expression, cinematic dramatic lighting, "
+             "high contrast, close-up, fictional people, no text, no letters, no watermark, no blood, no weapon, vertical")
+# 2027-01-02 대표님 "화면도 자극적으로": bg 에 인물이 있으면 감정 표정이 보이는 드라마 장면으로 그린다
+PEOPLE_RE = re.compile(r"\b(man|woman|men|women|grand(mother|father|ma|pa)|elderly|old (man|woman|couple)|person|people|"
+                       r"husband|wife|son|daughter|mother|father|face|hands?|couple|widow|family)\b", re.I)
 NO_PEOPLE = "no people, no person, no hands, no faces, no text, no watermark, cinematic, soft warm light, high detail, vertical"
 
 
@@ -466,6 +469,13 @@ def make_scene(i, scene, voice, hook, base_seed, script=None):
     scenery = scene.get("bg") or pick_scenery(script or {}, i, base_seed)
     if os.path.exists(raw):
         pass  # 미리 받아 둔 사진
+    elif CHANNEL == "senior" and PEOPLE_RE.search(scenery):
+        # 인물 장면은 AI 로만 그린다(무료 사진에서 실존 인물이 나오지 않게). 안 되면 인물 없는 풍경 사진
+        if not cloudflare_image(f"{scenery}, {PEOPLE_OK}", raw, base_seed + i):
+            alt = pick_scenery(script or {}, i, base_seed)
+            if not fetch_image(f"{alt}, {NO_PEOPLE}", raw, base_seed + i, commons_query=alt):
+                print(f"[이미지] 장면 {i}: 그라데이션 배경으로 대체")
+                gradient_bg(raw, base_seed + i)
     elif not fetch_image(f"{scenery}, {NO_PEOPLE}", raw, base_seed + i, commons_query=scenery):
         print(f"[이미지] 장면 {i}: 그라데이션 배경으로 대체")
         gradient_bg(raw, base_seed + i)
